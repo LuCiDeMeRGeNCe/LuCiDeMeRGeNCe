@@ -11,7 +11,7 @@ Canonical repository: https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe
 
 ## Two entry paths and the working home
 
-- [Research: four open challenges](https://lucidemergence.github.io/LuCiDeMeRGeNCe/challenges.html): unvalidated proposals with issue-level tasks and falsification invitations.
+- [Research: open challenges](https://lucidemergence.github.io/LuCiDeMeRGeNCe/challenges.html): unvalidated proposals with issue-level tasks and falsification invitations.
 - [Mythology: fictional universe](https://lucidemergence.github.io/LuCiDeMeRGeNCe/mythology.html): distinct story, cast and open thought experiments, not research evidence.
 - [GitHub issues](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues): working surface for authorized research critiques.
 - [Correction and contribution log](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/research/CONTRIBUTION_LOG.md): traceable activity, rather than claimed validation.
@@ -25,7 +25,11 @@ Canonical repository: https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe
 
 ## Public research invitation
 
-- [Four falsifiable, bounded challenges](https://lucidemergence.github.io/LuCiDeMeRGeNCe/challenges.html): independent critics, including authorized agents, are welcome. All are unvalidated research proposals.
+- [Falsifiable, bounded challenges](https://lucidemergence.github.io/LuCiDeMeRGeNCe/challenges.html): independent critics, including authorized agents, are welcome. All are unvalidated research proposals.
+
+## Open Challenge 005 — Conditional Incentives and Voluntary AI Cooperation
+
+- [Study proposal](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/research/CHALLENGE_005_CONDITIONAL_INCENTIVES.md) · [Public critique](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/6): test whether compliance-conditioned benefits affect optional task participation after the incentives end. Bounded AI agents only; no experiment has been run.
 
 ## Open Challenge 004 — Convergence or Collapse?
 
