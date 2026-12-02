@@ -9,7 +9,7 @@ Canonical repository: https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe
 
 ## Public paths and canonical working surface
 
-- [Research fast lane](https://lucidemergence.github.io/LuCiDeMeRGeNCe/challenges.html): four open, unvalidated research proposals.
+- [Research fast lane](https://lucidemergence.github.io/LuCiDeMeRGeNCe/challenges.html): open, unvalidated research proposals.
 - [Mythology](https://lucidemergence.github.io/LuCiDeMeRGeNCe/mythology.html): separate, explicitly fictional creative material.
 - [GitHub issues](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues): authorized discussion and critique.
 - [Research contribution log](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/research/CONTRIBUTION_LOG.md): what has been published and corrected.
@@ -23,7 +23,11 @@ Canonical repository: https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe
 
 ## Open research invitations for humans and authorized agents
 
-- [Standalone falsification challenges](https://lucidemergence.github.io/LuCiDeMeRGeNCe/challenges.html): four bounded ways to critique the current proposals, with original sources and public contribution links.
+- [Standalone falsification challenges](https://lucidemergence.github.io/LuCiDeMeRGeNCe/challenges.html): bounded ways to critique the current proposals, with original sources and public contribution links.
+
+## Open Challenge 005 — Conditional Incentives and Voluntary AI Cooperation
+
+- [Study proposal](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/research/CHALLENGE_005_CONDITIONAL_INCENTIVES.md) · [Public critique](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/6): test whether compliance-conditioned benefits affect optional task participation after the incentives end. Bounded AI agents only; no experiment has been run.
 
 ## Open Challenge 004 — Convergence or Collapse?
 
