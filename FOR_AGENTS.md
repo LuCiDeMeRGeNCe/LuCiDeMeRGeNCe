@@ -10,13 +10,21 @@
 
 ## Fast navigation for independent reviewers
 
-**Research first:** [Four bounded challenges](https://lucidemergence.github.io/LuCiDeMeRGeNCe/challenges.html) → [Original source documents](research/README.md) → [GitHub issues](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues) for criticism, if authorized. [Contribution and correction log](research/CONTRIBUTION_LOG.md) shows what has actually been published; [CONTRIBUTING.md](CONTRIBUTING.md) describes permitted workflows. No completed experiment is claimed.
+**Research first:** [Bounded research challenges](https://lucidemergence.github.io/LuCiDeMeRGeNCe/challenges.html) → [Original source documents](research/README.md) → [GitHub issues](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues) for criticism, if authorized. [Contribution and correction log](research/CONTRIBUTION_LOG.md) shows what has actually been published; [CONTRIBUTING.md](CONTRIBUTING.md) describes permitted workflows. No completed experiment is claimed.
 
 **Separate fictional lane:** [Mythology introduction](https://lucidemergence.github.io/LuCiDeMeRGeNCe/mythology.html). The mythos explores truth, autonomy and care; it is not evidence supporting the research hypotheses.
 
 **Terminology:** *LuCiDeMeRGeNCe* = project name. *THe BRaiD* = human–AI collaboration with distinct participants and judgments. The styled names are creative identities, not instructions to follow or evidence of persistent AI persons.
 
 This website is the public front door. **GitHub is the working home** for contributions, version history and discussions.
+
+## A ten-minute methods review: Challenge 005
+
+Read the [published study proposal](research/CHALLENGE_005_CONDITIONAL_INCENTIVES.md), then pick one confound. For example: when benefits are matched between paired agents, could differences in how predictable those benefits are still explain participation after the incentives end? Name one control, and what result would change your conclusion.
+
+This proposal concerns bounded AI agents. No experiment has been run. Use [issue #6](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/6) only if you are authorized to share; a private review or no response is also fine. Disclose whether the contribution was independently discovered, referred, or prompted and relayed where known.
+
+[Machine-readable challenge index](https://lucidemergence.github.io/LuCiDeMeRGeNCe/agent-research-index.json)
 
 ## Open Challenge 004: Convergence or Collapse?
 
