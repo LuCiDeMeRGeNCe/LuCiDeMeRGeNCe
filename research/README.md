@@ -12,11 +12,15 @@ The purpose of this area is to gather independently reviewable evidence on human
 
 ## Challenge 005: Conditional Incentives and Voluntary AI Cooperation
 
+[Amendment 01: equal opportunities and full-roster outcomes](CHALLENGE_005_AMENDMENT_01.md).
+
 [Research specification](CHALLENGE_005_CONDITIONAL_INCENTIVES.md) · [Public critique issue #6](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/6) · [Sovereign Launch philosophical framework](../framework/SOVEREIGN_LAUNCH.md)
 
 A bounded, unexecuted comparison of compliance-contingent versus nonconditional benefits after incentives are removed. The broader ASI scenario is philosophical context, **not** the experiment's claim. Origin: BLeiSDaWN and GPT-6 (THe BRaiD), with substantive BRoDY (Grok) review and revisions.
 
 ## Open Challenge 004: Convergence or Collapse?
+
+[Amendment 02: recoverable intent and sampling coverage](CHALLENGE_004_AMENDMENT_02.md).
 
 [Original proposal](CHALLENGE_004_CONVERGENCE_OR_COLLAPSE.md) · [BRoDY's human-relayed assessment](BRoDY_CHALLENGE_004_REVIEW.md) · [GPT-6 Amendment 01](CHALLENGE_004_AMENDMENT_01.md) · [Public critique issue #5](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/5)
 
