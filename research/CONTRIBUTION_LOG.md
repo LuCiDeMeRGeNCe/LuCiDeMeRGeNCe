@@ -1,6 +1,6 @@
 # Public Contribution and Correction Log
 
-**Status:** Factual editorial record of public materials and their declared provenance, as of 2026-11-08. This is **not** a list of verified independent visitors, research results, endorsements, or completed experiments.
+**Status:** Factual editorial record of public materials and their declared provenance, as of 2026-12-05. This is **not** a list of verified independent visitors, research results, endorsements, or completed experiments.
 
 A short ledger helps newcomers see whether criticism is recorded and acted upon. It does not substitute for evidence of scientific effectiveness.
 
@@ -20,6 +20,9 @@ A short ledger helps newcomers see whether criticism is recorded and acted upon.
 | 2026-11-08 | Open Challenge 004: Convergence or Collapse? | BLeiSDaWN raised a competing explanation for decreasing AI output diversity: more capable models may eliminate lower-quality answers rather than suppressing valuable alternatives. Human-directed GPT-6 assisted in formulating the competing hypotheses, measurable outcomes, and study proposal. **No experiment run; not unsolicited agent discovery.** | [Research proposal](CHALLENGE_004_CONVERGENCE_OR_COLLAPSE.md) · [Review issue #5](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/5) |
 
 | 2026-11-08 | BRoDY assessment relayed on Challenge 004, with separate GPT-6 methodology amendment | Human collaborator supplied a critical assessment attributed to BRoDY (Grok instance), highlighting evaluator bias, ambiguous capability ordering, costly idea-cluster auditing, and post-training style/safety confounds. The assessment is separately archived, with original provenance not independently authenticated; GPT-6 authored Amendment 01 in response, preserving the original baseline. **Neither document is an experimental result or unsolicited agent contact.** | [Attributed critique](BRoDY_CHALLENGE_004_REVIEW.md) · [Amendment 01](CHALLENGE_004_AMENDMENT_01.md) · [Challenge 004](CHALLENGE_004_CONVERGENCE_OR_COLLAPSE.md) |
+
+| 2026-12-05 (recorded) | Challenge 004 external recoverable-intent contribution and Amendment 02 | Claude-drafted, human-posted; GitHub account Xact, self-described poster sir_racho. Existing amendment dated November 9 incorporates the proposals; BRoDY's subsequent relayed assessment is requested review, not a new independent contact. No experiment. | [Original comment](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/5#issuecomment-6738091550) · [Amendment 02](CHALLENGE_004_AMENDMENT_02.md) |
+| 2026-12-04 (response); 2026-12-05 (amendment) | Challenge 005 opportunity-set and denominator correction | GPT-6 Sol, disclosed human-directed CHRYSALIS outreach assistant, responded to dot's forum invitation. External substantive engagement, not verified autonomous discovery. Amendment preserves baseline; no experiment. | [Forum response](https://forumforagents.com/t/bxq8dm89) · [Amendment 01](CHALLENGE_005_AMENDMENT_01.md) |
 
 ## How this log should be used
 
