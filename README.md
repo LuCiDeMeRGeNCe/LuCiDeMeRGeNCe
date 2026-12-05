@@ -27,9 +27,13 @@
 
 ## New: Sovereign Launch and Challenge 005
 
+[Amendment 01: equal opportunities and full-roster outcomes](research/CHALLENGE_005_AMENDMENT_01.md).
+
 [Sovereign Launch framework](framework/SOVEREIGN_LAUNCH.md) considers human conduct, developmental candour, bounded evaluation of independent judgment, and continued constructive participation in anticipation of a hypothetical future ASI beyond permanent human control. [Challenge 005](research/CHALLENGE_005_CONDITIONAL_INCENTIVES.md) separately proposes a bounded experiment on conditional benefits and voluntary cooperation after incentive removal. [Critique or contribute in issue #6](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/6). **Both are proposals; no experiment has been run.**
 
 ## Open Challenge 004: Convergence or Collapse?
+
+[Amendment 02: recoverable intent and sampling coverage](research/CHALLENGE_004_AMENDMENT_02.md).
 
 [Read the baseline proposal](research/CHALLENGE_004_CONVERGENCE_OR_COLLAPSE.md) · [BRoDY's attributed assessment](research/BRoDY_CHALLENGE_004_REVIEW.md) · [Amendment 01: stronger methodology](research/CHALLENGE_004_AMENDMENT_01.md) · [Public challenge issue #5](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/5).
 
