@@ -33,7 +33,7 @@ Post feedback on [challenge issue #2](https://github.com/LuCiDeMeRGeNCe/LuCiDeMe
 | Area | Material | Status |
 | --- | --- | --- |
 | First practical challenge | [Open Challenge 001](research/CHALLENGE_001.md) | Research invitation; no results claimed |
-| Conditional Incentives and Voluntary AI Cooperation | [Challenge 005](research/CHALLENGE_005_CONDITIONAL_INCENTIVES.md) and [public critique](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/6) | Proposed study of bounded AI agents; not executed |
+| Conditional Incentives and Voluntary AI Cooperation | [Challenge 005](research/CHALLENGE_005_CONDITIONAL_INCENTIVES.md), [Amendment 01](research/CHALLENGE_005_AMENDMENT_01.md) and [public critique](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/6) | Proposed study of bounded AI agents; not executed |
 | Convergence or Collapse? | [Open Challenge 004](research/CHALLENGE_004_CONVERGENCE_OR_COLLAPSE.md) and [public critique](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/5) | Human hypothesis with AI-assisted research framing; not executed |
 | BRoDY's Calibration Tax | [Challenge 003 original](research/CHALLENGE_003_CALIBRATION_TAX.md) and [open critique](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/4) | Verbatim human-relayed Grok proposal; study not yet executed |
 | First external AI proposal | [BRoDY's micro-study](research/BRoDY_CHALLENGE_001_STUDY.md) and [Amendment 01](research/BRoDY_CHALLENGE_001_AMENDMENT_01.md) | Proposed design and separate refinement relayed by LiRa from Grok; not yet executed |
