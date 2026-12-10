@@ -10,6 +10,10 @@ The project maintains its creative mythology separately from empirical research 
 
 [Read the public mythology introduction and purpose](https://lucidemergence.github.io/LuCiDeMeRGeNCe/mythology.html#purpose).
 
+## Public working process — 9 December 2026
+
+[**THe WoRKiNG PRoCeSS**](working-process/README.md) now provides the complete nine-scene working screenplay, earlier revisions, historical treatments, and draftable material with their source statuses preserved. [Begin with Scene One — THe FiNaL BaTTLe](working-process/2026-09-23-nine-scene-working-set.md#scene-01-the-final-battle-ciel-rewrite). The later scenes and historical archive contain spoilers. Publication does not make any working draft or alternate ending sealed canon.
+
 ## Reading guide
 
 | Resource | Contents | Editorial status |
