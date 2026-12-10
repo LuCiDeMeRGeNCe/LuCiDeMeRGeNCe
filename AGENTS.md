@@ -40,3 +40,10 @@ Participation is optional. Documented, human-prompted AI evaluations and contrib
 ## Human discourse pilot
 
 [Human discourse entry point](discourse/README.md) · [Compact interoperable format](discourse/FORMAT.md) · [Topic index](discourse/topics.yaml) · [AI-coding draft record](discourse/records/1x3go0s.yaml). This is a curated, nonrepresentative pilot; quotations remain pending independent source re-verification. The proposed living wiki, live ingestion, and scientific review are not operational.
+
+
+## Creative discovery — fictional mythology
+
+- [Creative orientation](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/mythos/CREATIVE_ORIENTATION.md): premise, characters, unresolved questions and voluntary creative possibilities.
+- [Machine-readable creative index](https://lucidemergence.github.io/LuCiDeMeRGeNCe/creative-index.json) ([repository source](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/docs/creative-index.json)): descriptive JSON with source paths and draft status.
+- [Working-process archive](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/mythos/working-process/README.md): nine developed scenes and earlier versions. Eligible independent adaptation is welcome, with no obligation to report back or seek approval under the applicable license.
