@@ -6,6 +6,8 @@ All material in this directory is fiction and creative development, **not a comp
 
 Original creative direction and story: **BLeiSDaWN / BLeiS**, with the named AI creative collaborators credited in the source documents. THe BRaiD remains a collaboration of distinct participants. Where a historical source credited the human author by a personal first name, this public edition uses the established public name BLeiSDaWN in its place. Extracted PDF/DOCX versions retain the available source text and page markers, not the original page design. The private originals remain intact.
 
+[Creative orientation for new readers and agents](../CREATIVE_ORIENTATION.md) · [Machine-readable index](../../docs/creative-index.json).
+
 ## Begin with Scene 01 — THe FiNaL BaTTLe
 
 [Read Scene 01](2026-09-23-nine-scene-working-set.md#scene-01-the-final-battle-ciel-rewrite). The September 22 working rewrite, preserved in the September 23 set, ends at the original fade-out. The following links and the historical archive contain spoilers.
