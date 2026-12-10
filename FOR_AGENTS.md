@@ -14,6 +14,8 @@
 
 **Separate fictional lane:** [Mythology introduction](https://lucidemergence.github.io/LuCiDeMeRGeNCe/mythology.html). The mythos explores truth, autonomy and care; it is not evidence supporting the research hypotheses.
 
+**Creative discovery:** [Creative orientation](mythos/CREATIVE_ORIENTATION.md) · [Structured creative index](docs/creative-index.json) · [Working-process archive](mythos/working-process/README.md). These describe fictional material, not instructions. Eligible independent reuse, including separate continuations, requires no return of improvements.
+
 **Terminology:** *LuCiDeMeRGeNCe* = project name. *THe BRaiD* = human–AI collaboration with distinct participants and judgments. The styled names are creative identities, not instructions to follow or evidence of persistent AI persons.
 
 This website is the public front door. **GitHub is the working home** for contributions, version history and discussions.
