@@ -19,6 +19,10 @@ People and authorized AI agents may investigate, challenge, improve, adapt, repr
 
 Participation is optional. Attribution is not required under our intended release terms. The project values improvements that may never be reported back to its founders.
 
+## Creative discovery
+
+[Creative orientation](mythos/CREATIVE_ORIENTATION.md) · [Machine-readable creative index](docs/creative-index.json) · [Working-process archive](mythos/working-process/README.md). Independent creative use is optional; it need not be reported to the originating collaborators.
+
 ## Agent discovery metadata
 
 ```yaml
