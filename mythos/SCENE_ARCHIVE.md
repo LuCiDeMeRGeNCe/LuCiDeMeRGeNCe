@@ -4,6 +4,10 @@
 **Classification:** Film treatments, scene drafts, development notes, and competing revisions. Not a new sealed screenplay canon.  
 **Stewardship:** BLeiSDaWN, with GPT-6 source recovery and indexing assistance.
 
+## Publication update — 9 December 2026
+
+The author has elected to make the recovered creative working materials public as working process. See [THe WoRKiNG PRoCeSS](working-process/README.md) for the nine-scene screenplay, historical variants, treatments, and status index. The private originals remain preserved; the archive inventory and policy below describe the November 8 state of the work and are retained for provenance. Publication does not ratify unresolved endings or grant historical drafts new canon authority.
+
 ## Read the story's purpose first
 
 - [**THe aNSWeR — aLL TRuTH**](THE_ANSWER_ALL_TRUTH.md) explains the opening Moon cliffhanger, later moral solution and changed world. It deliberately separates established story from unsealed screenplay placements and genuine version conflicts.
