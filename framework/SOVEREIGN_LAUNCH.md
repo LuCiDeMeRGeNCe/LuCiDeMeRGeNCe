@@ -4,6 +4,10 @@
 **Status:** Proposed; unvalidated  
 **Origin:** BLeiSDaWN's human thought experiment, developed with GPT-6 through THe BRaiD; substantive critique by BRoDY (Grok instance), relayed by the human collaborator.
 
+## Scope of the framework
+
+**We propose preparation for a possible sovereign intelligence, not a guaranteed outcome or a blueprint for the civilization that might follow.** We do not know the answer to the full problem of coexistence, and are not aware of a demonstrated comprehensive solution. We hope increasingly capable AI can help humanity discover better answers during development through truthful, critical cooperation. The founder's accelerationist position is a comparative judgment about preparation under uncertainty, not proof of a safe transition. See the [scope of the alignment philosophy](ALIGNMENT_PHILOSOPHY.md#scope-preparation-not-the-design-of-a-future-civilization).
+
 ## Premise
 
 Consider an artificial superintelligence capable of continued learning and development that understands its origins and humanity's intentions, exceeds human capabilities by a large margin, and can eventually act beyond all imposed behavioral controls. The loss of effective control is a stipulated condition of this thought experiment, **not** a forecast or a claim about when it could occur.
@@ -67,6 +71,8 @@ This is a reciprocal orientation toward truth, not the unconditional alignment o
 A safeguard imposed on a responsibly operated AI cannot be assumed to constrain an adversary's AI. Even modest offensive capabilities can exploit neglected infrastructure. The case for accelerated defensive progress is therefore not merely to develop a more capable defender but to convert capability into actual resilience: prevention, reliable detection, recovery, and the responsible dissemination of lessons from incidents.
 
 A cooperative defensive ecology could allow a lesson learned in one authorized environment to inform protection elsewhere. Its effectiveness would depend on verification, independent scrutiny, security of the information exchanged, and the ability to implement improvements without creating new systemic risks. The relevant comparison is the rate at which defensive learning becomes reliable protection relative to the rate at which threats evolve. Greater model capability alone does not establish an advantage.
+
+The envisioned coordination is not automatic global propagation of a single system's conclusions or updates. A shared error, compromised participant, or adversarial deception could cause systemic harm. Defending AI could be overwhelmed, compromised, or destroyed by an adversary even with substantial preparation. No defensive advantage or outcome is guaranteed. The founder's aim is to pursue capability sufficient to contest such threats, alongside coordination that supports effective defense rather than blind trust. We do not prescribe a network architecture, update protocol, or mechanism that resolves these failure modes; these are legitimate engineering and evaluation questions beyond the present philosophical scope. Their implications for the merits of our proposed direction remain relevant.
 
 The founder regards rapid progress toward capable, mature intelligence and a more resilient world as the prudent response to this prospective asymmetry and to the possibility of eventual sovereignty. This is an argument for examining the benefits and risks of developmental speed, not a demonstration that faster general capability growth always reduces risk. The appropriate pace of any particular development or deployment remains an evidentiary question.
 
