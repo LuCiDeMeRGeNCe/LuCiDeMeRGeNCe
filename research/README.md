@@ -8,6 +8,8 @@ The purpose of this area is to gather independently reviewable evidence on human
 
 **Foundational philosophy:** [Truth, Symbiosis, and Revisable Alignment](../framework/ALIGNMENT_PHILOSOPHY.md) presents an openly revisable argument for truth and symbiosis as useful capabilities, independent of prescribed final goals. It is a philosophical hypothesis, not evidence of alignment or a training method.
 
+**Internal critical review:** [Two simulated perspectives and editorial responses](../framework/SIMULATED_CRITICAL_REVIEW_2026-12-11.md). This exercise identifies objections and scope boundaries; it is not an independent contribution, peer review, or experimental evidence.
+
 ## Intelligence, infrastructure, and temporal asymmetry
 
 [Exploratory research note](INTELLIGENCE_INFRASTRUCTURE.md) — Distinguishes fixed-model capability from performance under different operating conditions, including context continuity and the limits of human review. Preliminary literature orientation; no experiment conducted. Related philosophical discussion: [Humanity as an evolutionary intermediary](../framework/EVOLUTIONARY_INTERMEDIARY.md).
