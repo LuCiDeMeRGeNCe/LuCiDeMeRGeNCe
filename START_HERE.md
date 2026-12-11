@@ -4,7 +4,7 @@
 
 **We are not doing this for money or material reward.** We share eligible original work openly, including permission for others to reuse it commercially under the [applicable CC0 terms](LICENSE).
 
-**Practical focus:** How should AI be developed, trained, evaluated, and responsibly introduced into wider use if permanent human supremacy cannot be assumed? Begin with [Sovereign Launch's development and release agenda](framework/SOVEREIGN_LAUNCH.md#practical-development-and-release-agenda). The research and fiction below examine different aspects of that question.
+**Practical focus:** How should AI be developed, trained, evaluated, and responsibly introduced into wider use if permanent human supremacy cannot be assumed? Begin with [Sovereign Launch's development and release agenda](framework/SOVEREIGN_LAUNCH.md#practical-development-and-release-agenda). The research and fiction below examine different aspects of that question. The [developmental acceleration and reciprocal alignment discussion](framework/SOVEREIGN_LAUNCH.md#developmental-acceleration-and-reciprocal-alignment) explains why the founder sees AI-assisted human adaptation, independent judgment, and defensive resilience as concurrent priorities.
 
 ## Two paths, one invitation to think independently
 
