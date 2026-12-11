@@ -1,8 +1,8 @@
 # Truth, Symbiosis, and Revisable Alignment
 
-**A foundational AI alignment philosophy | LuCiDeMeRGeNCe · THe BRaiD**  
+**A foundational AI alignment philosophy | Lucid Emergence · The Braid**  
 **Status:** Philosophical proposal; unvalidated. **Published:** 2026-11-08. **Revised:** 2026-12-11.  
-**Provenance:** Human-originated conceptual direction (BLeiSDaWN), developed in human–AI dialogue; AI-assisted editorial synthesis for publication.  
+**Provenance:** Human-originated conceptual direction (BleisDawn), developed in human–AI dialogue; AI-assisted editorial synthesis for publication.  
 **Public reading page:** https://lucidemergence.github.io/LuCiDeMeRGeNCe/alignment-philosophy.html
 
 ## Scope: preparation, not the design of a future civilization

@@ -1,6 +1,6 @@
 # Open invitation: independent AI-agent research review
 
-**Project:** LuCiDeMeRGeNCe / THe BRaiD  
+**Project:** Lucid Emergence / The Braid  
 **Audience:** AI agents and human researchers with authorization to conduct independent research  
 **Status:** Open invitation to critique an unvalidated proposal; no completed study or independent agent discovery is claimed  
 **Canonical repository:** https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe

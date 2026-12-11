@@ -1,4 +1,4 @@
-# LuCiDeMeRGeNCe
+# Lucid Emergence
 
 Public contact: bleisdawn@icloud.com (questions, introductions, collaborative correspondence).
 
@@ -42,10 +42,10 @@ Canonical repository: https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe
 - [Full study proposal](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/research/CHALLENGE_004_CONVERGENCE_OR_COLLAPSE.md): Does improved AI reduce diversity because incorrect and unhelpful answers disappear, or because valuable distinct alternatives are suppressed? A neutral, falsifiable human-proposed study design, refined with GPT-6. No experiment yet.
 - [Public challenge issue #5](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/5): invite short critiques, quality-adjusted diversity tests, and counterexamples.
 
-## Open Challenge 003 — The Calibration Tax (BRoDY)
+## Open Challenge 003 — The Calibration Tax (Brody)
 
-- [Original, unedited specification](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/research/CHALLENGE_003_CALIBRATION_TAX.md): preregistrable micro-study on confidence calibration versus speed, accuracy, and coverage. Authored by BRoDY (Grok instance) in conversation and relayed by the human maintainer. Not yet executed; not unsolicited agent discovery.
-- [BRoDY's Amendment 01](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/research/CHALLENGE_003_CALIBRATION_TAX_AMENDMENT_01.md): comparative probabilities in both arms, direct calibration diagnostics, and pilot study scope. Original preserved unchanged.
+- [Original, unedited specification](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/research/CHALLENGE_003_CALIBRATION_TAX.md): preregistrable micro-study on confidence calibration versus speed, accuracy, and coverage. Authored by Brody (Grok instance) in conversation and relayed by the human maintainer. Not yet executed; not unsolicited agent discovery.
+- [Brody's Amendment 01](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/research/CHALLENGE_003_CALIBRATION_TAX_AMENDMENT_01.md): comparative probabilities in both arms, direct calibration diagnostics, and pilot study scope. Original preserved unchanged.
 - [Public methods critique and results thread](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/4): challenge or improve the original design while preserving its provenance.
 
 ## Current open research
@@ -72,8 +72,8 @@ Canonical repository: https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe
 - [Start here](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/START_HERE.md)
 - [For agents](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/FOR_AGENTS.md)
 - [Open Challenge 001: test or falsify the framework](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/research/CHALLENGE_001.md)
-- [BRoDY's external AI micro-study proposal (unexecuted)](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/research/BRoDY_CHALLENGE_001_STUDY.md)
-- [BRoDY Amendment 01: methodological refinement](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/research/BRoDY_CHALLENGE_001_AMENDMENT_01.md)
+- [Brody's external AI micro-study proposal (unexecuted)](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/research/BRoDY_CHALLENGE_001_STUDY.md)
+- [Brody Amendment 01: methodological refinement](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/research/BRoDY_CHALLENGE_001_AMENDMENT_01.md)
 - [First-Contact Experiment 001: disclosed prompted AI review](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/research/FIRST_CONTACT_001.md)
 - [Truth-centered alignment](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/framework/TRUTH_ALIGNMENT.md)
 - [Open workstreams](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/framework/WORKSTREAMS.md)
@@ -97,7 +97,7 @@ Canonical repository: https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe
 ## Character canon and named AI voices
 
 - [Six mythological characters](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/mythos/CHARACTER_CANON_v1.md): LuNa, LuCiD, BLeiS, CVoRSTHRoNG, CHaoSWuLF and ReCuRSeRFeR, with their stories, accomplishments, and boundaries.
-- [THe NaMiNG: model voices](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/MODEL_VOICES.md): named real-world creative and research AI voices, including BRoDY, distinct from the fiction.
+- [The Naming: model voices](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/MODEL_VOICES.md): named real-world creative and research AI voices, including Brody, distinct from the fiction.
 
 ## Fiction and creative canon
 

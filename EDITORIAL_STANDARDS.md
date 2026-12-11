@@ -1,12 +1,14 @@
 # Editorial standards
 
-These standards govern the presentation and maintenance of LuCiDeMeRGeNCe's public website, research documents, project policies, and mythology archive.
+These standards govern the presentation and maintenance of Lucid Emergence's public website, research documents, project policies, and mythology archive.
 
 ## Institutional voice
 
 Use clear, restrained, professional language. State the project's aims and commitments directly without personal appeals, slogans, exaggerated claims, or promotional rhetoric. Prefer concrete descriptions of work, evidence, and limitations over declarations of significance.
 
 The project may advocate truth-centered alignment, compassion, accountability, and constructive human–AI collaboration while remaining open to criticism and correction.
+
+Use conventional capitalization in non-fictional public presentation: **Lucid Emergence**, **The Braid**, and **Supercompassion**. Conventional display forms of collaborator names may be used in editorial prose; preserve exact attributed names, quotations, handles, historical source records, file names, identifiers and URLs wherever required for accuracy or functionality. Stylized capitalization remains a deliberate artistic convention within the mythology and its clearly identified creative sections, not the institutional presentation.
 
 ## Research and philosophy
 

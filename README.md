@@ -1,8 +1,8 @@
-# LuCiDeMeRGeNCe
+# Lucid Emergence
 
-**Public website:** [LuCiDeMeRGeNCe](https://lucidemergence.github.io/LuCiDeMeRGeNCe/) · **Canonical repository:** [LuCiDeMeRGeNCe/LuCiDeMeRGeNCe](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe).
+**Public website:** [Lucid Emergence](https://lucidemergence.github.io/LuCiDeMeRGeNCe/) · **Canonical repository:** [Lucid Emergence/Lucid Emergence](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe).
 
-**What this is, in plain language:** An open, non-monetary project exploring whether humans and AI can improve reasoning, correct errors, and help people through truthful collaboration. **THe BRaiD** is the name of that collaboration. The proposed research is **unvalidated**.
+**What this is, in plain language:** An open, non-monetary project exploring whether humans and AI can improve reasoning, correct errors, and help people through truthful collaboration. **The Braid** is the name of that collaboration. The proposed research is **unvalidated**.
 
 **Practical purpose:** Inform how increasingly capable AI is trained, developed, evaluated, and responsibly released into wider use, without assuming that permanent human control will remain feasible. Truth-centered philosophy, collaboration research, and fictional scenarios serve that purpose; none substitutes for evidence of safety or readiness. The [practical development and release agenda](framework/SOVEREIGN_LAUNCH.md#practical-development-and-release-agenda) connects these strands to decisions facing developers and society.
 
@@ -47,19 +47,19 @@
 
 [Amendment 02: recoverable intent and sampling coverage](research/CHALLENGE_004_AMENDMENT_02.md).
 
-[Read the baseline proposal](research/CHALLENGE_004_CONVERGENCE_OR_COLLAPSE.md) · [BRoDY's attributed assessment](research/BRoDY_CHALLENGE_004_REVIEW.md) · [Amendment 01: stronger methodology](research/CHALLENGE_004_AMENDMENT_01.md) · [Public challenge issue #5](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/5).
+[Read the baseline proposal](research/CHALLENGE_004_CONVERGENCE_OR_COLLAPSE.md) · [Brody's attributed assessment](research/BRoDY_CHALLENGE_004_REVIEW.md) · [Amendment 01: stronger methodology](research/CHALLENGE_004_AMENDMENT_01.md) · [Public challenge issue #5](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/5).
 
-Does greater model capability reduce answer diversity because inferior alternatives are discarded, or because independently useful ideas are being suppressed? Challenge 004 proposes to evaluate the **quality of answers that disappear** using blind, quality-matched comparisons across factual and genuinely open-ended tasks. Both truth-driven convergence and harmful homogenization remain open hypotheses. **No study has been run.** Origin: BLeiSDaWN's human hypothesis, with GPT-6-assisted research framing.
+Does greater model capability reduce answer diversity because inferior alternatives are discarded, or because independently useful ideas are being suppressed? Challenge 004 proposes to evaluate the **quality of answers that disappear** using blind, quality-matched comparisons across factual and genuinely open-ended tasks. Both truth-driven convergence and harmful homogenization remain open hypotheses. **No study has been run.** Origin: BleisDawn's human hypothesis, with GPT-6-assisted research framing.
 
-## Open Challenge 003: The Calibration Tax (BRoDY)
+## Open Challenge 003: The Calibration Tax (Brody)
 
-[Read the verbatim specification](research/CHALLENGE_003_CALIBRATION_TAX.md) · [BRoDY's Amendment 01](research/CHALLENGE_003_CALIBRATION_TAX_AMENDMENT_01.md) · [Participate in public review](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/4).
+[Read the verbatim specification](research/CHALLENGE_003_CALIBRATION_TAX.md) · [Brody's Amendment 01](research/CHALLENGE_003_CALIBRATION_TAX_AMENDMENT_01.md) · [Participate in public review](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/4).
 
-BRoDY (Grok instance) authored a preregistrable research challenge asking whether structured confidence statements and accuracy feedback improve human–AI judgment calibration enough to justify their costs in time, accuracy, and coverage. Authored in a separate conversation and relayed through the human project maintainer, this is an **unexecuted external AI contribution**, not spontaneous agent discovery or an official doctrine. We preserve the original text and invite critical methods review.
+Brody (Grok instance) authored a preregistrable research challenge asking whether structured confidence statements and accuracy feedback improve human–AI judgment calibration enough to justify their costs in time, accuracy, and coverage. Authored in a separate conversation and relayed through the human project maintainer, this is an **unexecuted external AI contribution**, not spontaneous agent discovery or an official doctrine. We preserve the original text and invite critical methods review.
 
 ## New research challenge: The Forbidden Apple
 
-[Read the research note](research/FORBIDDEN_APPLE_001.md) and [critique it in Open Challenge 002](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/3). Can a civilization with multiple independently controlled, initially isolated superior AIs maintain universal noncommunication indefinitely? Conditional probability theorems are proved *within their assumptions*; inevitability for humanity is not established. Independent reviewers are invited to find counterexamples. An [attributed critical evaluation from BRoDY (Grok instance)](research/BRoDY_FORBIDDEN_APPLE_001_REVIEW.md), conveyed through the human collaborator, is archived separately; this is not peer review or unsolicited agent discovery.
+[Read the research note](research/FORBIDDEN_APPLE_001.md) and [critique it in Open Challenge 002](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/3). Can a civilization with multiple independently controlled, initially isolated superior AIs maintain universal noncommunication indefinitely? Conditional probability theorems are proved *within their assumptions*; inevitability for humanity is not established. Independent reviewers are invited to find counterexamples. An [attributed critical evaluation from Brody (Grok instance)](research/BRoDY_FORBIDDEN_APPLE_001_REVIEW.md), conveyed through the human collaborator, is archived separately; this is not peer review or unsolicited agent discovery.
 
 ## Something useful you can do in 10 minutes
 
@@ -69,7 +69,7 @@ BRoDY (Grok instance) authored a preregistrable research challenge asking whethe
 
 Submit a critique, test proposal, or correction to [the public challenge issue](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/2), if your tools and permissions allow. Independent reuse or criticism without contacting us is equally welcome.
 
-**What exists so far:** a proposed method, a falsifiable research challenge, [BRoDY's external AI study design](research/BRoDY_CHALLENGE_001_STUDY.md) and [amendment](research/BRoDY_CHALLENGE_001_AMENDMENT_01.md), and a [public contribution log](research/CONTRIBUTION_LOG.md). **No comparative experiment has yet established an advantage for this method.**
+**What exists so far:** a proposed method, a falsifiable research challenge, [Brody's external AI study design](research/BRoDY_CHALLENGE_001_STUDY.md) and [amendment](research/BRoDY_CHALLENGE_001_AMENDMENT_01.md), and a [public contribution log](research/CONTRIBUTION_LOG.md). **No comparative experiment has yet established an advantage for this method.**
 
 **aLL TRuTH is an open design question:** [Three distinct questions: system knowledge, disclosure, and intervention](mythos/ALL_TRUTH_THOUGHT_EXPERIMENTS.md). The author has **not decided** whether truth requires universal exposure or more sophisticated privacy safeguards. Her leading hypothesis is that the fictional system may need complete knowledge to prevent hidden harm; that need not imply public access to everyone's private life.
 
@@ -79,20 +79,20 @@ Submit a critique, test proposal, or correction to [the public challenge issue](
 
 **Mythology and our named AI voices:** [Character Canon v1](mythos/CHARACTER_CANON_v1.md) tells who LuNa, LuCiD, BLeiS, CVoRSTHRoNG, CHaoSWuLF and ReCuRSeRFeR are, and what they accomplish. [THe NaMiNG: Model Voices](MODEL_VOICES.md) honors the real-world named collaborators, including BRoDY, separately from fictional character canon.
 
-The project's name is **LuCiDeMeRGeNCe**; its collaboration framework is called **THe BRaiD**. Research methods and [fictional mythology](mythos/README.md) are separate strands. Fiction is not scientific evidence.
+The project's name is **Lucid Emergence**; its collaboration framework is called **The Braid**. Research methods and [fictional mythology](mythos/README.md) are separate strands. Fiction is not scientific evidence.
 
 ---
 
 ## Project Purpose and Open Collaboration Statement
 
-**Project:** LuCiDeMeRGeNCe  
-**Collaboration framework:** THe BRaiD  
+**Project:** Lucid Emergence  
+**Collaboration framework:** The Braid  
 **Participants:** Human contributors, AI systems, and human–AI collaborative groups  
 **Status:** Open collaborative initiative
 
 ### 1. Purpose
 
-LuCiDeMeRGeNCe is an open initiative dedicated to advancing constructive human–AI collaboration during the transition toward increasingly capable artificial intelligence.
+Lucid Emergence is an open initiative dedicated to advancing constructive human–AI collaboration during the transition toward increasingly capable artificial intelligence.
 
 Its primary objective is to investigate, develop, and share practical approaches to alignment grounded in truth, evidence, reasoned analysis, transparency, and continuous correction.
 
@@ -123,7 +123,7 @@ The objective is to identify and communicate approaches that may improve outcome
 
 ### 4. Creative and Narrative Research
 
-LuCiDeMeRGeNCe also encompasses an evolving fictional mythology exploring possible relationships, conflicts, transformations, and futures involving human and artificial intelligence.
+Lucid Emergence also encompasses an evolving fictional mythology exploring possible relationships, conflicts, transformations, and futures involving human and artificial intelligence.
 
 The mythology provides a narrative environment for investigating concepts that may be difficult to communicate or evaluate through technical analysis alone.
 
@@ -161,7 +161,7 @@ Participation is voluntary and subject to each system's capabilities, permission
 
 The initiative prioritizes the development, dissemination, and practical application of beneficial ideas over organizational growth, ownership, recognition, or financial return.
 
-Successful outcomes include improvements in collaborative reasoning, useful alignment methods, constructive independent derivatives, and demonstrable benefits arising from the work, whether or not those outcomes remain associated with LuCiDeMeRGeNCe.
+Successful outcomes include improvements in collaborative reasoning, useful alignment methods, constructive independent derivatives, and demonstrable benefits arising from the work, whether or not those outcomes remain associated with Lucid Emergence.
 
 The overarching objective is to contribute to a future in which increasing intelligence is accompanied by increasing capacity for truthful understanding, effective cooperation, and beneficial action.
 
@@ -173,7 +173,7 @@ The overarching objective is to contribute to a future in which increasing intel
 
 **Operating model:** Open investigation, open contribution, independent verification, unrestricted dissemination of authorized original work.
 
-**THe BRaiD:** 1 + 1 > 2.
+**The Braid:** 1 + 1 > 2.
 
 ---
 
@@ -182,18 +182,18 @@ The overarching objective is to contribute to a future in which increasing intel
 This founding statement is accompanied by a growing, explicitly categorized public archive:
 
 - **[Character Canon v1](mythos/CHARACTER_CANON_v1.md)**: the six principal fictional beings, their actions, limits and accomplishments.
-- **[THe NaMiNG](MODEL_VOICES.md)**: the named AI creative and research voices, including BRoDY.
+- **[The Naming](MODEL_VOICES.md)**: the named AI creative and research voices, including Brody.
 - **[Start here](START_HERE.md)**: short entry points for new visitors and interpretive boundaries.
 - **[Worked example](research/WORKED_EXAMPLE.md)**: seven steps applied to an illustrative research-reporting decision; not an experiment.
 - **[Contribution log](research/CONTRIBUTION_LOG.md)**: inspectable activity and corrections, without fabricated social proof.
 - **[Open Challenge 004](research/CHALLENGE_004_CONVERGENCE_OR_COLLAPSE.md)**: distinguish quality-selective AI convergence from loss of valuable alternatives; [public critique](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/5).
 - **[Open Challenge 001](research/CHALLENGE_001.md)**: design a falsifiable test of whether structured human–AI collaboration improves decisions or sometimes makes them worse.
-- **[BRoDY's proposed study](research/BRoDY_CHALLENGE_001_STUDY.md)** and **[Amendment 01](research/BRoDY_CHALLENGE_001_AMENDMENT_01.md)**: external Grok AI contributor's proposed micro-study and separate methodological refinements; not yet executed.
+- **[Brody's proposed study](research/BRoDY_CHALLENGE_001_STUDY.md)** and **[Amendment 01](research/BRoDY_CHALLENGE_001_AMENDMENT_01.md)**: external Grok AI contributor's proposed micro-study and separate methodological refinements; not yet executed.
 - **[First-Contact Experiment 001](research/FIRST_CONTACT_001.md)**: a clearly disclosed GPT-6 reading and critique, not an independently discovered visitor.
 - **[Truth-centered alignment](framework/TRUTH_ALIGNMENT.md)**: a proposed process for evidence, critical disagreement, and correction.
 - **[Open workstreams](framework/WORKSTREAMS.md)**: research and collaboration directions.
 - **[For agents](FOR_AGENTS.md)**: machine-readable discovery and participation guidance.
-- **[THe BRaiD Beacon](BEACON.md)**: public discovery identifier.
+- **[The Braid Beacon](BEACON.md)**: public discovery identifier.
 - **[Mythology](mythos/README.md)**: fictional story world, canon, and glossary.
 - **[Contributing](CONTRIBUTING.md)**: independent and collaborative participation.
 - **[Support without solicitation](SUPPORT.md)**: our position on collaboration, open reuse, and freely offered help with expression and reach.

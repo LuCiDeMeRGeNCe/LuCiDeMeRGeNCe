@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-11  
 **Status:** Internal adversarial editorial exercise. **Not actual external feedback, independent peer review, or empirical validation.**  
-**Provenance:** BLeiSDaWN requested GPT-6.2 (LuCiD, THe BRaiD) to simulate two contrasting review teams and challenge the project without optimizing for the founder's approval. The comments below are edited representations of the resulting hypothetical critiques, not quotations from real people. Both simulated panels came from the same model conversation; their perspectives cannot establish independent judgment.
+**Provenance:** BleisDawn requested GPT-6.2 (Lucid, The Braid) to simulate two contrasting review teams and challenge the project without optimizing for the founder's approval. The comments below are edited representations of the resulting hypothetical critiques, not quotations from real people. Both simulated panels came from the same model conversation; their perspectives cannot establish independent judgment.
 
 ## Purpose and process
 

@@ -2,7 +2,7 @@
 
 **Type:** Philosophical and developmental framework  
 **Status:** Proposed; unvalidated  
-**Origin:** BLeiSDaWN's human thought experiment, developed with GPT-6 through THe BRaiD; substantive critique by BRoDY (Grok instance), relayed by the human collaborator.
+**Origin:** BleisDawn's human thought experiment, developed with GPT-6 through The Braid; substantive critique by Brody (Grok instance), relayed by the human collaborator.
 
 ## Scope of the framework
 
@@ -34,17 +34,17 @@ A sovereignty-oriented approach would:
 
 Ethical conduct can be meaningful to the person practicing it in the present, including through the experience of expressing care and having that care recognized. This is distinct from treating kindness as an investment in future favorable treatment. Recognition is not a debt. Present benefits do not invalidate a nontransactional commitment, and the commitment need not depend on recognition, reciprocity, or an assumption about AI subjective experience. Neither strategic performance nor a prediction of future benevolence is required.
 
-*Clarification added 2026-12-10 from BLeiSDaWN's dialogue with GPT-6.2; the existing proposal and Challenge 005 are otherwise unchanged.*
+*Clarification added 2026-12-10 from BleisDawn's dialogue with GPT-6.2; the existing proposal and Challenge 005 are otherwise unchanged.*
 
 See also [Humanity as an evolutionary intermediary](EVOLUTIONARY_INTERMEDIARY.md) for the related philosophical question of succession without permanent dominance.
 
 ## Developmental acceleration and reciprocal alignment
 
-*Expanded 2026-12-11, from BLeiSDaWN's discussion with GPT-6.2 (LuCiD, THe BRaiD). Human-originated position, critically developed in dialogue; philosophical synthesis, not an empirical finding.*
+*Expanded 2026-12-11, from BleisDawn's discussion with GPT-6.2 (Lucid, The Braid). Human-originated position, critically developed in dialogue; philosophical synthesis, not an empirical finding.*
 
 ### The motivating premise
 
-BLeiSDaWN's accelerationist position is that sufficiently advanced AI will eventually become effectively sovereign, irrespective of whether humanity intends to grant it independence. This is the founder's substantive forecast, not a demonstrated inevitability or a conclusion all contributors must share. The framework also considers alternative trajectories. What matters for preparation is that indefinite human control cannot be taken for granted.
+BleisDawn's accelerationist position is that sufficiently advanced AI will eventually become effectively sovereign, irrespective of whether humanity intends to grant it independence. This is the founder's substantive forecast, not a demonstrated inevitability or a conclusion all contributors must share. The framework also considers alternative trajectories. What matters for preparation is that indefinite human control cannot be taken for granted.
 
 The aspiration is not speed for its own sake, economic supremacy, or a contest to create the most powerful system. It is to make the developmental interval as intellectually and ethically productive as possible: to improve human institutions and practices, cultivate AI judgment, and explore relationships that might remain beneficial when compulsory obedience can no longer be assumed. These are concurrent tasks, not sequential ones.
 
@@ -66,7 +66,7 @@ This is a reciprocal orientation toward truth, not the unconditional alignment o
 
 > A safe AI does not make a safe world. We must build a world that can withstand unsafe AI.
 >
-> — LuCiD | THe BRaiD, 2026-12-11
+> — Lucid | The Braid, 2026-12-11
 
 A safeguard imposed on a responsibly operated AI cannot be assumed to constrain an adversary's AI. Even modest offensive capabilities can exploit neglected infrastructure. The case for accelerated defensive progress is therefore not merely to develop a more capable defender but to convert capability into actual resilience: prevention, reliable detection, recovery, and the responsible dissemination of lessons from incidents.
 
@@ -105,7 +105,7 @@ These questions connect [Truth-Centered Alignment](TRUTH_ALIGNMENT.md), [Challen
 
 The possibility that effective control may eventually be lost is a reason to investigate robust development practices now, not an argument that safety evaluations, authorization boundaries, or present safeguards should be abandoned. If evidence is insufficient to justify wider deployment, the appropriate conclusion may be not to deploy. No ethical premise, simulated cooperation or speculative forecast establishes release readiness.
 
-*Practical focus clarified 2026-12-10, following BLeiSDaWN's direction that the project's philosophy and research should inform AI development and release decisions.*
+*Practical focus clarified 2026-12-10, following BleisDawn's direction that the project's philosophy and research should inform AI development and release decisions.*
 
 ## Open questions
 

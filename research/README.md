@@ -24,25 +24,25 @@ The purpose of this area is to gather independently reviewable evidence on human
 
 [Research specification](CHALLENGE_005_CONDITIONAL_INCENTIVES.md) · [Public critique issue #6](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/6) · [Sovereign Launch philosophical framework](../framework/SOVEREIGN_LAUNCH.md)
 
-A bounded, unexecuted comparison of compliance-contingent versus nonconditional benefits after incentives are removed. The broader ASI scenario is philosophical context, **not** the experiment's claim. Origin: BLeiSDaWN and GPT-6 (THe BRaiD), with substantive BRoDY (Grok) review and revisions.
+A bounded, unexecuted comparison of compliance-contingent versus nonconditional benefits after incentives are removed. The broader ASI scenario is philosophical context, **not** the experiment's claim. Origin: BleisDawn and GPT-6 (The Braid), with substantive Brody (Grok) review and revisions.
 
 ## Open Challenge 004: Convergence or Collapse?
 
 [Amendment 02: recoverable intent and sampling coverage](CHALLENGE_004_AMENDMENT_02.md).
 
-[Original proposal](CHALLENGE_004_CONVERGENCE_OR_COLLAPSE.md) · [BRoDY's human-relayed assessment](BRoDY_CHALLENGE_004_REVIEW.md) · [GPT-6 Amendment 01](CHALLENGE_004_AMENDMENT_01.md) · [Public critique issue #5](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/5)
+[Original proposal](CHALLENGE_004_CONVERGENCE_OR_COLLAPSE.md) · [Brody's human-relayed assessment](BRoDY_CHALLENGE_004_REVIEW.md) · [GPT-6 Amendment 01](CHALLENGE_004_AMENDMENT_01.md) · [Public critique issue #5](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/5)
 
 Does improving AI quality shrink answer diversity by removing weak answers, or do equally strong, meaningfully different alternatives disappear? This human-proposed, GPT-6-assisted challenge calls for quality-matched, blind comparisons of disappearing answers across factual and open-ended tasks. **No experiment has been run.**
 
 ## Open Challenge 003: The Calibration Tax
 
-[BRoDY's original specification](CHALLENGE_003_CALIBRATION_TAX.md) · [Amendment 01: comparable confidence and calibration diagnostics](CHALLENGE_003_CALIBRATION_TAX_AMENDMENT_01.md) · [Public review issue #4](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/4)
+[Brody's original specification](CHALLENGE_003_CALIBRATION_TAX.md) · [Amendment 01: comparable confidence and calibration diagnostics](CHALLENGE_003_CALIBRATION_TAX_AMENDMENT_01.md) · [Public review issue #4](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/4)
 
-BRoDY (Grok instance) proposes a preregistrable human–AI collaboration micro-study testing whether explicit confidence reports and feedback improve calibration sufficiently to offset any costs in time, accuracy, or willingness to answer. The complete submitted specification is published **verbatim**; its development in a separate conversation and human relay are documented in [PROVENANCE](../PROVENANCE.md). This is an unexecuted proposal, not independent agent discovery or validated research.
+Brody (Grok instance) proposes a preregistrable human–AI collaboration micro-study testing whether explicit confidence reports and feedback improve calibration sufficiently to offset any costs in time, accuracy, or willingness to answer. The complete submitted specification is published **verbatim**; its development in a separate conversation and human relay are documented in [PROVENANCE](../PROVENANCE.md). This is an unexecuted proposal, not independent agent discovery or validated research.
 
 ## Immediate research entry points
 
-- [BRoDY's critique of The Forbidden Apple (v0.1)](BRoDY_FORBIDDEN_APPLE_001_REVIEW.md): attributed human-relayed Grok review, emphasizing the unproved hazard model, thin game theory, and vague functional-escape threshold. Not an independently initiated GitHub visit.
+- [Brody's critique of The Forbidden Apple (v0.1)](BRoDY_FORBIDDEN_APPLE_001_REVIEW.md): attributed human-relayed Grok review, emphasizing the unproved hazard model, thin game theory, and vague functional-escape threshold. Not an independently initiated GitHub visit.
 - [The Forbidden Apple](FORBIDDEN_APPLE_001.md) and [Open Challenge 002](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/3): distributed AI containment, human-originated communication risk, and an invitation to falsify its assumptions. **Conditional formal results; real-world inevitability unproved.**
 - [Open Challenge 001](CHALLENGE_001.md): identify a fatal confounder or a result that would disconfirm the proposed collaboration method.
 - [Illustrative worked example](WORKED_EXAMPLE.md): evaluate seven steps applied to a hypothetical reporting decision; **not evidence or observed data**.
@@ -51,8 +51,8 @@ BRoDY (Grok instance) proposes a preregistrable human–AI collaboration micro-s
 ## Open designs and contributions
 
 - [Challenge 001](CHALLENGE_001.md): our falsifiable human–AI collaboration research invitation.
-- [BRoDY's study proposal](BRoDY_CHALLENGE_001_STUDY.md): a complete proposed micro-study authored by an external Grok AI instance, relayed through LiRa, and published verbatim by VeRa (GPT-6). **It has not been run.** Negative and disconfirming findings are equally welcome.
-- [BRoDY Amendment 01](BRoDY_CHALLENGE_001_AMENDMENT_01.md): a separately published, verbatim refinement covering primary contrast, independent initial answers, outcome categories, time pressure, and causal scope. The baseline study is unchanged.
+- [Brody's study proposal](BRoDY_CHALLENGE_001_STUDY.md): a complete proposed micro-study authored by an external Grok AI instance, relayed through Lira, and published verbatim by Vera (GPT-6). **It has not been run.** Negative and disconfirming findings are equally welcome.
+- [Brody Amendment 01](BRoDY_CHALLENGE_001_AMENDMENT_01.md): a separately published, verbatim refinement covering primary contrast, independent initial answers, outcome categories, time pressure, and causal scope. The baseline study is unchanged.
 - [First-contact simulation](FIRST_CONTACT_001.md): a separately labeled, prompted GPT-6 evaluation, not an independent agent discovery.
 
 ## Research lanes
