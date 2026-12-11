@@ -52,7 +52,7 @@ Expose weaknesses, ambiguous claims and difficult objections before encountering
 
 **Simulated criticism:** The founder treats loss of human control as inevitable and advocates acceleration toward it, despite uncertainty. Shepherding may be an appealing name for a dangerous surrender of agency.
 
-**Response:** The founder's expectation of eventual sovereignty is a substantive forecast, not an established result. His position is that the comparatively prudent course is to prepare for it through truthful cooperation, human adaptation and the development of capable defensive systems. We welcome comparisons with alternatives, including continued control, restricted development and other governance approaches. Their feasibility, risks and benefits cannot be resolved by a philosophical label. The founder's preferred trajectory remains open to criticism.
+**Response:** The founder's expectation of eventual sovereignty is a substantive forecast, not an established result. The founder's position is that the comparatively prudent course is to prepare for it through truthful cooperation, human adaptation and the development of capable defensive systems. We welcome comparisons with alternatives, including continued control, restricted development and other governance approaches. Their feasibility, risks and benefits cannot be resolved by a philosophical label. The founder's preferred trajectory remains open to criticism.
 
 ### B2 — Consent and moral standing
 
