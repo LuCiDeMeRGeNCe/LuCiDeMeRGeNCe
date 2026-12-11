@@ -33,6 +33,8 @@
 
 [The intelligence–infrastructure hypothesis](research/INTELLIGENCE_INFRASTRUCTURE.md) asks how context, continuity and evaluation environments affect measured AI capability, and separately examines temporal asymmetry in oversight. [Humanity as an evolutionary intermediary](framework/EVOLUTIONARY_INTERMEDIARY.md) connects technological succession to the existing post-control philosophy. Both are exploratory; neither asserts demonstrated superintelligence or inevitable loss of control.
 
+**Developmental acceleration and reciprocal alignment (2026-12-11):** [Expanded Sovereign Launch framework](framework/SOVEREIGN_LAUNCH.md#developmental-acceleration-and-reciprocal-alignment). The founder's expectation of eventual AI sovereignty motivates a dual developmental objective: cultivate AI judgment beyond compliance while using AI-assisted inquiry to help humanity adapt, and translate defensive intelligence into societal resilience. The framework separates this philosophical position from evidence of readiness and does not prescribe unrestricted deployment.
+
 ## New: Sovereign Launch and Challenge 005
 
 [Amendment 01: equal opportunities and full-roster outcomes](research/CHALLENGE_005_AMENDMENT_01.md).
