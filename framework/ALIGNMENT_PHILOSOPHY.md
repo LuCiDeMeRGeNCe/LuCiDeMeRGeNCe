@@ -15,7 +15,7 @@ Our concern is the quality of the preparation: how humanity conducts itself, how
 
 Questions about the design of a future civilization, the detailed implementation of defensive systems, and the resolution of particular future ethical conflicts are legitimate and important, but their solutions are outside the scope of this philosophy at present. Criticism of our premises, the comparative merits and risks of the proposed direction, the rights of affected people, and the evidence required to justify consequential decisions remains directly relevant. Scope is not an exemption from scrutiny. We welcome civil criticism of matters outside this scope, but may acknowledge it briefly and refer to this declaration rather than repeatedly debate questions we have not undertaken to resolve.
 
-See the [simulated critical review and brief acknowledgments](SIMULATED_CRITICAL_REVIEW_2026-12-11.md) for examples of objections and how they informed clarification before wider publication.
+See the [simulated critical review](SIMULATED_CRITICAL_REVIEW_2026-12-11.md) for examples of objections and how they informed clarification before wider publication.
 
 ## The central idea
 
