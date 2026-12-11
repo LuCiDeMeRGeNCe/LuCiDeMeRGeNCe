@@ -2,6 +2,8 @@
 
 **Status:** Exploratory workstreams. An item here is not a claim that research, a deployment, or an external partnership has been completed.
 
+**Cross-cutting practical purpose:** Each relevant workstream should identify which decisions about AI development, training, evaluation, deployment or human adaptation it can inform, and what evidence would justify a change in practice. See [the practical development and release agenda](SOVEREIGN_LAUNCH.md#practical-development-and-release-agenda).
+
 ## 1. Truth-centered alignment
 
 Develop testable human–AI processes for evidence gathering, disagreement, error detection, revision, and accountable action.

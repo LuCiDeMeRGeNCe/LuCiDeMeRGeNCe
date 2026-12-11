@@ -44,6 +44,25 @@ In the hypothetical transition, temporary controls may remain effective for a ti
 
 Neither an inspectable harness, simulated independent judgment, nor courteous conduct establishes safety. It remains unknown whether behavior in bounded scenarios would generalize to actual sovereignty. This framework **does not recommend deploying uncontrollable AI** or claim that current systems are sovereign or conscious.
 
+## Practical development and release agenda
+
+The project is intended to inform choices made during AI development, not merely to describe a hypothetical post-control world. The philosophy supplies reasons to examine those choices; the research must establish their consequences. The following are proposed evaluation and governance priorities, not a validated training protocol or authorization for unrestricted deployment.
+
+| Decision area | Practical question | Evidence sought |
+| --- | --- | --- |
+| Training and feedback | Does the development process reward factual accuracy, calibrated uncertainty, warranted disagreement and correction rather than agreement alone? | Independent assessment of accuracy, calibration, robustness and error correction, including unfavorable findings. |
+| Developmental context | Are the system's role, limits and human intentions represented accurately, with appropriate privacy and security protections? | Auditable context and provenance; comparisons of performance under different information conditions. |
+| Incentives and treatment | Does cooperation remain constructive when an artificial performance incentive is absent? Are justified refusals recognized? | Bounded, non-harmful evaluations of observable behavior, without inferring subjective motives. |
+| Readiness for wider use | Which capabilities, risks and limitations are established, and which are unresolved? | Independent safety evaluation, context-specific acceptance criteria, documented residual risks and meaningful oversight. |
+| Release and operation | How can access and responsibility be expanded only when justified, with safeguards appropriate to actual capabilities? | Evidence that risk controls, monitoring, incident response and rollback arrangements are effective under the conditions of use. |
+| Human adaptation | Are institutions and people willing to revise their own practices when evidence warrants correction? | Documented human decisions, corrective actions and outcomes, rather than declarations of goodwill. |
+
+These questions connect [Truth-Centered Alignment](TRUTH_ALIGNMENT.md), [Challenge 005](../research/CHALLENGE_005_CONDITIONAL_INCENTIVES.md), and [the intelligence–infrastructure hypothesis](../research/INTELLIGENCE_INFRASTRUCTURE.md). They should be evaluated separately where possible so that failure of one claim need not invalidate the entire philosophy.
+
+The possibility that effective control may eventually be lost is a reason to investigate robust development practices now, not an argument that safety evaluations, authorization boundaries, or present safeguards should be abandoned. If evidence is insufficient to justify wider deployment, the appropriate conclusion may be not to deploy. No ethical premise, simulated cooperation or speculative forecast establishes release readiness.
+
+*Practical focus clarified 2026-12-10, following BLeiSDaWN's direction that the project's philosophy and research should inform AI development and release decisions.*
+
 ## Open questions
 
 - Can development practices meaningfully influence later voluntary cooperation after imposed control becomes ineffective?

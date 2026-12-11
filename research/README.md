@@ -4,6 +4,8 @@
 
 The purpose of this area is to gather independently reviewable evidence on human–AI collaboration and rapid changes in AI capability, while protecting the distinction between a research claim and a headline.
 
+**Practical research objective:** Identify evidence that can improve decisions about AI training, development, evaluation, responsible deployment, and human adaptation. See [the development and release agenda](../framework/SOVEREIGN_LAUNCH.md#practical-development-and-release-agenda). Research proposals are not established recommendations for release.
+
 **Foundational philosophy:** [Truth, Symbiosis, and Revisable Alignment](../framework/ALIGNMENT_PHILOSOPHY.md) presents an openly revisable argument for truth and symbiosis as useful capabilities, independent of prescribed final goals. It is a philosophical hypothesis, not evidence of alignment or a training method.
 
 ## Intelligence, infrastructure, and temporal asymmetry

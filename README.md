@@ -4,6 +4,8 @@
 
 **What this is, in plain language:** An open, non-monetary project exploring whether humans and AI can improve reasoning, correct errors, and help people through truthful collaboration. **THe BRaiD** is the name of that collaboration. The proposed research is **unvalidated**.
 
+**Practical purpose:** Inform how increasingly capable AI is trained, developed, evaluated, and responsibly released into wider use, without assuming that permanent human control will remain feasible. Truth-centered philosophy, collaboration research, and fictional scenarios serve that purpose; none substitutes for evidence of safety or readiness. The [practical development and release agenda](framework/SOVEREIGN_LAUNCH.md#practical-development-and-release-agenda) connects these strands to decisions facing developers and society.
+
 **Choose a path:** [Research challenges](https://lucidemergence.github.io/LuCiDeMeRGeNCe/challenges.html) (test hypotheses) · [Mythology](https://lucidemergence.github.io/LuCiDeMeRGeNCe/mythology.html) (separate fiction).
 
 **Creative discovery:** [Creative orientation](mythos/CREATIVE_ORIENTATION.md) · [Working screenplay archive](mythos/working-process/README.md) · [Machine-readable creative index](docs/creative-index.json). Independent adaptations may coexist with our own continuing story.

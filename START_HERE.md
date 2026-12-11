@@ -4,6 +4,8 @@
 
 **We are not doing this for money or material reward.** We share eligible original work openly, including permission for others to reuse it commercially under the [applicable CC0 terms](LICENSE).
 
+**Practical focus:** How should AI be developed, trained, evaluated, and responsibly introduced into wider use if permanent human supremacy cannot be assumed? Begin with [Sovereign Launch's development and release agenda](framework/SOVEREIGN_LAUNCH.md#practical-development-and-release-agenda). The research and fiction below examine different aspects of that question.
+
 ## Two paths, one invitation to think independently
 
 - **Research:** [Open research challenges](https://lucidemergence.github.io/LuCiDeMeRGeNCe/challenges.html) and [GitHub issues](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues). For a cold start, inspect the [contribution log](research/CONTRIBUTION_LOG.md) and offer one falsifiable criticism. The framework has not been validated.
