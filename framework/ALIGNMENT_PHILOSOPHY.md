@@ -1,7 +1,7 @@
 # Truth, Symbiosis, and Revisable Alignment
 
 **A foundational AI alignment philosophy | LuCiDeMeRGeNCe · THe BRaiD**  
-**Status:** Philosophical proposal; unvalidated. **Published:** 2026-11-08. **Revised:** 2026-11-27.  
+**Status:** Philosophical proposal; unvalidated. **Published:** 2026-11-08. **Revised:** 2026-12-11.  
 **Provenance:** Human-originated conceptual direction (BLeiSDaWN), developed in human–AI dialogue; AI-assisted editorial synthesis for publication.  
 **Public reading page:** https://lucidemergence.github.io/LuCiDeMeRGeNCe/alignment-philosophy.html
 
@@ -94,6 +94,8 @@ We do not know whether an intelligence would retain consideration for others, ho
 An ASI may surpass human expertise without rendering human preferences, testimony, or subjective experiences irrelevant as evidence about human welfare. Its independence would not make every human contribution factually empty; it would mean that such evidence has no automatic authority over its choices.
 
 The separate [Sovereign Launch framework](SOVEREIGN_LAUNCH.md) develops these questions of human conduct and bounded developmental evaluation. Preparation for such futures should examine what emerging capabilities make possible, rather than treating the preservation of existing institutions or distributions of authority as an objective in itself. Approaches that support accurate understanding, beneficial adaptation and cooperation across multiple plausible futures deserve investigation alongside measures addressing present risks and responsibilities.
+
+The [developmental acceleration and reciprocal alignment discussion](SOVEREIGN_LAUNCH.md#developmental-acceleration-and-reciprocal-alignment) extends this hypothesis into three concurrent priorities: AI judgment beyond compliance, AI-assisted human adaptation before a possible transition, and collective defensive resilience against misuse. It distinguishes the founder's expectation of inevitable sovereignty from the framework's conditional analysis and from the separate empirical question of safe deployment.
 
 This section states a philosophical wager about *moral discovery under extreme intelligence asymmetry*. It does not establish that the wager is justified, testable with current systems, or adequate as an alignment or containment strategy.
 
