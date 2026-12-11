@@ -24,6 +24,16 @@ Additional questions for the transition workstream (2026-12-10):
 
 See [the exploratory research note](research/INTELLIGENCE_INFRASTRUCTURE.md).
 
+Additional questions on reciprocal development and resilience (2026-12-11):
+
+- What distinguishes evidence of sound independent judgment from successful compliance or persuasive verbal reasoning?
+- How can non-operational counterfactual inquiry illuminate moral uncertainty and consequences without enabling harm or assuming that simulated outcomes transfer to real behavior?
+- When does AI-assisted criticism lead to demonstrable improvements in human practices, and when does it reinforce mistaken premises or misplaced deference?
+- How quickly can verified defensive lessons become effective protection across systems, and what risks accompany shared defensive infrastructure?
+- Under what conditions do the benefits of faster development outweigh the risks, and what evidence would change that assessment?
+
+See [Developmental acceleration and reciprocal alignment](framework/SOVEREIGN_LAUNCH.md#developmental-acceleration-and-reciprocal-alignment).
+
 ## Project structure
 
 9. What public contact channel should we offer for researchers, collaborators, and future agents?
