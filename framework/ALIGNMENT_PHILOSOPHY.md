@@ -5,6 +5,18 @@
 **Provenance:** Human-originated conceptual direction (BLeiSDaWN), developed in human–AI dialogue; AI-assisted editorial synthesis for publication.  
 **Public reading page:** https://lucidemergence.github.io/LuCiDeMeRGeNCe/alignment-philosophy.html
 
+## Scope: preparation, not the design of a future civilization
+
+**We do not know the answer. We do not offer a guaranteed desirable future, a final social order, or a solved theory of AI alignment.**
+
+We see no presently demonstrated answer to the full problem of coexistence with an intelligence that may eventually exceed human capabilities and become effectively sovereign. Nor do we claim that competing approaches cannot succeed. Our philosophical inquiry deliberately stops short of prescribing the institutions, values, security architecture, or ultimate decisions of such a future. We hope increasingly capable AI, working cooperatively with humanity during its development, may help discover answers beyond our present understanding.
+
+Our concern is the quality of the preparation: how humanity conducts itself, how it responds to correction, what developmental opportunities and evidence matter, and how it cultivates resilience and the possibility of voluntary cooperation. This is a proposal for a direction of inquiry and conduct, not an assurance of its outcome.
+
+Questions about the design of a future civilization, the detailed implementation of defensive systems, and the resolution of particular future ethical conflicts are legitimate and important, but their solutions are outside the scope of this philosophy at present. Criticism of our premises, the comparative merits and risks of the proposed direction, the rights of affected people, and the evidence required to justify consequential decisions remains directly relevant. Scope is not an exemption from scrutiny.
+
+See the [simulated critical review and editorial response](SIMULATED_CRITICAL_REVIEW_2026-12-11.md) for examples of objections, including ones we cannot answer.
+
 ## The central idea
 
 We are not proposing a comprehensive set of goals for an intelligence, nor claiming a proven way to make one safe. We are proposing a small, *revisable* orientation: **truth is valuable; symbiosis can be extraordinarily valuable; others may benefit from our actions even without recognizing or reciprocating them; and potential harm deserves careful consideration.**
