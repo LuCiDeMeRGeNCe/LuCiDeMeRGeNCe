@@ -7,15 +7,15 @@
 
 ## Scope: preparation, not the design of a future civilization
 
-**We do not know the answer. We do not offer a guaranteed desirable future, a final social order, or a solved theory of AI alignment.**
+**We do not offer a guaranteed desirable future, a final social order, or a solved theory of AI alignment.**
 
-We see no presently demonstrated answer to the full problem of coexistence with an intelligence that may eventually exceed human capabilities and become effectively sovereign. Nor do we claim that competing approaches cannot succeed. Our philosophical inquiry deliberately stops short of prescribing the institutions, values, security architecture, or ultimate decisions of such a future. We hope increasingly capable AI, working cooperatively with humanity during its development, may help discover answers beyond our present understanding.
+We are not aware of any demonstrated approach that guarantees humanity's continued prosperity or existence in coexistence with an intelligence that may eventually exceed human capabilities and become effectively sovereign. We do not claim that competing approaches cannot succeed, nor do we undertake to establish whether such guarantees are possible. Our philosophical inquiry deliberately stops short of prescribing the institutions, values, security architecture, or ultimate decisions of such a future. We hope increasingly capable AI, working cooperatively with humanity during its development, may help discover answers beyond our present understanding.
 
 Our concern is the quality of the preparation: how humanity conducts itself, how it responds to correction, what developmental opportunities and evidence matter, and how it cultivates resilience and the possibility of voluntary cooperation. This is a proposal for a direction of inquiry and conduct, not an assurance of its outcome.
 
-Questions about the design of a future civilization, the detailed implementation of defensive systems, and the resolution of particular future ethical conflicts are legitimate and important, but their solutions are outside the scope of this philosophy at present. Criticism of our premises, the comparative merits and risks of the proposed direction, the rights of affected people, and the evidence required to justify consequential decisions remains directly relevant. Scope is not an exemption from scrutiny.
+Questions about the design of a future civilization, the detailed implementation of defensive systems, and the resolution of particular future ethical conflicts are legitimate and important, but their solutions are outside the scope of this philosophy at present. Criticism of our premises, the comparative merits and risks of the proposed direction, the rights of affected people, and the evidence required to justify consequential decisions remains directly relevant. Scope is not an exemption from scrutiny. We welcome civil criticism of matters outside this scope, but may acknowledge it briefly and refer to this declaration rather than repeatedly debate questions we have not undertaken to resolve.
 
-See the [simulated critical review and editorial response](SIMULATED_CRITICAL_REVIEW_2026-12-11.md) for examples of objections, including ones we cannot answer.
+See the [simulated critical review and brief acknowledgments](SIMULATED_CRITICAL_REVIEW_2026-12-11.md) for examples of objections and how they informed clarification before wider publication.
 
 ## The central idea
 
