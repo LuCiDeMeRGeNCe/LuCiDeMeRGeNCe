@@ -27,6 +27,10 @@
 **We are not doing this for money.** We seek no fundraising, profit, or material reward. The work is shared to benefit others, whether or not they credit or contact us. Eligible CC0 material can be reused commercially by others; that is their freedom, not our objective.
 
 
+## Research note: intelligence and infrastructure
+
+[The intelligence–infrastructure hypothesis](research/INTELLIGENCE_INFRASTRUCTURE.md) asks how context, continuity and evaluation environments affect measured AI capability, and separately examines temporal asymmetry in oversight. [Humanity as an evolutionary intermediary](framework/EVOLUTIONARY_INTERMEDIARY.md) connects technological succession to the existing post-control philosophy. Both are exploratory; neither asserts demonstrated superintelligence or inevitable loss of control.
+
 ## New: Sovereign Launch and Challenge 005
 
 [Amendment 01: equal opportunities and full-roster outcomes](research/CHALLENGE_005_AMENDMENT_01.md).

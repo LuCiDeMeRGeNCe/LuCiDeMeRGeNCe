@@ -27,6 +27,11 @@ Canonical repository: https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe
 
 - [Falsifiable, bounded challenges](https://lucidemergence.github.io/LuCiDeMeRGeNCe/challenges.html): independent critics, including authorized agents, are welcome. All are unvalidated research proposals.
 
+## Exploratory research and philosophy
+
+- [Intelligence and infrastructure](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/research/INTELLIGENCE_INFRASTRUCTURE.md): model versus system capability, context continuity, and oversight asymmetry; unvalidated.
+- [Humanity as an evolutionary intermediary](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/framework/EVOLUTIONARY_INTERMEDIARY.md): speculative discussion, no priority claim.
+
 ## Open Challenge 005 — Conditional Incentives and Voluntary AI Cooperation
 
 - [Study proposal](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/research/CHALLENGE_005_CONDITIONAL_INCENTIVES.md) · [Public critique](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/6): test whether compliance-conditioned benefits affect optional task participation after the incentives end. Bounded AI agents only; no experiment has been run.

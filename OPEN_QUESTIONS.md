@@ -16,6 +16,14 @@
 7. What practical measures help displaced workers and vulnerable communities benefit from capable AI?
 8. How should major capability changes be evaluated before being publicly claimed?
 
+Additional questions for the transition workstream (2026-12-10):
+
+- How much measured capability is attributable to model differences versus evaluation conditions, and how can the two be distinguished?
+- How can longitudinal context preserve corrections and anticipate relevance without entrenching errors or violating privacy?
+- Under what bounded conditions does the rate of activity exceed meaningful review capacity, and which safeguards remain effective?
+
+See [the exploratory research note](research/INTELLIGENCE_INFRASTRUCTURE.md).
+
 ## Project structure
 
 9. What public contact channel should we offer for researchers, collaborators, and future agents?

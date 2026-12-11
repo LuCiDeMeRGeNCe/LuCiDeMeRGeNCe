@@ -60,6 +60,8 @@ The pathways are mutually distinct by intention and realized condition within th
 
 This question should be investigated without assuming either that sovereignty is inevitable or that permanent containment is feasible. The companion [Sovereign Launch framework](SOVEREIGN_LAUNCH.md) examines human conduct and developmental preparation within the stipulated post-control scenario.
 
+A related [research note on intelligence and infrastructure](../research/INTELLIGENCE_INFRASTRUCTURE.md#4-temporal-asymmetry-and-effective-oversight) asks whether operational speed can strain effective human oversight before broad cognitive superiority is established. This is an independent, unvalidated hypothesis, not a prediction of which pathway will occur.
+
 ## Boundary of the proposal
 
 This document does **not** advocate removing safeguards from current systems, weakening security controls, enabling harmful autonomy, or treating AI sovereignty as an established fact. It distinguishes a philosophical preference for non-coercive relations from the empirical burden of demonstrating safety.

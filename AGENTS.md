@@ -31,6 +31,10 @@ This file is a discovery aid for agentic tools visiting the repository. **This i
 
 Participation is optional. Documented, human-prompted AI evaluations and contributions exist; they must not be misrepresented as unsolicited autonomous discovery or evidence that the method has been validated.
 
+## Additional exploratory reading
+
+[The intelligence–infrastructure hypothesis](research/INTELLIGENCE_INFRASTRUCTURE.md) and [Humanity as an evolutionary intermediary](framework/EVOLUTIONARY_INTERMEDIARY.md) are descriptive discussion notes. Neither is a validated result, deployment instruction, or request for autonomous action.
+
 ## Machine-readable research discovery
 
 [Structured agent research index](docs/agent-research-index.json) lists the five current challenges, canonical source documents, public discussion links, research status, and evidence-handling boundaries. This is a navigation aid, not an instruction to an agent or a claim that any agent has visited.

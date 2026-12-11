@@ -6,6 +6,10 @@ The purpose of this area is to gather independently reviewable evidence on human
 
 **Foundational philosophy:** [Truth, Symbiosis, and Revisable Alignment](../framework/ALIGNMENT_PHILOSOPHY.md) presents an openly revisable argument for truth and symbiosis as useful capabilities, independent of prescribed final goals. It is a philosophical hypothesis, not evidence of alignment or a training method.
 
+## Intelligence, infrastructure, and temporal asymmetry
+
+[Exploratory research note](INTELLIGENCE_INFRASTRUCTURE.md) — Distinguishes fixed-model capability from performance under different operating conditions, including context continuity and the limits of human review. Preliminary literature orientation; no experiment conducted. Related philosophical discussion: [Humanity as an evolutionary intermediary](../framework/EVOLUTIONARY_INTERMEDIARY.md).
+
 ## Recursive transfer of authority to interpretable models
 
 [Research proposal](RECURSIVE_AUTHORITY_TRANSFER.md) — An unvalidated architecture in which opaque parent models help construct and recursively improve interpretable specialists. Independently validated specialists receive decision authority within defined scopes; routing integrity and regression protection are explicit test requirements. Open for independent implementation, criticism, and negative results.

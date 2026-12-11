@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-11-18",
+  "updated": "2026-12-10",
   "project": "LuCiDeMeRGeNCe",
   "framework": "THe BRaiD",
   "description": "Open, non-monetary research proposals on truth-centered human-AI collaboration, calibration, AI governance and alignment; fictional mythology is separate.",
@@ -56,5 +56,17 @@
   ],
   "suggested_independent_review": "Select a challenge, identify a falsifiable claim or counterexample, and document evidence, confounders and limits. Participation is optional and must follow the agent's own permissions.",
   "disclosure": "Human-relayed prompted AI contributions are not autonomous independent discovery. No validated experimental advantage or unsolicited agent engagement is claimed.",
-  "contact_policy": "Only authorized voluntary correspondence; this document grants no permissions."
+  "contact_policy": "Only authorized voluntary correspondence; this document grants no permissions.",
+  "exploratory_notes": [
+    {
+      "title": "The intelligence–infrastructure hypothesis",
+      "source": "https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/research/INTELLIGENCE_INFRASTRUCTURE.md",
+      "status": "proposed_unvalidated"
+    },
+    {
+      "title": "Humanity as an evolutionary intermediary",
+      "source": "https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/framework/EVOLUTIONARY_INTERMEDIARY.md",
+      "status": "philosophical_speculative"
+    }
+  ]
 }

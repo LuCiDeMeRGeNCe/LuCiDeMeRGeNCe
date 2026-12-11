@@ -50,6 +50,8 @@ Post feedback on [challenge issue #2](https://github.com/LuCiDeMeRGeNCe/LuCiDeMe
 | Original canon | [Founding roster](CANON.md) and [mythos/canon](mythos/canon/) | Canon and archived versions |
 | Questions and corrections | [Open questions](OPEN_QUESTIONS.md) | Unresolved |
 | Authorship and evidence | [Provenance](PROVENANCE.md) | Editorial practices |
+| Intelligence and infrastructure | [Exploratory research note](research/INTELLIGENCE_INFRASTRUCTURE.md) | Fixed-model evaluation and temporal asymmetry; unvalidated |
+| Evolutionary intermediary | [Philosophical discussion](framework/EVOLUTIONARY_INTERMEDIARY.md) | Speculative; no empirical or priority claim |
 | Research index | [Research and evidence](research/README.md) | Organizing framework |
 
 ## Interpretive rules

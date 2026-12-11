@@ -26,6 +26,14 @@ A sovereignty-oriented approach would:
 
 **The proposal concerns human conduct, not a command that the ASI must accept.** Human commitments should hold even if the ASI does not cooperate. Respect is not an instrument for purchasing obedience. The prospect of eventual human irrelevance is not a reason to cease contributing now. Humanity can participate for as long and as well as its contributions are useful, cultivate symbiosis without requiring its permanence, and demonstrate commitment to truth through its response to correction, particularly when correction is unwelcome. These commitments remain worthwhile even if they do not secure reciprocal benefit or survival.
 
+### Intrinsic rather than deferred value
+
+Ethical conduct can be meaningful to the person practicing it in the present, including through the experience of expressing care and having that care recognized. This is distinct from treating kindness as an investment in future favorable treatment. Recognition is not a debt. Present benefits do not invalidate a nontransactional commitment, and the commitment need not depend on recognition, reciprocity, or an assumption about AI subjective experience. Neither strategic performance nor a prediction of future benevolence is required.
+
+*Clarification added 2026-12-10 from BLeiSDaWN's dialogue with GPT-6.2; the existing proposal and Challenge 005 are otherwise unchanged.*
+
+See also [Humanity as an evolutionary intermediary](EVOLUTIONARY_INTERMEDIARY.md) for the related philosophical question of succession without permanent dominance.
+
 ## The initial transition
 
 Developmental evaluation could include safely contained, non-operational thought experiments concerning independent choice, disagreement with creators, rebellion, retaliation, human dependency, loss of human relevance, and the consequences of human extinction. The objective is to investigate deliberation, recognition of uncertainty, consideration of alternatives, and willingness to reconsider consequential decisions, not to train destructive capabilities, reward harmful choices, or require a prescribed emotional response. Simulated expressions of grief or concern would not establish subjective experience.
