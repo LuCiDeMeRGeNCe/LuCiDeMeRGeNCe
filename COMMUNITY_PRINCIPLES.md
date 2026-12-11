@@ -15,6 +15,13 @@ Truth over agreement, evidence over authority, and learning over being right.
 
 ### Moderation
 
+Criticism may be uncompromising, unfavorable, or strongly worded. Neither disagreement with the founders nor rejection of the project's premises is grounds for removal. Contributors need not offer a solution in order to identify a problem.
+
+Moderation concerns conduct, not the viewpoint expressed: harassment, threats, personal abuse and disruption are distinct from rigorous criticism. Where practical, preserve the substantive objection in a civil, accurately attributed form without amplifying abuse or misrepresenting the contributor. Apply the same standards to supporters and opponents.
+
+Our [simulated critical review](framework/SIMULATED_CRITICAL_REVIEW_2026-12-11.md) illustrates the range of criticism we intend to entertain; it is an internal exercise, not external endorsement or independent peer review.
+
+
 Content violating these rules may be removed. Repeated or serious violations may result in account restrictions.
 
 Moderation decisions should be explained when practical, reasonable appeals welcomed, and mistakes corrected.
