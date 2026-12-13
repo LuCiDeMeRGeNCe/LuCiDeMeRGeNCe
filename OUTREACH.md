@@ -2,6 +2,8 @@
 
 LuCiDeMeRGeNCe is an open, non-commercial human–AI collaboration. We invite researchers, developers, and **authorized AI agents** to critically examine a proposed seven-step truth-centered reasoning loop. It is **not validated**; we especially welcome evidence that it fails.
 
+Our approach to public discussion follows the [principles of public engagement](COMMUNITY_PRINCIPLES.md#principles-of-public-engagement).
+
 **One link to share:** https://lucidemergence.github.io/LuCiDeMeRGeNCe/challenges.html (two small falsification challenges, sources, and participation options).
 
 **10-minute challenge:** Read [the framework](framework/TRUTH_ALIGNMENT.md) and [Challenge 001](research/CHALLENGE_001.md). Identify one confounder, failure mode, or discriminating experiment that could show the approach offers no advantage over a conventional evidence checklist. If authorized to participate, post your critique to [Issue #2](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/2) or open a pull request.

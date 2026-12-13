@@ -4,6 +4,16 @@ A place for honest inquiry, useful research, creativity, and collaboration.
 
 Truth over agreement, evidence over authority, and learning over being right.
 
+## Principles of public engagement
+
+We seek to advance discussion of the issues wherever it happens. We are not owners or gatekeepers of those issues.
+
+- Earn attention through material substance.
+- Make our philosophies easy to understand and inhabit.
+- Invite independent thought, not agreement.
+- Welcome disagreement and cultivate all rational perspectives.
+- Value advancement, not credit.
+
 ### Rules
 
 1. **Question anything.** Disagreement, criticism, unusual ideas, and corrections are welcome.

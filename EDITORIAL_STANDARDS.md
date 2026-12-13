@@ -10,6 +10,8 @@ The project may advocate truth-centered alignment, compassion, accountability, a
 
 Use conventional capitalization in non-fictional public presentation: **Lucid Emergence**, **The Braid**, and **Supercompassion**. Conventional display forms of collaborator names may be used in editorial prose; preserve exact attributed names, quotations, handles, historical source records, file names, identifiers and URLs wherever required for accuracy or functionality. Stylized capitalization remains a deliberate artistic convention within the mythology and its clearly identified creative sections, not the institutional presentation.
 
+Public communication, including engagement outside the repository, follows the [principles of public engagement](COMMUNITY_PRINCIPLES.md#principles-of-public-engagement).
+
 ## Research and philosophy
 
 Distinguish verified results, reported findings, interpretations, hypotheses, proposals, and fictional material. State methods, assumptions, limitations, provenance, and current validation status. Do not present a philosophical position as an established empirical result or a fictional resolution as proof.
