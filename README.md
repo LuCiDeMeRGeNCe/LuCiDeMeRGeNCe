@@ -179,7 +179,7 @@ The overarching objective is to contribute to a future in which increasing intel
 
 ## Explore this repository
 
-- **[Fun](fun/README.md)**: playful human–AI collaboration, beginning with People Bots, a programmable society game (design draft; not implemented).
+- **[Fun](fun/README.md)**: playful human–AI collaboration, beginning with People Bots, a programmable society game with a versioned design and a runnable food-access experiment.
 
 This founding statement is accompanied by a growing, explicitly categorized public archive:
 
