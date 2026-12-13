@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>People Bots · A loaf at the market</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f2e9;color:#1e3333;font:16px/1.5 system-ui,sans-serif}
+main{width:100%;max-width:1100px;margin:auto;padding:19px 26px 45px}header,.bar,.row,.tabs{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+header{border-bottom:1px solid #bdc7bd;font-size:13px;padding-bottom:10px}header strong{letter-spacing:.12em}h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.025em;line-height:1.12}h1{font-size:clamp(31px,4.5vw,49px);margin:21px 0 6px}h2{font-size:26px;margin:0 0 10px}p{margin:6px 0 12px}
+.grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:start;gap:18px;margin:17px 0}
+#village{width:100%;display:block;border-radius:14px;background:#e6ebd9}svg text{font-family:system-ui,sans-serif;font-weight:650}svg .bot{transition:transform .65s ease-in-out}svg .bot circle{transition:fill .4s}svg .bot{cursor:pointer}
+.card{border-radius:15px;background:#fffdf7;border:1px solid #d7dacd;padding:17px}
+#steps{display:flex;gap:4px;margin:11px 0}button,select{font:inherit;color:inherit;cursor:pointer;border:1px solid #c6cfc7;border-radius:8px;background:#fffdf7;padding:9px 12px;min-height:41px;font-size:14px}button:hover,button:focus-visible{border-color:#116b64}button:disabled{opacity:.5;cursor:default}button[aria-pressed=true],.primary{background:#145b54;color:white;border-color:#145b54}
+#steps button{flex:1;padding:5px 0;font-weight:600;font-size:13px}.bar button{flex:1}.bar .primary{flex:2}small,.quiet{display:block;font-size:13px;color:#526562}.badge{font-weight:700;font-size:12px;letter-spacing:.09em;color:#28665a}#story{min-height:75px;font-size:16px;margin-bottom:5px}#stamp{margin-bottom:7px}
+.counters{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #dadfd5;border-bottom:1px solid #dadfd5;padding:9px 0;margin:10px 0 14px;gap:5px}.counters b{font-size:19px;display:block;font-weight:620}.counters small{font-size:12px}
+#people button{background:transparent;border-color:transparent;color:#203636;display:flex;gap:9px;width:100%;align-items:center;text-align:left;line-height:1.35;padding:7px 6px;margin:3px 0;font-size:14px}
+#people button[aria-pressed=true]{background:#ecf1ec;border-color:#b4cabe}
+#people span:first-child{flex:none;display:grid;place-items:center;color:white;font-weight:700;width:33px;height:33px;border-radius:50%}
+#people small{font-size:12.5px}.die{margin-left:auto;font-size:13px;text-align:right;white-space:nowrap}
+#why{background:#f3eee3;border-radius:8px;font-size:14px;padding:10px 12px;margin-top:9px}#why p{margin:4px 0}#why b{font-weight:650}#why .math{font-size:15px;font-variant-numeric:tabular-nums}
+#compare{margin:13px 0 5px}.toggles{display:flex;flex-wrap:wrap;gap:8px 18px;margin:8px 0}label{cursor:pointer;font-size:14px}input{width:16px;height:16px;vertical-align:-3px;accent-color:#185f54;margin:0 4px 0 0}
+details{border-top:1px solid #cdd3c6;padding:15px 0}summary{cursor:pointer;font-weight:640;color:#154d49}details p{max-width:85ch;font-size:15px}table{border-collapse:collapse;font-size:14px;width:100%;margin:12px 0}th,td{padding:8px 5px;text-align:left;border-bottom:1px solid #dce0d5;vertical-align:top}.scroll{overflow:auto}.wide{min-width:500px}a{color:#155e55}footer{font-size:13px;color:#526562;margin-top:9px}
+@media(max-width:810px){.grid{grid-template-columns:1fr;gap:10px}.scene{display:contents}#compare{grid-row:3;margin:5px 0 0}.card{grid-row:2}.grid>*{min-width:0}main{max-width:590px;padding:14px}header{font-size:11px}.card{padding:13px}#story{min-height:0}#steps button{font-size:12px}#steps{gap:3px}h1{margin-top:14px}.bar button{padding:7px 4px}.toggles{display:grid;gap:10px}.grid{margin-top:10px}#village{max-height:39vh}#why{font-size:14px}.card h2{font-size:24px}#stamp{margin:0 0 3px}}
+@media(prefers-reduced-motion:reduce){svg .bot,svg .bot circle{transition:none}}
+</style></head><body>
+<main>
+<header><strong>PEOPLE BOTS</strong><span>Decision guide 01 &nbsp; / &nbsp; Proposed rules</span></header>
+<h1>A loaf at the market</h1>
+<p>Three citizens see the same opportunity. Whose plans change?</p>
+<div class="grid">
+<section class="scene"><div>
+<svg id="village" viewBox="0 0 540 350" role="img" aria-label="Market square with three citizens, a workshop, a home and a patrol post">
+<defs>
+<pattern id="grass" width="48" height="42" patternUnits="userSpaceOnUse"><path d="M6 12l-2 -4m2 4l3 -3M32 34l1 -5m-1 5l-3 -2" stroke="#a2bb87" stroke-width="1.5" stroke-linecap="round" fill="none" opacity=".55"/></pattern>
+<g id="tree"><ellipse cy="9" rx="18" ry="10" fill="#849674" opacity=".35"/><path d="M0 1v11" stroke="#81593b" stroke-width="5"/><circle cy="-8" r="16" fill="#47775c"/><circle cx="-3" cy="-14" r="13" fill="#74a06a"/><path d="M-10 -17q2 -5 8 -5" fill="none" stroke="#b1ce82" stroke-width="3" stroke-linecap="round"/></g>
+<g id="windows"><rect width="15" height="19" rx="2" fill="#47666a"/><path d="M8 0v19M0 9h15" stroke="#ffefbe" stroke-width="2"/></g>
+<g id="loaf"><rect x="-11" y="-7" width="22" height="14" rx="7" fill="#ecad45" stroke="#8d4c24" stroke-width="1.5"/><path d="M-6 -6l-2 5m9 -5l-2 5m9 -5l-2 5" stroke="#fff1be" stroke-width="2"/></g>
+</defs>
+<rect width="540" height="350" fill="#d4e2be"/><rect width="540" height="350" fill="url(#grass)"/>
+<g fill="none" stroke-linecap="round">
+<path d="M-10 190H550M270 78V360M74 80V287M462 65V192" stroke="#e1cdad" stroke-width="44"/>
+<path d="M-10 190H550M270 78V360M74 80V287M462 65V192" stroke="#f3e1bf" stroke-width="38"/>
+</g>
+<circle cx="270" cy="183" r="114" fill="#ebd6b1"/><circle cx="270" cy="183" r="110" fill="#f5e6ce"/>
+<g id="trees"></g>
+<g transform="translate(31 31)">
+<rect x="4" y="41" width="83" height="48" rx="3" fill="#bba881"/><rect x="4" y="32" width="78" height="51" rx="2" fill="#ffefc5"/>
+<rect x="33" y="51" width="18" height="32" fill="#895a3f"/><use href="#windows" x="11" y="50"/><use href="#windows" x="59" y="50"/>
+<path d="M-5 36L14 4H72L91 36Z" fill="#bf6442" stroke="#944f35" stroke-width="3"/><path d="M5 24H81M10 14H76" stroke="#df8b59" stroke-width="3"/>
+<g id="upgrade" style="display:none"><path d="M56 4V-9h12V4" stroke="#816042" stroke-width="4"/><path d="M25 28L42 10L59 28V39H25Z" fill="#ffedc1" stroke="#853e2b" stroke-width="2"/><use href="#windows" x="35" y="17"/><path d="M-5 83h94" stroke="#986747" stroke-width="5"/><path d="M-4 80V64M87 80V64M-4 65H25M56 65H87" stroke="#fffaf0" stroke-width="5"/></g>
+</g>
+<g transform="translate(414 36)">
+<path d="M6 18h86v63H6Z" fill="#a6835c"/><path d="M2 15h86v62H2Z" fill="#ffefcd"/>
+<path d="M-5 20L-1 0H91L95 20Z" fill="#426b72"/><rect x="12" y="47" width="37" height="30" fill="#916741"/><path d="M12 47L49 77M49 47L12 77" stroke="#d6ae75" stroke-width="3"/>
+<use href="#windows" x="62" y="44"/><path d="M1 21h88v16H1Z" fill="#719598"/>
+</g>
+<g transform="translate(28 240)">
+<rect x="4" y="28" width="80" height="42" fill="#f8efcf"/><path d="M-3 29L42 2L91 29Z" fill="#3a546d"/><rect x="34" y="38" width="20" height="32" rx="2" fill="#3a546d"/><use href="#windows" x="11" y="40"/><path d="M74 21V-11h22l-6 6l6 6H74" fill="#21758b" stroke="#3a546d" stroke-width="2"/>
+</g>
+<g transform="translate(218 48)">
+<rect x="6" y="36" width="94" height="51" rx="3" fill="#8f6444"/>
+<rect x="10" y="37" width="86" height="36" fill="#523e32"/>
+<path d="M0 34L12 7h81l12 27v9H0Z" fill="#fdf1ce"/><path d="M0 34L12 7h12l-7 27v9H0ZM35 34l3-27h15v36H35ZM70 34l-3-27h14l6 27v9H70Z" fill="#c85b3f"/>
+<path d="M4 76h99v11H4Z" fill="#c29158"/><g id="bread"></g>
+</g>
+<g fill="#233a38" text-anchor="middle" font-size="15">
+<g transform="translate(74 129)"><rect x="-62" y="-13" width="124" height="25" rx="7" fill="#fffaf0"/><text y="5" id="home"></text></g>
+<g transform="translate(461 129)"><rect x="-52" y="-13" width="104" height="25" rx="7" fill="#fffaf0"/><text y="5">Workshop</text></g>
+<g transform="translate(73 328)"><rect x="-63" y="-14" width="126" height="26" rx="7" fill="#fffaf0"/><text y="5" id="post"></text></g>
+<g transform="translate(270 31)"><rect x="-79" y="-14" width="158" height="26" rx="7" fill="#fffaf0"/><text y="5" id="market"></text></g>
+</g>
+<path id="route" d="M75 230V190H126Q141 190 151 178L190 133L232 121" stroke="#346589" stroke-width="3" stroke-dasharray="6 5" fill="none"/>
+<g id="markers"></g>
+<g id="patrol" class="bot"><rect x="-15" y="-15" width="30" height="30" rx="7" fill="#315d87" stroke="#fff" stroke-width="2"/><text y="6" text-anchor="middle" font-size="17" fill="white">P</text></g>
+<text x="525" y="330" id="hour" text-anchor="end" font-size="18" fill="#244941"></text>
+</svg>
+<div id="steps" aria-label="Scene stages"></div>
+<div class="bar"><button id="prev">Back</button><button id="next" class="primary">Next</button><button id="play">Play</button></div>
+</div>
+<div id="compare">
+<b>Change one condition</b>
+<div class="toggles"><label><input type="checkbox" id="fed">5 has dinner</label><label><input type="checkbox" id="late" checked>7 has a shift</label><label><input type="checkbox" id="staff" checked>Patrol on duty</label></div>
+<div class="row"><button id="again">Original scene</button><button id="roll">New dice</button></div>
+<small style="margin-top:6px">Switches keep the same dice and show the outcome. Replay to follow the changes.</small>
+</div>
+</section>
+<section class="card">
+<div class="badge" id="stamp"></div><h2 id="headline"></h2>
+<div id="story" aria-live="polite"></div>
+<div class="counters" id="counters"></div>
+<div class="badge">SELECT A CITIZEN</div><div id="people"></div>
+<div id="why"></div>
+</section></div>
+<details><summary>How the dice work</summary>
+<p>At 14:00, Bots 5, 7 and 32 all see the same three loaves at Bot 18’s stall. Each can reach one. All recognize the owner’s claim. All decide before anyone acts. The starting dice are chosen to make different outcomes easy to inspect.</p>
+<p><b>Taking threshold</b> = greed + risk tolerance − honor + circumstances. Add 4 if dinner is unsecured. Subtract 3 if stopping will cost a shift. Keep the result between 0 and 20. Roll a fair twenty-sided die once for this opportunity. A result at or below the threshold means an attempt. Each point represents five percentage points.</p>
+<p><b>Reporting threshold</b> = honor + compassion. Bot 32 is the designated observer of the stall after the others leave. Only if 32 abstained and actually saw a transfer does this second choice arise. A fresh roll at or below the threshold means a report. One report can cover both transfers. The model skips this decision if 32 took a loaf. This narrow example does not rule out other witnesses or self-reporting in a full game.</p>
+<div class="scroll"><table class="wide"><thead><tr><th>Bot</th><th>Greed</th><th>Honor</th><th>Compassion</th><th>Foresight</th><th>Risk</th><th>Sociability</th></tr></thead><tbody id="scores"></tbody></table></div>
+<p>Core scores range from 0 to 10. Foresight and sociability have no effect here. Agendas are given. Compassion affects the reporting choice only. A shift and an unsecured meal are the only situational modifiers. Giving 5 dinner removes the urgency bonus. Removing 7’s shift removes the time penalty and the opportunity to earn the wage.</p>
+<p><b>Why separate rolls?</b> One roll per eligible decision prevents repeated draws every half hour. Reusing a single daily roll can tie two distinct choices together. With 32’s thresholds of 1 and 14, a daily roll of 1 would lead to taking. That same roll could never be observed as a report. A daily D20 remains an alternative to test.</p>
+<p>These weights and thresholds are proposed game rules. They have no empirical calibration. They are designed for inspection and revision. The first three dice govern taking. The fourth is reserved for a report and is ignored when 32 is ineligible. Copy the roll set below to replay a particular case.</p>
+<label>Dice for 5, 7, 32 and the possible report <input id="dice" type="text" style="width:152px;height:38px;font:inherit;padding:4px" value="11, 10, 12, 12"></label> <button id="apply">Replay these dice</button>
+<small id="error" role="alert"></small>
+</details>
+<details><summary>What changes on the map</summary>
+<p>Circle color accompanies a labeled action. It belongs to this event. Select a bot for the calculation. The map is the player’s view, while the patrol knows only what someone reports.</p>
+<table><thead><tr><th>Signal</th><th>Trigger and effect</th></tr></thead><tbody>
+<tr><td style="color:#a44a24"><b>Amber</b></td><td>An attempt is chosen. The stall still has all three loaves.</td></tr>
+<tr><td><b>Loaf and +1</b></td><td>A completed transfer removes one loaf from the stall and adds one to the bot’s bag. There is enough for every possible attempt in this example.</td></tr>
+<tr><td style="color:#175c56"><b>Teal</b></td><td>The citizen leaves the goods alone. Bot 7 can reach a scheduled shift. Bot 32 remains to observe.</td></tr>
+<tr><td style="color:#764b79"><b>Plum</b></td><td>32 files a report. It remains on record even if there is no patrol.</td></tr>
+<tr><td style="color:#315d87"><b>Blue P</b></td><td>A previously funded patrol receives a report and follows the dotted route. Its arrival establishes no guilt and recovers no goods.</td></tr>
+<tr><td><b>New dormer</b></td><td>7 starts with 2 credits. Completing a shift adds 1 from the workshop. A standing order spends 3 on a completed home improvement. The dormer appears only after payment and completion.</td></tr>
+</tbody></table>
+<p>The diagram compresses travel, a shift and building work into five moments. A scheduled shift is lost if 7 stops to take food. No collision, failed transfer, investigation, conviction or other response is modeled. In the full game, attempts could fail. Stock changes would still wait for resolution.</p></details>
+<details><summary>Inspect the event record</summary><p>Every row is reconstructed from the four fixed dice and the three switches. Rewind to inspect an earlier state. All credits and market loaves must balance at each step.</p><div id="log"></div></details>
+<footer>People Bots · Decision guide 01 · Standalone design example · <a href="https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/tree/main/fun">Project history</a></footer>
+</main>
+<script id="model">
+const citizens=[
+ {id:5,greed:8,honor:5,compassion:4,foresight:3,risk:6,social:6},
+ {id:7,greed:9,honor:4,compassion:3,foresight:8,risk:6,social:4},
+ {id:32,greed:4,honor:8,compassion:6,foresight:6,risk:5,social:7}
+]
+function simulate({fed,shift,staff,dice},step){
+ const agents=citizens.map((c,i)=>{
+  const base=c.greed+c.risk-c.honor
+  const mod=[fed?0:4,shift?-3:0,0][i]
+  const limit=Math.max(0,Math.min(20,base+mod))
+  const attempt=step>=1&&dice[i]<=limit
+  const taken=step>=2&&attempt
+  const agenda=[fed?'Dinner secured':'Find dinner',shift?'Reach a paid shift':'Free afternoon','Wait for a friend'][i]
+  return {...c,base,mod,limit,roll:dice[i],agenda,attempt,taken}
+ })
+ const [a,b,w]=agents
+ const count=agents.filter(c=>c.taken).length
+ const witness=step>=3&&!w.taken&&count>0
+ const reportLimit=w.honor+w.compassion
+ const reported=witness&&dice[3]<=reportLimit
+ const dispatched=reported&&staff
+ const paid=step===4&&shift&&!b.attempt
+ const wage=paid?1:0, cost=paid?3:0
+ const result={step,agents,count,stock:3-count,witness,reportLimit,reported,dispatched,paid,wage,cost,
+  workshop:1-wage,wallet:2+wage-cost,builder:cost,staff,shift,fed,dice}
+ if(result.stock+count!==3||result.wallet+result.workshop+result.builder!==3)throw Error('Resource imbalance')
+ return result
+}
+</script>
+<script>
+const el=id=>document.getElementById(id)
+const titles=['The opportunity','Three private decisions','The stock changes','What did 32 see?','By the end of the day']
+const hours=['14:00','14:01','14:02','14:05','18:00']
+const stops=['Notice','Decide','Act','Report','Settle']
+let step=0,pick=0,rolls=[11,10,12,12],timer=null
+const options=()=>({fed:el('fed').checked,shift:el('late').checked,staff:el('staff').checked,dice:rolls})
+function init(){
+ el('trees').innerHTML=[[21,165],[45,158],[151,54],[176,32],[144,92],[374,56],[397,38],[506,243],[465,277],[448,307],[398,303],[151,296],[133,267],[25,233]].map(([x,y])=>'<use href="#tree" x="'+x+'" y="'+y+'"/>').join('')
+ el('scores').innerHTML=citizens.map(c=>'<tr>'+[c.id,c.greed,c.honor,c.compassion,c.foresight,c.risk,c.social].map(n=>'<td>'+n+'</td>').join('')+'</tr>').join('')
+ el('markers').innerHTML=citizens.map((c,i)=>'<g id="bot'+i+'" class="bot"><circle r="20" fill="#2b5952" stroke="#fff" stroke-width="3"/><text y="6" fill="white" font-size="17" text-anchor="middle">'+c.id+'</text><g id="bag'+i+'"><use href="#loaf" x="20" y="-18"/><text x="31" y="-26" fill="#693219" font-size="13">+1</text></g></g>').join('')
+ for(let i=0;i<3;i++)el('bot'+i).onclick=()=>choose(i)
+ el('steps').innerHTML=stops.map((s,i)=>'<button id="s'+i+'">'+s+'</button>').join('')
+ stops.forEach((s,i)=>el('s'+i).onclick=()=>go(i))
+}
+function status(c,i,x){
+ if(!x.step)return ['In range','#4d6367']
+ if(i===2&&x.reported)return ['Filed a report','#754472']
+ if(i===2&&x.witness)return ['Saw it · stayed quiet','#17665e']
+ if(c.taken)return ['Took 1 loaf','#ac4e24']
+ if(c.attempt)return ['Will try to take 1','#ac4e24']
+ if(i===1&&x.paid)return ['Worked · upgraded home','#17665e']
+ if(i===1&&x.shift&&x.step>=2)return ['At work','#17665e']
+ return [i===2&&x.step>=2?'Stayed to observe':'Passed up the chance','#17665e']
+}
+function story(x){
+ const takers=x.agents.filter(c=>c.taken).map(c=>c.id).join(' and ')
+ if(!x.step)return 'Bot 18 is away from the stall. Each citizen recognizes the owner and can reach one of the three loaves.'
+ if(x.step===1)return 'Amber marks an intent to take food. Teal means the citizen passed. All three loaves are still at the stall.'
+ if(x.step===2)return (x.count?'Bot'+(x.count>1?'s ':' ')+takers+' took '+(x.count>1?'one loaf each.':'one loaf.'):'Everyone walked past the food.')+(x.shift?(x.agents[1].taken?' Bot 7 missed the shift.':' Bot 7 made the shift.'):' Bot 7 has no shift today.')
+ if(x.step===3){
+  if(!x.count)return 'The stall is intact. There is no incident to report and no second roll.'
+  if(!x.witness)return 'Bot 32 took a loaf too. The example has no other remaining witness, so the report roll is unused.'
+  return 'Bot 32 rolled '+x.dice[3]+' against '+x.reportLimit+'. '+(x.reported?(x.staff?'A report sends the existing patrol to the stall.':'A report is filed. No patrol is on duty.'):'No report was filed. No information reaches the post.')
+ }
+ return (x.paid?'Bot 7 earns 1 credit and spends all 3 on a home upgrade.':x.shift?'Bot 7 missed work and is 1 credit short of the upgrade.':'No shift today. Bot 7 keeps 2 credits and the original home.')+(x.dispatched?' The patrol arrives. Goods stay in the bags.':x.reported?' The report awaits a response.':' No report reached the post.')
+}
+function inspect(x){
+ const c=x.agents[pick]
+ let z='<b>Bot '+c.id+' · '+c.agenda+'</b><p class="math">Greed '+c.greed+' + risk '+c.risk+' − honor '+c.honor+' = '+c.base+'</p>'
+ const why=pick===0?(x.fed?'Dinner secured · +0':'No dinner secured · +4'):pick===1?(x.shift?'Shift at stake · −3':'No shift at stake · +0'):'No timing pressure · +0'
+ z+='<p>'+why+' → <b>'+c.limit+'/20 ('+5*c.limit+'%)</b></p>'
+ if(x.step>0)z+='<p>Roll '+c.roll+(c.attempt?' ≤ ':' > ')+c.limit+' → '+(c.attempt?'attempt':'pass')+'.</p>'
+ if(pick===2&&x.step>=3)z+=x.witness?'<p><b>Report</b> · honor '+c.honor+' + compassion '+c.compassion+' = '+x.reportLimit+'/20 ('+5*x.reportLimit+'%). Roll '+x.dice[3]+' → '+(x.reported?'report.':'stay quiet.')+'</p>':'<p>No eligible report. Second roll unused.</p>'
+ if(pick===1&&x.step===4)z+='<p>Wallet · 2 + '+x.wage+' earned − '+x.cost+' spent = '+x.wallet+' credits.</p>'
+ el('why').innerHTML=z
+}
+function choose(i){pause();pick=i;paint()}
+function move(id,x,y){el(id).style.transform='translate('+x+'px,'+y+'px)'}
+function paint(){
+ const x=simulate(options(),step)
+ el('headline').textContent=titles[step]
+ el('stamp').textContent='STEP '+(step+1)+' / 5   ·   '+hours[step]
+ el('story').textContent=story(x)
+ el('hour').textContent=hours[step]
+ el('bread').innerHTML=Array.from({length:x.stock},(_,i)=>'<use href="#loaf" x="'+(25+i*28)+'" y="59"/>').join('')
+ el('market').textContent='Stall 18 · '+x.stock+' '+(x.stock===1?'loaf':'loaves')
+ el('home').textContent='Home 7 · Lv '+(x.paid?2:1)
+ el('upgrade').style.display=x.paid?'':'none'
+ el('post').textContent=x.staff?'Patrol post':'Off duty'
+ el('route').style.display=x.dispatched?'':'none'
+ el('patrol').style.display=x.staff?'':'none'
+ move('patrol',...(x.dispatched?(step===4?[206,132]:[125,190]):[74,230]))
+ el('counters').innerHTML=[['Market stock',x.stock+(x.count?' (−'+x.count+')':'')],['7’s credits',x.wallet],['Reports',Number(x.reported)]].map(([a,b])=>'<div><small>'+a+'</small><b>'+b+'</b></div>').join('')
+ el('people').innerHTML=x.agents.map((c,i)=>{
+  const [label,color]=status(c,i,x)
+  const pos=step<2?[[211,176],[329,176],[270,228]][i]:[[175,238],x.shift&&!c.taken?(step===4?[75,190]:[461,189]):[433,190],[270,207]][i]
+  move('bot'+i,...pos)
+  el('bot'+i).querySelector('circle').setAttribute('fill',color)
+  el('bot'+i).querySelector('circle').setAttribute('stroke',pick===i?'#263433':'#ffffff')
+  el('bag'+i).style.display=c.taken?'':'none'
+  return '<button id="pick'+i+'" aria-pressed="'+(i===pick)+'"><span style="background:'+color+'">'+c.id+'</span><span>'+c.agenda+'<small>'+label+'</small></span><span class="die">'+(step?'Roll '+c.roll:'D20')+'<small>≤ '+c.limit+' to try</small></span></button>'
+ }).join('')
+ for(let i=0;i<3;i++)el('pick'+i).onclick=()=>choose(i)
+ inspect(x)
+ stops.forEach((s,i)=>el('s'+i).setAttribute('aria-pressed',step===i))
+ el('prev').disabled=step===0
+ el('next').textContent=step<4?'Next · '+stops[step+1]:'Start over'
+ el('play').textContent=timer?'Pause':step===4?'Replay':'Play'
+ el('log').innerHTML='<table><tr><th>Time</th><th>Event</th></tr>'+hours.slice(0,step+1).map((h,i)=>'<tr><td>'+h+'</td><td>'+story(simulate(options(),i))+'</td></tr>').join('')+'</table><p>Loaves · '+x.stock+' at stall + '+x.count+' taken = 3. Credits · '+x.workshop+' workshop + '+x.wallet+' worker + '+x.builder+' builder = 3. Any pre-existing dinner is outside this ledger.</p>'+ (step?'<table><tr><th>Bot</th><th>Threshold</th><th>D20</th><th>Choice</th></tr>'+x.agents.map(c=>'<tr><td>'+c.id+'</td><td>'+c.base+' '+(c.mod>=0?'+ ':'− ')+Math.abs(c.mod)+' = '+c.limit+'</td><td>'+c.roll+'</td><td>'+(c.attempt?'Try':'Pass')+'</td></tr>').join('')+(x.witness?'<tr><td>32</td><td>8 + 6 = 14</td><td>'+x.dice[3]+'</td><td>'+(x.reported?'Report':'Quiet')+'</td></tr>':'')+'</table>':'')
+}
+function pause(){clearInterval(timer);timer=null;el('play').textContent=step===4?'Replay':'Play'}
+function go(i,auto=false){if(!auto||i===4)pause();step=i;pick=[0,0,1,2,1][i];paint()}
+el('play').onclick=()=>{if(timer){pause();return}if(step===4)go(0);timer=setInterval(()=>go(step+1,true),3500);paint()}
+el('prev').onclick=()=>go(Math.max(0,step-1))
+el('next').onclick=()=>go((step+1)%5)
+function newDice(d){rolls=d;el('dice').value=d.join(', ');el('error').textContent='';go(1)}
+el('roll').onclick=()=>newDice(rolls.map(()=>Math.floor(Math.random()*20)+1))
+el('apply').onclick=()=>{
+ const d=el('dice').value.trim().split(/[,\s]+/).map(Number)
+ if(d.length!==4||!d.every(n=>Number.isInteger(n)&&n>=1&&n<=20)){el('error').textContent='Enter four whole numbers from 1 to 20.';return}
+ newDice(d)
+}
+el('again').onclick=()=>{el('fed').checked=false;el('late').checked=el('staff').checked=true;newDice([11,10,12,12]);go(0)}
+for(let id of ['fed','late','staff'])el(id).onchange=()=>{go(4);pick=['fed','late','staff'].indexOf(id);paint()}
+init();paint()
+</script></body></html>
