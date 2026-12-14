@@ -37,7 +37,8 @@
   "workstreams": [
     "framework/TRUTH_ALIGNMENT.md",
     "framework/WORKSTREAMS.md",
-    "research/README.md"
+    "research/README.md",
+    "fun/README.md"
   ],
   "fiction_archive": [
     "mythos/README.md",

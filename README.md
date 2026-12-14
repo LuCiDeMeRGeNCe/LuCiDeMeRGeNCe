@@ -179,7 +179,7 @@ The overarching objective is to contribute to a future in which increasing intel
 
 ## Explore this repository
 
-- **[Fun](fun/README.md)**: playful human–AI collaboration, beginning with People Bots, a programmable society game with a versioned design, a food-access experiment and an interactive decision guide.
+- **[Fun · eMeRGeNCe](fun/README.md)** — [Compare two mornings](https://lucidemergence.github.io/LuCiDeMeRGeNCe/emergence.html) in a society game where citizens respond to the rules you make. Follow the design history, originally called People Bots, and explore its experiments.
 
 This founding statement is accompanied by a growing, explicitly categorized public archive:
 

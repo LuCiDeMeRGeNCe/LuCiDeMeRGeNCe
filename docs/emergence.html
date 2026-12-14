@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>eMeRGeNCe · The second meal | Lucid Emergence</title>
+  <meta name="description" content="A rule to stop hoarding changes a neighbour’s breakfast. Compare two versions of Mira’s morning in eMeRGeNCe, a society game in development.">
+  <link rel="canonical" href="https://lucidemergence.github.io/LuCiDeMeRGeNCe/emergence.html">
+  <meta property="og:url" content="https://lucidemergence.github.io/LuCiDeMeRGeNCe/emergence.html">
+  <meta property="og:title" content="eMeRGeNCe · The second meal">
+  <meta property="og:description" content="Two mornings, one rule. Follow a $1 meal through a village of forty people.">
+  <meta name="theme-color" content="#101e25">
+  <style>
+    *{box-sizing:border-box}
+    :root{color-scheme:dark;--ink:#fbf1dd;--dim:#bfd1cf;--line:#40575b;--gold:#f9cf91;--mint:#aee1cb}
+    body{margin:0;background:radial-gradient(ellipse 83% 38% at 92% 0,#284849,transparent),#101e25;color:var(--ink);font:17px/1.6 system-ui,sans-serif}
+    main,header,footer{width:min(91%,900px);margin:auto}
+    header,footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+    header,footer{padding:21px 0;font-size:14px;color:var(--dim)}
+    header{border-bottom:1px solid var(--line)}
+    a{color:var(--gold);text-underline-offset:4px}
+    header a{text-decoration:none}
+    a:hover{text-decoration:underline}
+    a:focus-visible,summary:focus-visible{outline:3px solid var(--mint);outline-offset:4px}
+    h1,h2,.quote{font:normal 2rem/1.12 Georgia,serif;letter-spacing:-.02em;margin:0}
+    h1{font-size:clamp(2.55rem,7.8vw,5.4rem)}
+    .kicker{color:var(--gold);font-size:12px;letter-spacing:.13em;font-weight:700}
+    .intro{margin:42px 0 25px;max-width:720px}
+    .intro h1{margin:10px 0 16px}
+    p{margin:10px 0}
+    .quote{color:var(--mint);font-size:1.5rem;line-height:1.4}
+    .story{background:#193438;border:1px solid #42605c;border-radius:17px;padding:clamp(16px,3vw,30px)}
+    .aside,details,footer{color:var(--dim);font-size:15px}
+    fieldset{margin:0;padding:0;min-width:0;border:none;position:relative}
+    legend{padding:0;margin:0 0 12px;font-size:16px;font-weight:600}
+    .switch{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:#102529;border-radius:10px;padding:5px}
+    .switch label{padding:10px 5px;cursor:pointer;text-align:center;border-radius:6px;line-height:1.35;font-size:15px;font-weight:650;display:grid;place-items:center}
+    input{position:absolute;width:1px;height:1px;opacity:0}
+    #open:checked~.switch [for=open],#limit:checked~.switch [for=limit]{background:var(--gold);color:#102529}
+    #open:focus-visible~.switch [for=open],#limit:focus-visible~.switch [for=limit]{outline:3px solid white;outline-offset:2px}
+    #open:checked~.outcome .capped,#limit:checked~.outcome .free{display:none}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line);margin:20px 0}
+    .stats div{padding:14px 5px;text-align:center;color:var(--dim);font-size:14px;line-height:1.4}
+    .stats b{font:normal 2.3rem/1.15 Georgia,serif;color:var(--ink);display:block;margin-bottom:4px}
+    .stats div:last-child b{color:var(--mint)}
+    .stats div:last-child b.capped{color:var(--gold)}
+    .outcome p{margin:12px 0}.outcome strong{color:var(--mint)}
+    .aside{margin-bottom:0}
+    details{margin:16px 0 28px}summary{cursor:pointer;color:var(--gold);font-weight:600}
+    article{max-width:700px;margin:36px 0}
+    article h2{margin-bottom:15px}
+    .links{border-top:1px solid var(--line);padding:24px 0;display:flex;flex-wrap:wrap;gap:18px}
+    footer{border-top:1px solid var(--line)}
+    @media(max-width:520px){body{font-size:16px}.intro{margin:24px 0 20px}.quote{font-size:1.3rem}.stats div{font-size:13px}.switch label{font-size:14px}.links{display:grid;gap:12px}header{padding:14px 0}.kicker{font-size:11px}}
+  </style>
+</head>
+<body>
+<header><a href="index.html#fun">← Lucid Emergence</a><span>Fun &nbsp; / &nbsp; Design 0.5</span></header>
+<main>
+  <div class="intro">
+    <div class="kicker">eMeRGeNCe &nbsp; / &nbsp; FIRST HEARTH</div>
+    <h1>The second meal</h1>
+    <p class="quote">“Bring me breakfast? I’ll pay you when you get back.”</p>
+    <p>At 7:20, four squares from home, Mira makes a promise to her neighbour. She has $2. A meal costs $1. By the time she reaches the kitchen, you’re considering a rule to stop hoarding.</p>
+  </div>
+  <section class="story" aria-label="Compare two versions of the same morning">
+    <fieldset>
+      <legend>8:50 am &nbsp; · &nbsp; Which rule will the kitchen apply?</legend>
+      <input id="open" name="rule" type="radio" checked aria-controls="outcome">
+      <input id="limit" name="rule" type="radio" aria-controls="outcome">
+      <div class="switch">
+        <label for="open">No purchase limit</label>
+        <label for="limit">One meal per buyer per day</label>
+      </div>
+      <div id="outcome" class="outcome" aria-live="polite" aria-atomic="true">
+        <p class="free">Mira spends both dollars. She eats one meal and carries the other home. At 10:20 she hands it over. Her neighbour pays her $1.</p>
+        <p class="capped">The kitchen records each buyer and refuses a second sale. Mira eats her one meal. At 10:20 she explains what happened. Her neighbour owes her nothing.</p>
+        <div class="stats">
+          <div><b>$1</b>Mira’s balance</div>
+          <div><b class="free">2</b><b class="capped">1</b>Meals bought</div>
+          <div><b class="free">1</b><b class="capped">0</b>Meals delivered</div>
+        </div>
+        <p class="free"><strong>10:40 am</strong> &nbsp; Mira is home. Her neighbour has breakfast. Try the limit and watch which number stays the same.</p>
+        <p class="capped"><strong>10:40 am</strong> &nbsp; Mira is home with the same $1. Her neighbour still needs breakfast. Who else could help?</p>
+      </div>
+    </fieldset>
+    <p class="aside">A worked example with two written outcomes. The only intervention is a rule at the point of sale. The game is in development.</p>
+  </section>
+  <details>
+    <summary>Follow the walk and the dice</summary>
+    <p>At 6:00 Mira’s foresight gives her a 2 in 20 chance to plan ahead. She rolls 18. At 7:00 hunger gets her moving. She leaves F4 and meets Citizen 08 beside E8. Her compassion gives her a 14 in 20 chance to agree. She rolls 5.</p>
+    <p>She reaches the hearth at P16 after 22 five-minute steps. Both versions assume enough stock, instant exchanges and a clear walk home. The limit, if selected, takes effect just before the sale.</p>
+    <p>In the ordinary sale, the favour raises the neighbour’s illustrative repayment threshold from 14 to 16. She rolls 14, enough either way. In the other version nothing is due, so she never rolls. No one has broken faith.</p>
+  </details>
+  <article>
+    <h2>What would you change next?</h2>
+    <p>Could a neighbour authorise a pickup? Could a hoarder recruit buyers? The same rule that opens a door for one can open it for the other.</p>
+    <p>In <strong>eMeRGeNCe</strong>, forty people start with a basic dwelling and the same daily income. Some enjoy a quiet routine. Others will seek partners, take risks, build fortunes or push for protection. A community can take shape through thousands of ordinary choices.</p>
+    <p>The player will be able to pause, rewind, introduce a general rule and watch people respond. You cannot reach into Mira’s account or change her mind. The society has to carry out your idea.</p>
+    <p>We want a moment when the game ends and you can tell its story. Playtesting will help us find that moment. You decide what matters when hunger, wealth, safety and freedom move in different directions.</p>
+  </article>
+  <nav class="links" aria-label="Design documents">
+    <a href="https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/fun/PEOPLE_BOTS_v0.5.md">Read Evolution 0.5</a>
+    <a href="https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/tree/main/fun">Design history and experiments</a>
+  </nav>
+</main>
+<footer><span>December 13, 2026 · THe BRaiD</span><a href="index.html">Lucid Emergence</a></footer>
+</body>
+</html>

@@ -54,6 +54,7 @@ Post feedback on [challenge issue #2](https://github.com/LuCiDeMeRGeNCe/LuCiDeMe
 | Authorship and evidence | [Provenance](PROVENANCE.md) | Editorial practices |
 | Intelligence and infrastructure | [Exploratory research note](research/INTELLIGENCE_INFRASTRUCTURE.md) | Fixed-model evaluation and temporal asymmetry; unvalidated |
 | Evolutionary intermediary | [Philosophical discussion](framework/EVOLUTIONARY_INTERMEDIARY.md) | Speculative; no empirical or priority claim |
+| Games and collaboration | [eMeRGeNCe · Compare two mornings](https://lucidemergence.github.io/LuCiDeMeRGeNCe/emergence.html) and [design history](fun/README.md) | Worked example of a rule’s unintended effects. Game in development. |
 | Research index | [Research and evidence](research/README.md) | Organizing framework |
 
 ## Interpretive rules
