@@ -179,7 +179,7 @@ The overarching objective is to contribute to a future in which increasing intel
 
 ## Explore this repository
 
-- **[Fun · eMeRGeNCe](fun/README.md)** — [Compare two mornings](https://lucidemergence.github.io/LuCiDeMeRGeNCe/emergence.html) in a society game where citizens respond to the rules you make. Follow the design history, originally called People Bots, and explore its experiments.
+- **[Fun · eMeRGeNCe](fun/README.md)** — [The fourth bowl](fun/PEOPLE_BOTS_v0.6.md) follows ten citizens through a day shaped by one rule. [Compare two mornings](https://lucidemergence.github.io/LuCiDeMeRGeNCe/emergence.html) in an earlier interactive example. The design history begins under the name People Bots.
 
 This founding statement is accompanied by a growing, explicitly categorized public archive:
 

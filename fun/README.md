@@ -4,11 +4,11 @@ A space for playful human–AI collaboration, games and shared discoveries. Inde
 
 ## eMeRGeNCe · A society shaped by its citizens
 
-**[Evolution 0.5 · The second meal](PEOPLE_BOTS_v0.5.md)** · December 13, 2026 · Design in progress
+**[Evolution 0.6 · The fourth bowl](PEOPLE_BOTS_v0.6.md)** · December 14, 2026 · Design in progress
 
-[Compare two mornings on the website](https://lucidemergence.github.io/LuCiDeMeRGeNCe/emergence.html)
+A $10 ceiling delays one lunch. The restaurant loses a sale. Its customer can now afford to become a competitor. Follow ten citizens through an authored day, then change five minutes and see what happens.
 
-Can a rule against hoarding stop one neighbour from helping another? Follow Mira from her front door to the kitchen and back. Change the rule just before she buys breakfast. See what the money alone leaves out.
+[Full day script](experiments/fourth-bowl.md) · [Route and account check](experiments/fourth_bowl.py) · [Earlier interactive example](https://lucidemergence.github.io/LuCiDeMeRGeNCe/emergence.html)
 
 Forty citizens start with the same income and basic shelter. The player can change the rules and follow their consequences. Citizens decide how to live. Earlier installments use the working title *People Bots*. The filenames stay stable so older links keep working.
 
@@ -18,12 +18,13 @@ Share [this folder](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/tree/main/f
 
 > Read the current eMeRGeNCe installment and its linked design history. Summarize the latest decisions in two sentences. Separate proposals from working features. Keep the calculations inspectable and discuss one question at a time.
 
-**Where we paused** — A session should end, and it need not declare a winner. What would make the player feel they had seen enough of the consequences to call the story complete? Leave the criterion open for playtesting.
+**Where we paused** — Can a viewer following forty citizens see why Mira goes looking for someone already on the way? Test the crossing at 14:15. Leave the session ending open for playtesting.
 
 ### Evolution record
 
 | Checkpoint | What it preserves |
 | --- | --- |
+| [0.6 · The fourth bowl](PEOPLE_BOTS_v0.6.md) | Ten intertwined routines, appointments, local knowledge, interrupted work and the time a rule consumes |
 | [0.5 · The second meal](PEOPLE_BOTS_v0.5.md) | Mira’s morning, daily intentions, contentment, promises, goodwill, patrols and how a player judges a society |
 | [0.4 · The $10 rule](PEOPLE_BOTS_v0.4.md) | Publication, financial records, collection, the transfer loophole and a proposed D20 encounter |
 | [0.3 · The player makes rules](PEOPLE_BOTS_v0.3.md) | Immutable board, real-time interventions, revised economy and citizen decisions |

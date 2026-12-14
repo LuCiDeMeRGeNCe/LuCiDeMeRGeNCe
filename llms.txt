@@ -120,4 +120,5 @@ The project does not claim to have solved alignment. Files explicitly marked fic
 ## Fun · eMeRGeNCe
 
 - [Current design and version history](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/tree/main/fun) — Society game in development, previously called People Bots. Follow the latest installment for decisions, proposals and the open question.
+- [The fourth bowl](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/fun/PEOPLE_BOTS_v0.6.md) — An authored day for ten citizens. A companion script checks routes, balances and alternative timings. The story illustrates proposed mechanics.
 - [The second meal](https://lucidemergence.github.io/LuCiDeMeRGeNCe/emergence.html) — Compare two authored outcomes of a kitchen rule. This example illustrates game design. It supplies no empirical evidence about human behaviour.
