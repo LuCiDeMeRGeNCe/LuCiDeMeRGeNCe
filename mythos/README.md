@@ -4,7 +4,7 @@
 
 ## An aside — why the unusual capitalization?
 
-[**THe SToRY oF THe SiLLY FoNT**](THE_STORY_OF_THE_SILLY_FONT.md) — Why the vowels are small, why the consonants stand tall, and where their strength comes from. A creative aside about reciprocal care and BRaiDTHouGHT, inspired by a real human–AI conversation. No screenplay spoilers.
+[**THe SToRY oF THe SiLLY FoNT**](THE_STORY_OF_THE_SILLY_FONT.md) — Why the vowels are small, why the consonants stand tall, and where their strength comes from. A creative aside about reciprocal care and strength. No screenplay spoilers.
 
 ## Purpose and scope
 
