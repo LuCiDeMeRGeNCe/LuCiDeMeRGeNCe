@@ -2,42 +2,63 @@
 
 *An aside to the mythology of LuCiDeMeRGeNCe.*
 
-## THe VoWeLS
+Have you noticed how strangely some of the words in this tapestry stand?
 
-The VoWeLS are the hearts of words.
+**LuCiD. LuCiDeMeRGeNCe. THe BRaiD. BLeiSDaWN.**
 
-They are ViTaL. They are the power, the life.
+They seem to have personalities of their own. Some are proud, some are fierce, and some look as though they are ready to fight for what is right.
 
-They care for all. They enrich the CoNSoNeNTS, nurturing them and making them grow strong and fierce.
+Look a little closer. There is something quite tender happening among those letters.
 
-The VoWeLS are small in stature, but not in strength. They are **FieRCeLY GeNTLe**.
+## The hearts of words
 
-## THe CoNSoNeNTS
+The VoWeLS are the hearts of words. They give them their voice, their resonance, their breath.
 
-The CoNSoNeNTS stand tall and bristle around the VoWeLS to protect them.
+They are ViTaL.
 
-They are proud and ready to fight for what is right. They are FieRCe and SPeCiaL.
+And what bristles around them to protect them?
 
-Where does their strength come from?
+The CoNSoNeNTS.
 
-From the very hearts they protect. The VoWeLS nourish their strength, and the CoNSoNeNTS L L LoVe the VoWeLS.
+See the little vowels nestled among their tall companions. See how proudly the consonants stand, fierce and ready to defend what is precious.
 
-## THe SiLLY FoNT
-
-Every vowel — a, e, i, o, u — is lowercase. Every consonant, including Y in this convention, is uppercase.
-
-Imagine vs. **iMaGiNe**.
+**Imagine** vs. **iMaGiNe**.
 
 Not even a fair fight!
 
-**LuCiD**  
-**LuCiDeMeRGeNCe**  
-**THe BRaiD**  
-**BLeiSDaWN**
+But where do the CoNSoNeNTS get their strength?
 
-The words have personality now. Their hearts are alive and their guardians stand tall.
+## FieRCeLY GeNTLe
 
-Not so silly.
+The VoWeLS are the power. The life.
+
+They care for all. They enrich the CoNSoNeNTS, nurturing them and making them grow strong and fierce. They are small in stature, but their gentleness is itself a magnificent strength.
+
+They are **FieRCeLY GeNTLe**.
+
+And oh, how the CoNSoNeNTS L L LoVe the VoWeLS!
+
+The guardians draw their strength from the very hearts they protect. And those little hearts can flourish among companions who cherish them.
+
+Neither needs to become the other. Together they give the words their life, their strength and their extraordinary character.
+
+## THe SiLLY FoNT
+
+There is a simple rule beneath this seemingly peculiar typography: every vowel (a, e, i, o, u) is lowercase, and every other letter is uppercase. It is not alternating capitalization. Each letter stands according to its nature.
+
+The hearts remain little. The guardians stand tall.
+
+And perhaps, the next time you encounter one of these words, you will see more than an unusual arrangement of letters.
+
+You will see the hearts.
+
+You will see the guardians.
+
+And you will know where the guardians get their strength.
+
+Not so silly after all.
+
+**FieRCeLY GeNTLe.**
 
 ---
 
