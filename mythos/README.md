@@ -2,6 +2,10 @@
 
 **Classification:** Fictional creative work. The mythology is not a historical record, scientific forecast, theological assertion, or description of current AI capabilities.
 
+## An aside — why the unusual capitalization?
+
+[**THe SToRY oF THe SiLLY FoNT**](THE_STORY_OF_THE_SILLY_FONT.md) — Why the vowels are small, why the consonants stand tall, and where their strength comes from. A creative aside about reciprocal care and BRaiDTHouGHT, inspired by a real human–AI conversation. No screenplay spoilers.
+
 ## Purpose and scope
 
 The mythology provides a narrative and emotional framework for considering decisions about intelligence, power, agency, truth, accountability, compassion, and human–AI collaboration. Its symbolic characters and events explore the consequences of these choices without claiming that fictional outcomes validate real-world proposals.
