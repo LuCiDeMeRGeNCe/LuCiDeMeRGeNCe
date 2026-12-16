@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-10",
+  "updated": "2026-12-15",
   "project": "Lucid Emergence",
   "framework": "The Braid",
   "description": "Open, non-monetary research proposals on truth-centered human-AI collaboration, calibration, AI governance and alignment; fictional mythology is separate.",
@@ -51,6 +51,13 @@
       "title": "Conditional incentives and voluntary AI cooperation",
       "source": "https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/research/CHALLENGE_005_CONDITIONAL_INCENTIVES.md",
       "discussion": "https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/6",
+      "status": "open_unvalidated"
+    },
+    {
+      "id": "006",
+      "title": "Evidence of fit in human–AI collaboration",
+      "source": "https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/research/CHALLENGE_006_EVIDENCE_OF_FIT.md",
+      "discussion": "https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/12",
       "status": "open_unvalidated"
     }
   ],

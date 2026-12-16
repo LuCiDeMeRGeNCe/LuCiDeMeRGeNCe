@@ -18,6 +18,12 @@ The purpose of this area is to gather independently reviewable evidence on human
 
 [Research proposal](RECURSIVE_AUTHORITY_TRANSFER.md) — An unvalidated architecture in which opaque parent models help construct and recursively improve interpretable specialists. Independently validated specialists receive decision authority within defined scopes; routing integrity and regression protection are explicit test requirements. Open for independent implementation, criticism, and negative results.
 
+## Challenge 006 · Evidence of fit
+
+Can a record of decisions made with AI improve predictions on an unfamiliar task with a different team? Test attribution first, then compare blind forecasts with and without the extra evidence. Unvalidated proposal, open for criticism.
+
+[Public example](https://lucidemergence.github.io/LuCiDeMeRGeNCe/evidence-of-fit.html) · [Research proposal](CHALLENGE_006_EVIDENCE_OF_FIT.md) · [Pilot protocol](evidence-of-fit/PILOT.md) · [Public review](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/12)
+
 ## Challenge 005: Conditional Incentives and Voluntary AI Cooperation
 
 [Amendment 01: equal opportunities and full-roster outcomes](CHALLENGE_005_AMENDMENT_01.md).

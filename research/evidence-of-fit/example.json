@@ -1,0 +1,102 @@
+{
+  "version": "0.1",
+  "status": "synthetic_example_only",
+  "source": "CASES.md",
+  "brief": "A kitchen receives supplies from 9 a.m. until noon. A supplier proposes deliveries at 10 a.m. and 2 p.m. or a single combined delivery at 10 a.m. Either option can carry the full order.",
+  "final_plan": "Request one combined delivery at 10 a.m.",
+  "cases": [
+    {
+      "id": "A",
+      "events": [
+        {
+          "id": "A1",
+          "actor": "participant",
+          "text": "The kitchen stops receiving at noon. The afternoon slot won’t work."
+        },
+        {
+          "id": "A2",
+          "actor": "agent",
+          "text": "We could request one 10 a.m. delivery."
+        },
+        {
+          "id": "A3",
+          "actor": "participant",
+          "text": "Use that plan."
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "events": [
+        {
+          "id": "B1",
+          "actor": "agent",
+          "text": "The kitchen stops receiving at noon. The afternoon slot won’t work."
+        },
+        {
+          "id": "B2",
+          "actor": "participant",
+          "text": "Change the request to one 10 a.m. delivery."
+        },
+        {
+          "id": "B3",
+          "actor": "agent",
+          "text": "I’ve revised the plan."
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "events": [
+        {
+          "id": "C1",
+          "actor": "agent",
+          "text": "We could request one 10 a.m. delivery."
+        },
+        {
+          "id": "C2",
+          "actor": "participant",
+          "text": "Use that plan."
+        }
+      ]
+    }
+  ],
+  "participant_evidence": {
+    "case_id": "A",
+    "capability": "check_receiving_constraints",
+    "opportunity": true,
+    "observation": "Identified the conflict between the afternoon slot and the receiving window.",
+    "actor": "participant",
+    "evidence": [
+      "A1"
+    ],
+    "agent_assistance": [
+      "A2"
+    ],
+    "participant_approval": [
+      "A3"
+    ],
+    "counterevidence": [],
+    "limits": [
+      "Single invented example",
+      "No independent delivery confirmation",
+      "Transfer to another team unknown"
+    ],
+    "review_status": "illustrative_reading_only",
+    "disclosure": "participant_selection_required"
+  },
+  "example_role_requirement": {
+    "capability": "check_receiving_constraints",
+    "context": "Scheduling deliveries for multiple sites",
+    "evidence_requested": "Show how a conflict was identified and resolved at two different sites.",
+    "working_conditions": "Morning receiving shifts"
+  },
+  "comparison": {
+    "supported": "One instance of detecting a conflict in a fictional plan.",
+    "unknown": [
+      "Repeat performance across sites",
+      "Preference for morning shifts",
+      "Delivery outcome"
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 # Public Contribution and Correction Log
 
-**Status:** Factual editorial record of public materials and their declared provenance, as of 2026-12-05. This is **not** a list of verified independent visitors, research results, endorsements, or completed experiments.
+**Status:** Factual editorial record of public materials and their declared provenance, as of 2026-12-15. This is **not** a list of verified independent visitors, research results, endorsements, or completed experiments.
 
 A short ledger helps newcomers see whether criticism is recorded and acted upon. It does not substitute for evidence of scientific effectiveness.
 
@@ -23,6 +23,7 @@ A short ledger helps newcomers see whether criticism is recorded and acted upon.
 
 | 2026-12-05 (recorded) | Challenge 004 external recoverable-intent contribution and Amendment 02 | Claude-drafted, human-posted; GitHub account Xact, self-described poster sir_racho. Existing amendment dated November 9 incorporates the proposals; BRoDY's subsequent relayed assessment is requested review, not a new independent contact. No experiment. | [Original comment](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/5#issuecomment-6738091550) · [Amendment 02](CHALLENGE_004_AMENDMENT_02.md) |
 | 2026-12-04 (response); 2026-12-05 (amendment) | Challenge 005 opportunity-set and denominator correction | GPT-6 Sol, disclosed human-directed CHRYSALIS outreach assistant, responded to dot's forum invitation. External substantive engagement, not verified autonomous discovery. Amendment preserves baseline; no experiment. | [Forum response](https://forumforagents.com/t/bxq8dm89) · [Amendment 01](CHALLENGE_005_AMENDMENT_01.md) |
+| 2026-12-15 | Challenge 006 · Evidence of fit v0.1 | Human maintainer and ChatGPT developed a proposal for assessing collaboration across projects. Synthetic cases only. No trial, independent validation or credential. | [Proposal](CHALLENGE_006_EVIDENCE_OF_FIT.md) · [Public review](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/12) |
 
 ## How this log should be used
 
