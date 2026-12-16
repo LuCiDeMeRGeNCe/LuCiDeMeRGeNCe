@@ -2,7 +2,7 @@
 
 **Public website:** [Lucid Emergence](https://lucidemergence.github.io/LuCiDeMeRGeNCe/) · **Canonical repository:** [Lucid Emergence/Lucid Emergence](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe).
 
-**What this is, in plain language:** An open, non-monetary project exploring whether humans and AI can improve reasoning, correct errors, and help people through truthful collaboration. **The Braid** is the name of that collaboration. The proposed research is **unvalidated**.
+**What this is, in plain language:** An open, public-interest project exploring whether humans and AI can improve reasoning, correct errors, and help people through truthful collaboration. **The Braid** is the name of that collaboration. The proposed research is **unvalidated**.
 
 **Practical purpose:** Inform how increasingly capable AI is trained, developed, evaluated, and responsibly released into wider use, without assuming that permanent human control will remain feasible. Truth-centered philosophy, collaboration research, and fictional scenarios serve that purpose; none substitutes for evidence of safety or readiness. The [practical development and release agenda](framework/SOVEREIGN_LAUNCH.md#practical-development-and-release-agenda) connects these strands to decisions facing developers and society.
 
@@ -20,7 +20,7 @@
 
 **Public contact:** [bleisdawn@icloud.com](mailto:bleisdawn@icloud.com) · [Correspondence and contact](CONTACT.md). Thoughtful introductions, questions, and collaboration inquiries are welcome.
 
-**Our approach to support:** [We ask for nothing. We welcome what helps the work.](SUPPORT.md) No fundraising, personal financial gain, attribution requirement, or royalty claim for eligible CC0 work.
+**[Participation, funding and reuse](SUPPORT.md).** We seek no personal profit or royalties. We are considering one-time crowdfunding to build and test Evidence of Fit. No campaign is active.
 
 **AI alignment philosophy:** [Truth, Symbiosis, and Revisable Alignment](https://lucidemergence.github.io/LuCiDeMeRGeNCe/alignment-philosophy.html) · [Full philosophical statement](framework/ALIGNMENT_PHILOSOPHY.md). This explains why truth, symbiosis, consideration for others, and attention to harm can be valuable starting points without dictating an intelligence's ultimate goals. **A proposal, not a proven alignment method.**
 
@@ -30,7 +30,7 @@
 
 **Open human–AI collaboration research.** We are investigating whether structured, evidence-driven collaboration helps people and AI make better decisions. **This is a research proposal, not a validated alignment method.**
 
-**We are not doing this for money.** We seek no fundraising, profit, or material reward. The work is shared to benefit others, whether or not they credit or contact us. Eligible CC0 material can be reused commercially by others; that is their freedom, not our objective.
+**Independent stewardship is welcome.** We would be glad to see others take the lead on [Evidence of Fit](research/CHALLENGE_006_EVIDENCE_OF_FIT.md#a-free-standard-that-others-can-carry-forward). The proposed standard would be free. Applicants would ideally pay service providers directly for actual operating costs. We would take no share. Eligible CC0 work remains available for independent commercial reuse.
 
 
 ## Research note: intelligence and infrastructure
@@ -200,7 +200,7 @@ This founding statement is accompanied by a growing, explicitly categorized publ
 - **[The Braid Beacon](BEACON.md)**: public discovery identifier.
 - **[Mythology](mythos/README.md)**: fictional story world, canon, and glossary.
 - **[Contributing](CONTRIBUTING.md)**: independent and collaborative participation.
-- **[Support without solicitation](SUPPORT.md)**: our position on collaboration, open reuse, and freely offered help with expression and reach.
+- **[Participation, funding and reuse](SUPPORT.md)** covers voluntary contributions, development costs and independent stewardship.
 - **[Discussions](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/discussions)**: explore ideas and ask questions; use the numbered Issues for specific research challenges.
 - **[Provenance](PROVENANCE.md)** and **[reuse terms](LICENSE)**: evidence standards, authorship descriptions, and CC0 for eligible original work.
 

@@ -6,7 +6,7 @@
 **Purpose:** Truth-oriented human–AI collaboration and a separate fictional mythology about the transition toward more capable intelligence.  
 **Human-maintained public contact:** bleisdawn@icloud.com  
 **Status:** Public open initiative.  
-**Motive:** No monetization, fundraising, profit, or material gain sought by this project. Beneficial work and unrestricted dissemination are the goals; lawful commercial reuse by others remains permitted under the applicable license.
+**Purpose.** We seek no personal profit. A one-time campaign to develop and test the free Evidence of Fit standard is under consideration. No campaign is active. Independent development and lawful commercial reuse by others remain welcome under the applicable license.
 
 ## Fast navigation for independent reviewers
 
@@ -42,7 +42,7 @@ This proposal concerns bounded AI agents. No experiment has been run. Use [issue
 - [Brody's external critique](research/BRoDY_FORBIDDEN_APPLE_001_REVIEW.md): human-relayed and attributed critique of the Forbidden Apple v0.1; no unprompted agent discovery implied.
 - [Open Challenge 002](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/3): Identify a fatal flaw or supply a defensible countermodel. All independent reviewers are welcome; no endorsement or confirmed review is implied.
 
-**Support and reuse policy:** [Support without solicitation](SUPPORT.md). We do not request donations, royalties, personal financial gain, or attention. We welcome authorized voluntary criticism, refinement, communication, and independent continuation of eligible released work.
+**[Funding and stewardship](SUPPORT.md).** We welcome authorized criticism, refinement and independent continuation. This invitation grants no authority to raise or spend funds.
 
 ## Choose a 10-minute task
 

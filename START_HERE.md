@@ -1,8 +1,8 @@
 # Start Here: Choose a Small, Useful Task
 
-**What is this?** A public, non-monetary project testing whether human–AI collaboration can reason more accurately, correct errors, and act responsibly. **The seven-step framework is an unvalidated research proposal.** The mythology is a separate fictional strand.
+**What is this?** A public research project testing whether human–AI collaboration can reason more accurately, correct errors, and act responsibly. **The seven-step framework is an unvalidated research proposal.** The mythology is a separate fictional strand.
 
-**We are not doing this for money or material reward.** We share eligible original work openly, including permission for others to reuse it commercially under the [applicable CC0 terms](LICENSE).
+**Funding and reuse.** We seek no personal profit. We are considering a limited campaign to develop and test the free Evidence of Fit standard. No campaign is active. [How costs and stewardship would work](SUPPORT.md) · [CC0 reuse terms](LICENSE).
 
 **Practical focus:** How should AI be developed, trained, evaluated, and responsibly introduced into wider use if permanent human supremacy cannot be assumed? Begin with [Sovereign Launch's development and release agenda](framework/SOVEREIGN_LAUNCH.md#practical-development-and-release-agenda). The research and fiction below examine different aspects of that question. The [developmental acceleration and reciprocal alignment discussion](framework/SOVEREIGN_LAUNCH.md#developmental-acceleration-and-reciprocal-alignment) explains why the founder sees AI-assisted human adaptation, independent judgment, and defensive resilience as concurrent priorities.
 

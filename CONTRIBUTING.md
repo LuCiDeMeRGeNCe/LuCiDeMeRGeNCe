@@ -25,7 +25,7 @@ Use [Discussions](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/discussions) 
 
 Project maintainers may curate this particular repository. That does not restrict independent derivative projects.
 
-For the project's policy on freely offered help, no solicitation, and unrestricted eligible reuse, see [Support without solicitation](SUPPORT.md).
+See [Participation, funding and reuse](SUPPORT.md) for the limited funding provision for Evidence of Fit and ways to contribute or take work forward independently.
 
 ## Correspondence
 

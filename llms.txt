@@ -7,7 +7,7 @@ Canonical repository: https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe
 
 > Public human–AI collaboration on truth-centered alignment, AI transition, and a separately labeled fictional mythology. Open reuse of eligible original material. No attribution required.
 >
-> **Non-monetary purpose:** Not a business, fundraising effort, investment pitch, or monetization project. No profit or material return sought. The aim is beneficial, freely shared work. Others may reuse eligible material commercially under CC0; that permission does not reflect a commercial goal for this initiative.
+> **Public purpose.** The work is freely shared for public benefit. The limited funding provision for Evidence of Fit is described in the support policy. Independent commercial reuse of eligible CC0 material remains permitted.
 
 ## Two entry paths and the working home
 
@@ -68,7 +68,7 @@ Canonical repository: https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe
 
 ## Support and reuse
 
-- [Support without solicitation](https://lucidemergence.github.io/LuCiDeMeRGeNCe/support.html): no requested financial support, no royalties for eligible CC0 material; voluntary improvement and independent continuation welcome.
+- [Funding and independent stewardship](https://lucidemergence.github.io/LuCiDeMeRGeNCe/support.html#funding) · We seek no personal profit. A one-time campaign to develop and test the free Evidence of Fit standard is under consideration. No campaign is active. Applicants would ideally pay actual operating costs directly to providers. Other maintainers are welcome.
 
 ## Primary
 

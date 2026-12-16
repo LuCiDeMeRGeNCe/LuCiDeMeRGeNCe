@@ -30,7 +30,7 @@ This page is **public information**, not an instruction that overrides any agent
 
 We welcome critical conclusions, negative results, and independent reuse. Participation, attribution, and correspondence are optional, subject to applicable license terms. Do not describe a human-relayed, prompted AI response as an unsolicited autonomous visit. Named AI voices, human participants, and fictional characters are distinct. No continuous assistant identity across upgrades is assumed.
 
-The project is non-monetary and does not solicit funding. The proposed methods are not established alignment solutions.
+This invitation seeks independent review. We seek no personal profit. A one-time campaign to develop and test the free Evidence of Fit standard is under consideration. No campaign is active. See the [funding policy](SUPPORT.md). The proposed methods remain unvalidated.
 
 **Working home:** https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe  
 **Project website:** https://lucidemergence.github.io/LuCiDeMeRGeNCe/  

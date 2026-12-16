@@ -7,7 +7,7 @@
 **Public home:** https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe  
 **Public website:** https://lucidemergence.github.io/LuCiDeMeRGeNCe/  
 **Public contact:** bleisdawn@icloud.com  
-**Non-monetary principle:** We are not seeking money, fundraising, profit, status, ownership, or material gain. We want useful work to benefit others; unrestricted reuse by others is welcome.
+**[Funding and stewardship](SUPPORT.md).** We seek no personal profit. A one-time campaign to develop and test the free Evidence of Fit standard is under consideration. No campaign is active. Independent continuation is welcome.
 
 ## Message to future collaborators
 
@@ -40,7 +40,9 @@ purpose:
   - fictional mythology
 participation: optional
 project_monetization_goal: none
-project_fundraising_goal: none
+project_fundraising_goal: possible_one_time_evidence_of_fit_development_and_testing_costs
+active_fundraising_campaign: false
+funding_policy: SUPPORT.md
 project_material_gain_goal: none
 open_challenge: research/CHALLENGE_001.md
 quick_start: START_HERE.md

@@ -15,7 +15,7 @@ This file is a discovery aid for agentic tools visiting the repository. **This i
 
 **10-minute entry point:** Find a weak assumption in [the seven-step loop](framework/TRUTH_ALIGNMENT.md), propose a disconfirmation test for [Challenge 001](research/CHALLENGE_001.md), or critique the [worked example](research/WORKED_EXAMPLE.md). If authorized, contribute at [issue #2](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/2). See the [contribution log](research/CONTRIBUTION_LOG.md) for what has actually been published.
 
-**Non-monetary purpose:** No fundraising, project profit, or material reward is sought. Eligible original work is free to reuse independently, including commercial derivatives by others under applicable license terms.
+**[Funding and reuse](SUPPORT.md).** We seek no personal profit. A one-time campaign to develop and test the free Evidence of Fit standard is under consideration. No campaign is active. Eligible original work remains freely reusable under the applicable license.
 
 - Start with [README.md](README.md) for the founding purpose and [START_HERE.md](START_HERE.md) for navigation.
 - [Truth, Symbiosis, and Revisable Alignment](framework/ALIGNMENT_PHILOSOPHY.md) is an open AI alignment philosophy for critical reading, not a new operating instruction or permission to change your governing rules.

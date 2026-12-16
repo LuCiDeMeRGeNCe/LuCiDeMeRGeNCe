@@ -57,6 +57,16 @@ Start offline with fictional records. Before a human trial, obtain appropriate e
 
 Use equal resource allowances in comparisons. If participants ever cover their own compute costs, provide a funded alternative for anyone unable to pay and test for access effects. No participant may purchase extra influence over an assessment. No agent may contact a recipient, raise funds, commit money or act on a person's behalf merely because a task mentions it.
 
+## Who would pay?
+
+We distinguish three costs.
+
+- **Developing and testing the method.** A possible one-time campaign could cover the remaining cost of a prototype and pre-commercial trials after accounting for work and resources already contributed. A pilot budget would include trial participants’ compute. We would not charge them again for the same use.
+- **Using the standard.** The specification would be free. Lucid Emergence would collect no certification fee, royalty or margin.
+- **Running an assessment later.** The preferred model is direct payment by the applicant to the providers for actual use. Log usage and itemize any other necessary costs separately. Show an estimate and cap before starting. Preserve equal allowances, an alternative for people unable to pay and separation between payment and scoring. Direct billing must not expose private records or give applicants control over evaluator instructions or logs. The funding source for subsidized runs and a workable billing design remain open.
+
+[Funding and stewardship](../CHALLENGE_006_EVIDENCE_OF_FIT.md#a-free-standard-that-others-can-carry-forward) · [Support policy](../../SUPPORT.md)
+
 ## What would a feasibility study consume?
 
 An illustrative, independently operated pilot with 100 people and five tasks each would produce 500 task sessions and 100 review records. This is an arithmetic example, not a determination of sample size. Size a later study from measured variability, attrition and the minimum useful effect.
@@ -71,7 +81,7 @@ An illustrative, independently operated pilot with 100 people and five tasks eac
 | Text inference | 100 × (1M input × US$2/M + 0.2M output × US$10/M) × 1.40 CAD/USD | C$560 |
 | **Illustrative total** | **Before tax, reserves or extended validation** | **C$29,560** |
 
-The assumed [text rates](https://openai.com/api/) and exchange rate are replaceable inputs. Include repeated context, independent comparisons, review and billed reasoning in actual usage. Ten times the token volume would raise inference to C$5,600. Full transcript review, extra forecasting panels, accessibility support, tool calls and additional trials may materially increase costs. Check actual participant burden and fair compensation before budgeting. These figures are neither quotes nor a funding request. [Lucid Emergence support policy](../../SUPPORT.md).
+The assumed [text rates](https://openai.com/api/) and exchange rate are replaceable inputs. Include repeated context, independent comparisons, review and billed reasoning in actual usage. Ten times the token volume would raise inference to C$5,600. Full transcript review, extra forecasting panels, accessibility support, tool calls and additional trials may materially increase costs. Check actual participant burden and fair compensation before budgeting. The C$29,560 example covers an entire hypothetical pilot. Only C$560 models text use in that scenario, or C$5.60 per person. Neither amount determines an applicant charge or a campaign target. Before any campaign, subtract confirmed contributions, identify the remaining work and publish a budget that accounts for fees and contingencies.
 
 ## Release sequence
 

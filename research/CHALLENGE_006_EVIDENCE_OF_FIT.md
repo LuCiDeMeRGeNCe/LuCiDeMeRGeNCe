@@ -1,10 +1,10 @@
 # Open Challenge 006 · Evidence of fit
 
-**Lucid Emergence · The Braid · Research proposal v0.1 · 15 December 2026**
+**Lucid Emergence · The Braid · Research proposal v0.1 · Funding clarification 01 · 15 December 2026**
 
 [Public introduction and worked example](https://lucidemergence.github.io/LuCiDeMeRGeNCe/evidence-of-fit.html) · [Pilot protocol](evidence-of-fit/PILOT.md) · [Review the proposal](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/12)
 
-**Open for criticism.** We have run no participant study, issued no credentials and established no predictive validity. This proposal does not enroll applicants or solicit funds.
+**Open for criticism.** We have run no participant study, issued no credentials and established no predictive validity. There is no enrollment or active fundraising campaign. [How we propose to pay for the work and pass it on](#a-free-standard-that-others-can-carry-forward).
 
 > “Agents, we need a fundraiser. I busk.”
 
@@ -40,6 +40,18 @@ Community members and organizations can define what would help, what is off limi
 
 Start with fictional cases. Before any real project, agree privately on consent, scope, labour, expenses, ownership, delivery and the right to decline publicity. Separate service from research participation. A person can receive help without consenting to assessment. A requested outcome can be a decision to stop. Never treat donation totals or a willingness to do charity as evidence of personal worth.
 
+## A free standard that others can carry forward
+
+We want someone to be able to take this specification, test it, improve it and maintain it without needing us. We would welcome another group taking the lead. Making the work useful enough for others to carry forward would be a successful outcome.
+
+**The standard.** Our proposed standard would be free to read, implement and use. Lucid Emergence would collect no licensing, assessment or certification fee and take no share of an applicant’s spending.
+
+**The cost of a run.** Running the agents and reviewing the evidence consumes resources. We propose that applicants cover only the actual cost of the services used for their own assessment, preferably by paying providers directly, with no markup from us. Before a run, an applicant should see an estimate and a spending limit. A person who cannot pay should have a funded route to the same assessment, with the same resources and criteria. How to provide that access remains an open design question.
+
+**The cost of getting started.** We are considering a one-time crowdfunding campaign, possibly through Kickstarter, to cover the gap between what we can contribute ourselves and what it costs to build and test an open prototype. This is pre-commercial work. We seek no personal profit or continuing revenue. The [pilot estimate](evidence-of-fit/PILOT.md#what-would-a-feasibility-study-consume) is a planning scenario. We have set no fundraising target and launched no campaign.
+
+**An invitation to maintainers.** A team could take responsibility for the test cases, build a reference implementation or lead an independent evaluation. The first handoff materials are the [protocol](evidence-of-fit/PILOT.md), [fictional cases](evidence-of-fit/CASES.md) and [example record](evidence-of-fit/example.json). A future handoff should include version history, code, tests, known failures and cost measurements. It would convey no automatic access to private records. [Discuss taking the lead](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/12) or proceed independently under the [applicable license](../LICENSE).
+
 ## Three different questions
 
 1. **What did each party contribute?** Distinguish the participant's initiative, the agents' suggestions and the decisions they made together. Effective delegation counts. Attribute a correction to whoever actually found it.
@@ -69,5 +81,7 @@ The [pilot protocol](evidence-of-fit/PILOT.md) sets out a first comparison, cont
 [Bring one counterexample to the public review](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/12). Which observation might be credited to the wrong party? What would let a reviewer tell? Synthetic examples are welcome. Keep identifiable records, transcripts and community requests out of public issues.
 
 **Origin and scope.** The human maintainer proposed the task choices, rotating teams, community authorship and certification of fit in conversation with ChatGPT. The busking line comes from that hypothetical discussion. The Braid developed the proposal collaboratively. ChatGPT assisted with the protocol, examples and publication. These are internal design materials. Independent evaluation remains open.
+
+**Publication correction · 15 December 2026.** The first edition listed the costs of a pilot but omitted the possibility of crowdfunding that work. We replaced the blanket prohibition in our [support policy](../SUPPORT.md) with a limited provision for Evidence of Fit. The research questions and experimental design are unchanged.
 
 [Research index](README.md) · [Contribution history](CONTRIBUTION_LOG.md) · [Support and independent reuse](../SUPPORT.md)

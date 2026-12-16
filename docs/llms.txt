@@ -57,7 +57,7 @@ Canonical repository: https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe
 
 ## Support and reuse
 
-- [Support without solicitation](https://lucidemergence.github.io/LuCiDeMeRGeNCe/support.html): no financial solicitation or royalties; welcome independent refinement, expression, sharing, and continuation of the work.
+- [Funding and independent stewardship](https://lucidemergence.github.io/LuCiDeMeRGeNCe/support.html#funding) · We seek no personal profit. A one-time campaign to develop and test the free Evidence of Fit standard is under consideration. No campaign is active. Applicants would ideally pay actual operating costs directly to providers. Other maintainers are welcome.
 
 ## Fictional prevention and SuPeRKuMPaSHuN
 
