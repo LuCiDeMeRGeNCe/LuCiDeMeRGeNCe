@@ -16,7 +16,7 @@
 
 **Research fast lane, here on GitHub:** [Issues](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues) · [Research sources](research/README.md) · [Correction and contribution log](research/CONTRIBUTION_LOG.md) · [How to contribute](CONTRIBUTING.md). GitHub is the working home; the website is the public introduction.
 
-**Open Challenge 006 · [Evidence of fit](https://lucidemergence.github.io/LuCiDeMeRGeNCe/evidence-of-fit.html).** What can a collaboration record tell us that the finished work cannot? Compare three fictional exchanges, then challenge the proposed five-project assessment. [Research proposal](research/CHALLENGE_006_EVIDENCE_OF_FIT.md) · [Public review](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/12). No participant trial has been run.
+**Open Challenge 006 · [Evidence of fit](https://lucidemergence.github.io/LuCiDeMeRGeNCe/evidence-of-fit.html).** How could someone demonstrate the professional skill of directing AI teams? We propose a portable, independently reviewed profile based on five projects. Applicants and employers could describe capabilities and job requirements in the same terms. [Research proposal](research/CHALLENGE_006_EVIDENCE_OF_FIT.md) · [Public review](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/12). No participant trial has been run.
 
 **Public contact:** [bleisdawn@icloud.com](mailto:bleisdawn@icloud.com) · [Correspondence and contact](CONTACT.md). Thoughtful introductions, questions, and collaboration inquiries are welcome.
 

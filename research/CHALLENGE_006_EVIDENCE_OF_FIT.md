@@ -4,7 +4,28 @@
 
 [Public introduction and worked example](https://lucidemergence.github.io/LuCiDeMeRGeNCe/evidence-of-fit.html) · [Pilot protocol](evidence-of-fit/PILOT.md) · [Review the proposal](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/12)
 
-**Open for criticism.** We have run no participant study, issued no credentials and established no predictive validity. There is no enrollment or active fundraising campaign. [How we propose to pay for the work and pass it on](#a-free-standard-that-others-can-carry-forward).
+## When directing AI is the job
+
+We want to help define an emerging kind of professional work. An employer could hire someone specifically for their ability to turn a problem into useful, verified work with a team of AI agents. How could an applicant demonstrate that ability, especially when their résumé contains no programming or engineering job title?
+
+**Evidence of Fit is a proposal for a free, cross-industry standard for documenting that skill.** The intended result is a portable, independently reviewed profile. Applicants could use it across employers. Employers could use the same terms to describe the work they need done.
+
+Imagine a food network asks someone to coordinate deliveries. AI could write scheduling software. The person directing it would have to discover each kitchen’s constraints, decide what to delegate, test the result and know when to seek expert help. Coding might be incidental to this role. A role responsible for engineering the scheduling system could require additional technical qualifications. The profile should make that distinction visible.
+
+### What fit means
+
+Fit is a comparison between the demands of a particular role, evidence of what a person has done with AI under stated conditions, and what that person wants from work. A useful comparison should identify a relevant example, the assistance involved, the limits of the evidence and the next question for both parties.
+
+1. **Five projects.** The applicant chooses meaningful tasks and works with rotating teams. They can bring their own projects, choose from a catalogue or take up a request from a community group.
+2. **Independent review.** Reviewers separate from the assisting teams examine the decisions and outcomes across the five sessions. They cite specific events, preserve disagreements and distinguish individual, delegated and joint contributions. Separate reviewers can still share biases.
+3. **A portable profile.** Applicants could inspect and challenge findings, add evidence over time and download a record. They could also grant a named employer secure, time-limited access to verify selected findings. That permission would exclude raw transcripts. A downloaded copy could be retained by its recipient, so applicants should choose what to include before sharing.
+4. **Comparable job postings.** Employers could state the decisions a role involves, the assistance available, the evidence requested and the working conditions. An applicant’s agent could compare listings with the profile and the applicant’s preferences, explain a possible fit and flag missing evidence. People would decide whether to pursue the match.
+
+If the method proves useful, certification could attest to how the evidence was reviewed. It could never guarantee success in a job. There is no proposed universal score or pass mark.
+
+**Research status.** The profile, secure verification and job matching described above are design goals. We have run no participant study, issued no credentials and established no predictive validity. There is no enrollment or active fundraising campaign. [How we propose to pay for the work and pass it on](#a-free-standard-that-others-can-carry-forward).
+
+## Where professional judgment might first appear
 
 > “Agents, we need a fundraiser. I busk.”
 
@@ -14,11 +35,7 @@ The first contribution worth recording happened before anyone raised a dollar. T
 
 What could a person show us about how they work with AI by doing something they already care about?
 
-## The proposal
-
-Give each participant five projects and a succession of helpful AI teams. Let them choose from a catalogue, bring their own projects or take up a request written by someone who needs the work. The participant keeps a useful result whenever possible. Each team records the decisions that shaped it. A separate review compares the evidence across the five sessions.
-
-The long-term aim is a **portable certification of fit**. It would document which capabilities someone demonstrated, with what assistance, under which conditions and with what uncertainty. It would have no universal grade or pass mark. People could add evidence over time, dispute an interpretation and choose what to share.
+The participant should keep a useful result whenever possible. A person could demonstrate professional judgment in an ordinary activity long before anyone hired them for it. Whether that judgment carries over to a new setting is the empirical question.
 
 **Standardize the evidence. Never standardize the human.**
 
@@ -62,11 +79,18 @@ A partnership can do excellent work while telling us very little about either pa
 
 ## What a reader could see
 
-A participant could share a short, specific record such as the following fictional example.
+Consider [Case A](evidence-of-fit/CASES.md#case-a). A fictional job posting and one entry in a profile could describe the same capability.
 
-> **Checking constraints · one observed instance.** After the agent proposed two deliveries, the participant checked the receiving schedule, identified the closed afternoon slot and requested a single morning delivery. The revised plan met the stated hours. No delivery took place. Performance with another team remains unknown.
+| Field | Job posting | Evidence the applicant selects |
+| --- | --- | --- |
+| Work | Coordinate deliveries across kitchens on morning shifts | One simulated kitchen with a noon cutoff |
+| Capability | Detect and resolve receiving conflicts with AI | The participant flagged the 2 p.m. conflict (A1). The agent suggested a morning delivery (A2). The participant approved it (A3). |
+| Evidence requested | Examples at two different sites | One planning exercise. A second site and actual delivery remain unverified. |
+| Working conditions | Morning availability | The applicant has yet to indicate a preference. |
 
-A role description could ask for the same kind of evidence, state how often the decision arises and describe the actual working conditions. The participant could compare those requirements with their own preferences, inspect the supporting examples and decide whether to apply. The employer could review only the evidence the participant chose to release. The [example record](evidence-of-fit/example.json) shows one possible shared vocabulary.
+An applicant’s agent could ask whether simulated work counts, whether the applicant has another example and whether mornings suit them. A missing second example does not establish inability. It identifies a question for a conversation.
+
+The [machine-readable example](evidence-of-fit/example.json) connects the role and the observation through the same capability identifier. The example illustrates a possible format. A secure service, independent reviewers and any claim of reliable matching would need separate development and evaluation.
 
 Avoid personality diagnoses, opaque rankings and precise-looking percentages without validation. A missing observation stays **unknown**. This prototype has no role in hiring, rejection or employee evaluation.
 
@@ -83,5 +107,7 @@ The [pilot protocol](evidence-of-fit/PILOT.md) sets out a first comparison, cont
 **Origin and scope.** The human maintainer proposed the task choices, rotating teams, community authorship and certification of fit in conversation with ChatGPT. The busking line comes from that hypothetical discussion. The Braid developed the proposal collaboratively. ChatGPT assisted with the protocol, examples and publication. These are internal design materials. Independent evaluation remains open.
 
 **Publication correction · 15 December 2026.** The first edition listed the costs of a pilot but omitted the possibility of crowdfunding that work. We replaced the blanket prohibition in our [support policy](../SUPPORT.md) with a limited provision for Evidence of Fit. The research questions and experimental design are unchanged.
+
+**Purpose clarification · 15 December 2026.** The earlier version led with the measurement problem. This revision places the proposed professional standard and the applicant’s path to a job posting first. The [pilot protocol](evidence-of-fit/PILOT.md) remains unchanged. Its fifth task is held back to test a forecast before the final profile is assembled.
 
 [Research index](README.md) · [Contribution history](CONTRIBUTION_LOG.md) · [Support and independent reuse](../SUPPORT.md)

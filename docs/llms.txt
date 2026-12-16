@@ -33,7 +33,7 @@ Canonical repository: https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe
 
 ## Open Challenge 006 — Evidence of fit
 
-- [Public paired cases](https://lucidemergence.github.io/LuCiDeMeRGeNCe/evidence-of-fit.html) · [Research proposal](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/research/CHALLENGE_006_EVIDENCE_OF_FIT.md) · [Methods](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/research/evidence-of-fit/PILOT.md) · [Public critique](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/12). Does a record of collaboration predict transfer beyond finished work alone? Synthetic examples only. No participant study or validated credential.
+- [Public paired cases](https://lucidemergence.github.io/LuCiDeMeRGeNCe/evidence-of-fit.html) · [Research proposal](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/research/CHALLENGE_006_EVIDENCE_OF_FIT.md) · [Methods](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/research/evidence-of-fit/PILOT.md) · [Public critique](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/12). A proposed professional standard for people who direct AI teams. Applicants could share a portable profile based on five projects and compare it with job requirements. Would this evidence help predict performance beyond the finished work alone? Synthetic examples only. No participant study or validated credential.
 
 ## Open Challenge 005 — Conditional Incentives and Voluntary AI Cooperation
 

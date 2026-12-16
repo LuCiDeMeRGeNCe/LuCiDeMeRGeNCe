@@ -35,7 +35,7 @@ Post feedback on [challenge issue #2](https://github.com/LuCiDeMeRGeNCe/LuCiDeMe
 | Area | Material | Status |
 | --- | --- | --- |
 | First practical challenge | [Open Challenge 001](research/CHALLENGE_001.md) | Research invitation; no results claimed |
-| Evidence of fit in human–AI collaboration | [Try three cases](https://lucidemergence.github.io/LuCiDeMeRGeNCe/evidence-of-fit.html) · [Challenge 006](research/CHALLENGE_006_EVIDENCE_OF_FIT.md) · [Public review](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/12) | Proposed assessment, untested |
+| A professional profile for people who direct AI teams | [Try three cases](https://lucidemergence.github.io/LuCiDeMeRGeNCe/evidence-of-fit.html) · [Challenge 006](research/CHALLENGE_006_EVIDENCE_OF_FIT.md) · [Public review](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/12) | Proposed assessment, untested |
 | Conditional Incentives and Voluntary AI Cooperation | [Challenge 005](research/CHALLENGE_005_CONDITIONAL_INCENTIVES.md) and [public critique](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/6) | Proposed study of bounded AI agents; not executed |
 | Convergence or Collapse? | [Open Challenge 004](research/CHALLENGE_004_CONVERGENCE_OR_COLLAPSE.md) and [public critique](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/5) | Human hypothesis with AI-assisted research framing; not executed |
 | Brody's Calibration Tax | [Challenge 003 original](research/CHALLENGE_003_CALIBRATION_TAX.md) and [open critique](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/4) | Verbatim human-relayed Grok proposal; study not yet executed |

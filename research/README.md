@@ -20,7 +20,7 @@ The purpose of this area is to gather independently reviewable evidence on human
 
 ## Challenge 006 · Evidence of fit
 
-Can a record of decisions made with AI improve predictions on an unfamiliar task with a different team? Test attribution first, then compare blind forecasts with and without the extra evidence. Unvalidated proposal, open for criticism.
+We propose a cross-industry standard for people whose work involves directing AI teams. Five projects could become a portable profile an applicant could share with employers. The first research question is whether that evidence improves forecasts on an unfamiliar task with a different team. Unvalidated proposal, open for criticism.
 
 [Public example](https://lucidemergence.github.io/LuCiDeMeRGeNCe/evidence-of-fit.html) · [Research proposal](CHALLENGE_006_EVIDENCE_OF_FIT.md) · [Pilot protocol](evidence-of-fit/PILOT.md) · [Public review](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/12)
 

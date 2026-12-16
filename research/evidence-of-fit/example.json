@@ -89,7 +89,8 @@
     "capability": "check_receiving_constraints",
     "context": "Scheduling deliveries for multiple sites",
     "evidence_requested": "Show how a conflict was identified and resolved at two different sites.",
-    "working_conditions": "Morning receiving shifts"
+    "working_conditions": "Morning receiving shifts",
+    "role": "Delivery coordinator"
   },
   "comparison": {
     "supported": "One instance of detecting a conflict in a fictional plan.",
@@ -97,6 +98,11 @@
       "Repeat performance across sites",
       "Preference for morning shifts",
       "Delivery outcome"
-    ]
+    ],
+    "questions_for_applicant": [
+      "Would morning shifts suit you?",
+      "Do you want to share evidence from another site?"
+    ],
+    "question_for_employer": "Would a simulated example meet your evidence requirement?"
   }
 }
