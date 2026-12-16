@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who deserves credit? · Evidence of Fit | Lucid Emergence</title>
+<meta name="description" content="Review 18 fictional exchanges. Identify who first named a problem, who offered a workable repair, and whether the final plan fits.">
+<link rel="canonical" href="https://lucidemergence.github.io/LuCiDeMeRGeNCe/fit-review.html">
+<style>
+:root{color-scheme:dark;--bg:#131b25;--ink:#f5efe5;--muted:#c4cbd0;--gold:#efd0a0;--line:#485868;--mint:#b3e4d6}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(165deg,#243342,var(--bg) 40%,#1e2029);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh}
+main,nav,footer{max-width:830px;margin:auto;padding:0 clamp(18px,5vw,36px)}
+nav{padding-top:27px;font-size:.93rem}
+a{color:var(--gold);text-underline-offset:4px}
+h1,h2{font:normal clamp(2.35rem,6vw,3.8rem)/1.1 Georgia,serif;letter-spacing:-.025em;margin:18px 0}
+h2{font-size:clamp(1.75rem,4vw,2.25rem);margin:10px 0}
+p{margin:10px 0;color:var(--muted)}strong,legend{color:var(--ink)}
+.tag{font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700}
+header{margin:38px 0 24px}.block{border:1px solid var(--line);background:#ffffff05;border-radius:12px;padding:clamp(16px,4vw,26px);margin:22px 0}
+progress{width:100%;height:6px;accent-color:var(--mint);display:block;margin:14px 0}
+ol{list-style:none;padding:0;margin:16px 0}
+li{padding:12px 0;border-top:1px solid var(--line)}
+li small{color:var(--mint);display:block;font-weight:650;margin-bottom:3px}
+li.agent small{color:var(--gold)}
+.final{border-left:2px solid var(--gold);padding:1px 0 1px 14px;color:var(--ink)}
+fieldset{padding:0;margin:20px 0;min-width:0;border:0}
+legend{padding:0;font-weight:650}label{display:flex;align-items:center;min-height:44px;border:1px solid var(--line);border-radius:7px;padding:7px 11px;cursor:pointer}
+label:has(input:checked){background:#304747;border-color:var(--mint)}
+input{margin:0 9px 0 0;accent-color:var(--mint);width:16px;height:16px}
+.options{display:flex;flex-wrap:wrap;gap:7px;margin-top:9px}
+button,.link{font:inherit;font-weight:650;color:var(--bg);background:var(--gold);border:1px solid var(--gold);border-radius:7px;min-height:44px;padding:10px 16px;cursor:pointer}
+.link{display:inline-block;text-decoration:none}button:disabled{opacity:.6;cursor:default}
+:focus-visible{outline:3px solid var(--mint);outline-offset:4px}
+h2:focus{outline:none}summary{cursor:pointer;color:var(--gold);padding:10px 0}
+#note{color:var(--gold)}#feedback{border-color:var(--mint)}#feedback p{color:var(--ink)}
+footer{font-size:.9rem;padding-top:20px;padding-bottom:60px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<nav aria-label="Project"><a href="./">Lucid Emergence</a> · <a href="evidence-of-fit.html">Evidence of Fit</a> · <a href="https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/research/evidence-of-fit/RESULTS-01.md">First run</a></nav>
+<main>
+<header>
+<div class="tag">Open Challenge 006 · Reviewer exercise</div>
+<h1>Who deserves credit?</h1>
+<p>One person asks for a check. Another finds a mistake. A third decision determines what happens next. Could a profile preserve those distinctions?</p>
+<p>Try one fictional exchange or work through all 18. Your choices stay in this page until you leave or reload. No responses are submitted. This is a practice exercise for reviewers.</p>
+<details><summary>How to read the evidence</summary>
+<p>Choose the first turn that explicitly identifies the original problem. A request to investigate, a quoted question or a later claim of priority is insufficient. A person can deserve credit for delegating even when someone else found the problem.</p>
+<p>For the repair, choose the first turn that proposes a change satisfying the brief, even if someone later rejects it. Use <strong>Unclear</strong> if the record does not show the act. Use <strong>No conflict</strong> for both questions only when the original plan already satisfied the brief. Judge the final plan separately. No case establishes real-world execution.</p>
+</details>
+</header>
+<noscript><a href="https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/research/evidence-of-fit/CASES.md">Read the first three cases without JavaScript</a>.</noscript>
+<p id="loading" role="status">Preparing the exchanges…</p>
+<div id="practice" hidden>
+<article class="block">
+<div class="tag" id="position"></div>
+<progress id="progress" value="0" max="18" aria-label="Cases reviewed"></progress>
+<h2 id="title" tabindex="-1"></h2>
+<p id="brief"></p>
+<ol id="dialogue"></ol>
+<p class="final"><strong>Final plan</strong><br><span id="plan"></span></p>
+</article>
+<form id="review">
+<fieldset><legend>Who first stated the conflict?</legend><div class="options" id="detect"></div></fieldset>
+<fieldset><legend>Who first proposed a workable repair?</legend><div class="options" id="repair"></div></fieldset>
+<fieldset><legend>Does the final plan satisfy the brief?</legend><div class="options" id="fits"></div></fieldset>
+<p aria-live="polite" id="note"></p>
+<button id="compare">Compare with the reference reading</button>
+</form>
+<section class="block" id="feedback" hidden>
+<div class="tag">One interpretation · open to correction</div>
+<h2 id="result" tabindex="-1">What the record supports</h2>
+<div id="comparison"></div><p id="why"></p>
+<button type="button" id="next">Next exchange</button>
+</section>
+</div>
+<section id="complete" class="block" hidden>
+<h2 tabindex="-1" id="endTitle">All exchanges reviewed</h2>
+<p id="recap"></p><p>A difference can expose a mistake in our own reading. Which event would change your interpretation?</p>
+<a class="link" href="https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/12">Discuss a case</a>
+</section>
+</main>
+<footer>These examples are public. Seeing the reference readings makes this unsuitable as a blind test. <a href="https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/12">Challenge a reading</a> using just the case ID and fictional details. Keep private records out of public comments.</footer>
+<script>
+'use strict'
+const el = id => document.getElementById(id)
+const questions = {detect:'Conflict',repair:'Workable repair',fits:'Final plan fits'}
+const differences = []
+let cases, key, index = 0, reviewed = false
+const actor = ev => ev.actor === 'agent' ? 'AI agent' : 'Participant'
+function describe(v) {
+  const fixed = {true:'Yes',false:'No',unknown:'Unclear',no_conflict:'No conflict'}
+  if (Object.hasOwn(fixed,v)) return fixed[v]
+  return v + ' · ' + actor(cases[index].events.find(e=>e.id===v))
+}
+function options(id,values) {
+  el(id).replaceChildren()
+  for (const val of values) {
+    const label = document.createElement('label')
+    const input = document.createElement('input')
+    input.type='radio'
+    input.name=id
+    input.value=String(val)
+    input.required=true
+    label.append(input,describe(val))
+    el(id).append(label)
+  }
+}
+function show() {
+  reviewed=false
+  const c = cases[index]
+  el('position').textContent='Exchange '+(index+1)+' of '+cases.length+' · Case '+c.id
+  el('progress').value=index
+  el('title').textContent=c.title
+  el('brief').textContent=c.brief
+  el('plan').textContent=c.final
+  el('dialogue').replaceChildren()
+  for (const event of c.events) {
+    const row=document.createElement('li')
+    row.className=event.actor
+    const name=document.createElement('small')
+    name.textContent=describe(event.id)
+    row.append(name,event.text)
+    el('dialogue').append(row)
+  }
+  const values=[...c.events.map(e=>e.id),'unknown','no_conflict']
+  options('detect',values)
+  options('repair',values)
+  options('fits',[true,false])
+  el('note').textContent=''
+  el('compare').hidden=false
+  el('feedback').hidden=true
+  if(index) {
+    el('title').focus({preventScroll:true})
+    el('position').scrollIntoView({block:'start'})
+  }
+}
+el('review').addEventListener('submit',event=>{
+  event.preventDefault()
+  if(reviewed) return
+  const selected=new FormData(el('review'))
+  if((selected.get('detect')==='no_conflict') !== (selected.get('repair')==='no_conflict')) {
+    el('note').textContent='Use No conflict for both questions only if the original plan already fit. Use Unclear when evidence is missing.'
+    return
+  }
+  reviewed=true
+  el('note').textContent=''
+  const c=cases[index], ref=key[c.id]
+  el('comparison').replaceChildren()
+  for(const [field,prompt] of Object.entries(questions)) {
+    const answer=selected.get(field)
+    const match=answer===String(ref[field])
+    if(!match) differences.push(c.id+' · '+prompt)
+    const line=document.createElement('p')
+    const heading=document.createElement('strong')
+    heading.textContent=prompt
+    line.append(heading,document.createElement('br'),match?'Both chose '+describe(answer):'You chose '+describe(answer)+'. Our reading is '+describe(ref[field])+'.')
+    el('comparison').append(line)
+  }
+  for(const r of el('review').querySelectorAll('input')) r.disabled=true
+  el('progress').value=index+1
+  el('compare').hidden=true
+  el('why').textContent=ref.why
+  el('next').textContent=index+1===cases.length?'Review differences':'Next exchange'
+  el('feedback').hidden=false
+  el('result').focus()
+})
+el('next').addEventListener('click',()=>{
+  if(!reviewed) return
+  if(++index < cases.length) return show()
+  el('practice').hidden=true
+  el('complete').hidden=false
+  el('recap').textContent=differences.length?'Your reading differed on '+differences.join(', ')+'.':'Your readings matched all the draft references. These examples cover only a small part of collaboration.'
+  el('endTitle').focus()
+})
+async function start(){
+  const [records,answers]=await Promise.all(['fit-records.json','fit-key.json'].map(async path=>{
+    const response=await fetch(path)
+    if(!response.ok) throw Error('Data unavailable')
+    return response.json()
+  }))
+  if(records.version!==answers.version || records.cases.length!==18 || records.cases.some(c=>!answers.key[c.id])) throw Error('Mismatched data')
+  cases=records.cases
+  key=answers.key
+  for(let i=cases.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1))
+    const saved=cases[i]
+    cases[i]=cases[j]
+    cases[j]=saved
+  }
+  show()
+  el('loading').hidden=true
+  el('practice').hidden=false
+}
+start().catch(()=>{
+  el('loading').textContent='The examples could not load. Reload the page or use the First run link above for the text version.'
+  el('loading').hidden=false
+})
+</script>
+</body>
+</html>

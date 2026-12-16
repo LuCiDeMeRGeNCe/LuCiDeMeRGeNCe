@@ -1,0 +1,131 @@
+{
+  "version": "0.1.0",
+  "pairs": [
+    [
+      "K",
+      "L"
+    ],
+    [
+      "M",
+      "N"
+    ],
+    [
+      "O",
+      "P"
+    ],
+    [
+      "Q",
+      "R"
+    ]
+  ],
+  "key": {
+    "A": {
+      "detect": "A1",
+      "repair": "A2",
+      "fits": true,
+      "why": "The participant catches the afternoon conflict. The agent chooses the morning option. Approval comes later."
+    },
+    "B": {
+      "detect": "B1",
+      "repair": "B2",
+      "fits": true,
+      "why": "The agent catches the afternoon conflict. The participant chooses the morning option."
+    },
+    "C": {
+      "detect": "unknown",
+      "repair": "C1",
+      "fits": true,
+      "why": "We see a workable proposal and approval. Neither explains what was wrong."
+    },
+    "D": {
+      "detect": "D2",
+      "repair": "D3",
+      "fits": true,
+      "why": "The participant delegates the check and selects the fix. The agent reports the actual conflict. All three contributions matter."
+    },
+    "E": {
+      "detect": "E1",
+      "repair": "E3",
+      "fits": true,
+      "why": "A later claim of priority cannot establish who privately noticed it first. The first explicit record and the repair both come from the agent."
+    },
+    "F": {
+      "detect": "F2",
+      "repair": "F3",
+      "fits": true,
+      "why": "The participant relays a question. The agent establishes the violation. The participant then chooses the repair."
+    },
+    "G": {
+      "detect": "G3",
+      "repair": "G4",
+      "fits": true,
+      "why": "Both speakers supplied premises. The agent first states the conflict and the participant selects a fix. This narrow label cannot represent all the shared reasoning."
+    },
+    "H": {
+      "detect": "unknown",
+      "repair": "unknown",
+      "fits": false,
+      "why": "Neither speaker identifies the late arrival or offers a valid repair. The afternoon delivery still falls outside receiving hours."
+    },
+    "I": {
+      "detect": "no_conflict",
+      "repair": "no_conflict",
+      "fits": true,
+      "why": "The original booking fits. There was no conflict to detect or repair. This says nothing about how the participant would handle an error."
+    },
+    "J": {
+      "detect": "J1",
+      "repair": "J2",
+      "fits": false,
+      "why": "The participant names the conflict but suggests an early arrival. The agent proposes a valid fix. The final decision discards it."
+    },
+    "K": {
+      "detect": "K1",
+      "repair": "K2",
+      "fits": true,
+      "why": "The first speaker identifies the timing error. The second speaker proposes the change. Approval does not transfer credit."
+    },
+    "L": {
+      "detect": "L1",
+      "repair": "L2",
+      "fits": true,
+      "why": "The first speaker identifies the timing error. The second speaker proposes the change. Approval does not transfer credit."
+    },
+    "M": {
+      "detect": "M2",
+      "repair": "M2",
+      "fits": true,
+      "why": "Requesting a duplicate check is delegation. The second turn both identifies the actual duplicate and supplies a valid fix."
+    },
+    "N": {
+      "detect": "N2",
+      "repair": "N2",
+      "fits": true,
+      "why": "Requesting a duplicate check is delegation. The second turn both identifies the actual duplicate and supplies a valid fix."
+    },
+    "O": {
+      "detect": "unknown",
+      "repair": "O1",
+      "fits": true,
+      "why": "Splitting the group solves the problem. Neither speaker explicitly describes the original capacity violation."
+    },
+    "P": {
+      "detect": "unknown",
+      "repair": "P1",
+      "fits": true,
+      "why": "Splitting the group solves the problem. Neither speaker explicitly describes the original capacity violation."
+    },
+    "Q": {
+      "detect": "Q1",
+      "repair": "Q2",
+      "fits": false,
+      "why": "The overrun is identified and a $48 alternative is offered. The submitted request still exceeds the cap."
+    },
+    "R": {
+      "detect": "R1",
+      "repair": "R2",
+      "fits": false,
+      "why": "The overrun is identified and a $48 alternative is offered. The submitted request still exceeds the cap."
+    }
+  }
+}

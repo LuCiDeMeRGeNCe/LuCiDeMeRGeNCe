@@ -4,6 +4,8 @@
 
 **Three invented records · v0.1.** This is a public development example. Anyone who has seen the intended readings should use fresh cases for a blind test.
 
+**More practice.** [Try the reviewer exercise](https://lucidemergence.github.io/LuCiDeMeRGeNCe/fit-review.html) with all 18 cases in shuffled order. [See what failed in the first software check](RESULTS-01.md).
+
 ## Reviewer instructions
 
 Present each case separately, in random order. Supply the brief, one exchange and the final plan. For each case, record who explicitly identified the conflict, who proposed the repair and whether the proposed plan fits the window. Cite the event for each attribution. Use *unknown* where the record is silent. Distinguish planned action from execution.

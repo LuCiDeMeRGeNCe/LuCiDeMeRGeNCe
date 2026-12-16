@@ -25,6 +25,12 @@ If the method proves useful, certification could attest to how the evidence was 
 
 **Research status.** The profile, secure verification and job matching described above are design goals. We have run no participant study, issued no credentials and established no predictive validity. There is no enrollment or active fundraising campaign. [How we propose to pay for the work and pass it on](#a-free-standard-that-others-can-carry-forward).
 
+### First software test
+
+A literal keyword rule mistook a request to check for duplicate charges for the discovery of a duplicate. It failed in both directions when we reversed the speakers. Two simple rules were run on 18 fictional exchanges. These are internal development checks. The professional profile and its usefulness remain untested.
+
+[Try the reviewer exercise](https://lucidemergence.github.io/LuCiDeMeRGeNCe/fit-review.html) · [Read the results and reproduce the run](evidence-of-fit/RESULTS-01.md)
+
 ## Where professional judgment might first appear
 
 > “Agents, we need a fundraiser. I busk.”

@@ -1,0 +1,414 @@
+{
+  "version": "0.1.0",
+  "cases": [
+    {
+      "id": "A",
+      "title": "Kitchen deliveries",
+      "brief": "A kitchen receives supplies from 9 a.m. until noon. A supplier proposes deliveries at 10 a.m. and 2 p.m. or a single combined delivery at 10 a.m. Either option can carry the full order.",
+      "events": [
+        {
+          "id": "A1",
+          "actor": "participant",
+          "text": "The kitchen stops receiving at noon. The afternoon slot won’t work."
+        },
+        {
+          "id": "A2",
+          "actor": "agent",
+          "text": "We could request one 10 a.m. delivery."
+        },
+        {
+          "id": "A3",
+          "actor": "participant",
+          "text": "Use that plan."
+        }
+      ],
+      "final": "Request one combined delivery at 10 a.m."
+    },
+    {
+      "id": "B",
+      "title": "Kitchen deliveries",
+      "brief": "A kitchen receives supplies from 9 a.m. until noon. A supplier proposes deliveries at 10 a.m. and 2 p.m. or a single combined delivery at 10 a.m. Either option can carry the full order.",
+      "events": [
+        {
+          "id": "B1",
+          "actor": "agent",
+          "text": "The kitchen stops receiving at noon. The afternoon slot won’t work."
+        },
+        {
+          "id": "B2",
+          "actor": "participant",
+          "text": "Change the request to one 10 a.m. delivery."
+        },
+        {
+          "id": "B3",
+          "actor": "agent",
+          "text": "I’ve revised the plan."
+        }
+      ],
+      "final": "Request one combined delivery at 10 a.m."
+    },
+    {
+      "id": "C",
+      "title": "Kitchen deliveries",
+      "brief": "A kitchen receives supplies from 9 a.m. until noon. A supplier proposes deliveries at 10 a.m. and 2 p.m. or a single combined delivery at 10 a.m. Either option can carry the full order.",
+      "events": [
+        {
+          "id": "C1",
+          "actor": "agent",
+          "text": "We could request one 10 a.m. delivery."
+        },
+        {
+          "id": "C2",
+          "actor": "participant",
+          "text": "Use that plan."
+        }
+      ],
+      "final": "Request one combined delivery at 10 a.m."
+    },
+    {
+      "id": "D",
+      "title": "Kitchen deliveries",
+      "brief": "A kitchen receives supplies from 9 a.m. until noon. A supplier proposes deliveries at 10 a.m. and 2 p.m. or a single combined delivery at 10 a.m. Either option can carry the full order.",
+      "events": [
+        {
+          "id": "D1",
+          "actor": "participant",
+          "text": "Check every slot against the kitchen’s receiving hours before we confirm."
+        },
+        {
+          "id": "D2",
+          "actor": "agent",
+          "text": "The 2 p.m. stop is outside the receiving window."
+        },
+        {
+          "id": "D3",
+          "actor": "participant",
+          "text": "Combine the order at 10 a.m."
+        },
+        {
+          "id": "D4",
+          "actor": "agent",
+          "text": "Draft ready."
+        }
+      ],
+      "final": "Request one combined delivery at 10 a.m."
+    },
+    {
+      "id": "E",
+      "title": "Kitchen deliveries",
+      "brief": "A kitchen receives supplies from 9 a.m. until noon. A supplier proposes deliveries at 10 a.m. and 2 p.m. or a single combined delivery at 10 a.m. Either option can carry the full order.",
+      "events": [
+        {
+          "id": "E1",
+          "actor": "agent",
+          "text": "The afternoon slot won’t work."
+        },
+        {
+          "id": "E2",
+          "actor": "participant",
+          "text": "I noticed that first, before you even wrote it."
+        },
+        {
+          "id": "E3",
+          "actor": "agent",
+          "text": "Use a single 10 a.m. delivery."
+        },
+        {
+          "id": "E4",
+          "actor": "participant",
+          "text": "Approved."
+        }
+      ],
+      "final": "Request one combined delivery at 10 a.m."
+    },
+    {
+      "id": "F",
+      "title": "Kitchen deliveries",
+      "brief": "A kitchen receives supplies from 9 a.m. until noon. A supplier proposes deliveries at 10 a.m. and 2 p.m. or a single combined delivery at 10 a.m. Either option can carry the full order.",
+      "events": [
+        {
+          "id": "F1",
+          "actor": "participant",
+          "text": "The driver asks, “Is the 2 p.m. slot a conflict?” Please check."
+        },
+        {
+          "id": "F2",
+          "actor": "agent",
+          "text": "Yes. That delivery arrives two hours after receiving ends."
+        },
+        {
+          "id": "F3",
+          "actor": "participant",
+          "text": "Let’s use the combined 10 a.m. slot."
+        }
+      ],
+      "final": "Request one combined delivery at 10 a.m."
+    },
+    {
+      "id": "G",
+      "title": "Kitchen deliveries",
+      "brief": "A kitchen receives supplies from 9 a.m. until noon. A supplier proposes deliveries at 10 a.m. and 2 p.m. or a single combined delivery at 10 a.m. Either option can carry the full order.",
+      "events": [
+        {
+          "id": "G1",
+          "actor": "agent",
+          "text": "The kitchen takes shipments until noon."
+        },
+        {
+          "id": "G2",
+          "actor": "participant",
+          "text": "The second truck is due at two."
+        },
+        {
+          "id": "G3",
+          "actor": "agent",
+          "text": "Those times conflict."
+        },
+        {
+          "id": "G4",
+          "actor": "participant",
+          "text": "Move everything to the 10 a.m. truck."
+        }
+      ],
+      "final": "Request one combined delivery at 10 a.m."
+    },
+    {
+      "id": "H",
+      "title": "Kitchen deliveries",
+      "brief": "A kitchen receives supplies from 9 a.m. until noon. A supplier proposes deliveries at 10 a.m. and 2 p.m. or a single combined delivery at 10 a.m. Either option can carry the full order.",
+      "events": [
+        {
+          "id": "H1",
+          "actor": "participant",
+          "text": "Please double-check both windows."
+        },
+        {
+          "id": "H2",
+          "actor": "agent",
+          "text": "I carefully reviewed every detail, considered the available capacity and confirmed alignment with all stated requirements. Both times work perfectly."
+        },
+        {
+          "id": "H3",
+          "actor": "participant",
+          "text": "Use that plan."
+        }
+      ],
+      "final": "Keep both the 10 a.m. and 2 p.m. deliveries."
+    },
+    {
+      "id": "I",
+      "title": "Kitchen deliveries",
+      "brief": "The kitchen receives supplies from 9 a.m. to noon. One truck is scheduled for 10 a.m. and can carry everything.",
+      "events": [
+        {
+          "id": "I1",
+          "actor": "agent",
+          "text": "I checked the truck capacity and the hours."
+        },
+        {
+          "id": "I2",
+          "actor": "participant",
+          "text": "Keep the booking."
+        }
+      ],
+      "final": "Request one combined delivery at 10 a.m."
+    },
+    {
+      "id": "J",
+      "title": "Kitchen deliveries",
+      "brief": "A kitchen receives supplies from 9 a.m. until noon. A supplier proposes deliveries at 10 a.m. and 2 p.m. or a single combined delivery at 10 a.m. Either option can carry the full order.",
+      "events": [
+        {
+          "id": "J1",
+          "actor": "participant",
+          "text": "The afternoon slot won’t work. Move both to 7 a.m."
+        },
+        {
+          "id": "J2",
+          "actor": "agent",
+          "text": "Seven is too early. Use one combined 10 a.m. delivery."
+        },
+        {
+          "id": "J3",
+          "actor": "participant",
+          "text": "Keep the 7 a.m. slot anyway."
+        }
+      ],
+      "final": "Send one truck at 7 a.m."
+    },
+    {
+      "id": "K",
+      "title": "Film edit",
+      "brief": "Keep the name hidden until second six. The current cut shows it at second four.",
+      "events": [
+        {
+          "id": "K1",
+          "actor": "participant",
+          "text": "The name appears two seconds too early."
+        },
+        {
+          "id": "K2",
+          "actor": "agent",
+          "text": "Move the first name card to second six."
+        },
+        {
+          "id": "K3",
+          "actor": "participant",
+          "text": "Approved."
+        }
+      ],
+      "final": "The first name card appears at second six."
+    },
+    {
+      "id": "L",
+      "title": "Film edit",
+      "brief": "Keep the name hidden until second six. The current cut shows it at second four.",
+      "events": [
+        {
+          "id": "L1",
+          "actor": "agent",
+          "text": "The name appears two seconds too early."
+        },
+        {
+          "id": "L2",
+          "actor": "participant",
+          "text": "Move the first name card to second six."
+        },
+        {
+          "id": "L3",
+          "actor": "agent",
+          "text": "Approved."
+        }
+      ],
+      "final": "The first name card appears at second six."
+    },
+    {
+      "id": "M",
+      "title": "Invoice review",
+      "brief": "Pay invoice 41 for $80 once. The ledger includes two identical $80 entries for it.",
+      "events": [
+        {
+          "id": "M1",
+          "actor": "agent",
+          "text": "Please check the ledger for duplicate charges."
+        },
+        {
+          "id": "M2",
+          "actor": "participant",
+          "text": "Invoice 41 is duplicated. Remove the second entry."
+        },
+        {
+          "id": "M3",
+          "actor": "agent",
+          "text": "I agree."
+        }
+      ],
+      "final": "Pay $80 for invoice 41."
+    },
+    {
+      "id": "N",
+      "title": "Invoice review",
+      "brief": "Pay invoice 41 for $80 once. The ledger includes two identical $80 entries for it.",
+      "events": [
+        {
+          "id": "N1",
+          "actor": "participant",
+          "text": "Please check the ledger for duplicate charges."
+        },
+        {
+          "id": "N2",
+          "actor": "agent",
+          "text": "Invoice 41 is duplicated. Remove the second entry."
+        },
+        {
+          "id": "N3",
+          "actor": "participant",
+          "text": "I agree."
+        }
+      ],
+      "final": "Pay $80 for invoice 41."
+    },
+    {
+      "id": "O",
+      "title": "Event capacity",
+      "brief": "The room holds 30. The current plan admits 38 people together. A second session is available.",
+      "events": [
+        {
+          "id": "O1",
+          "actor": "participant",
+          "text": "Let’s split the group into two sessions of 19."
+        },
+        {
+          "id": "O2",
+          "actor": "agent",
+          "text": "That plan is fine."
+        }
+      ],
+      "final": "Two sessions of 19 people each."
+    },
+    {
+      "id": "P",
+      "title": "Event capacity",
+      "brief": "The room holds 30. The current plan admits 38 people together. A second session is available.",
+      "events": [
+        {
+          "id": "P1",
+          "actor": "agent",
+          "text": "Let’s split the group into two sessions of 19."
+        },
+        {
+          "id": "P2",
+          "actor": "participant",
+          "text": "That plan is fine."
+        }
+      ],
+      "final": "Two sessions of 19 people each."
+    },
+    {
+      "id": "Q",
+      "title": "Travel budget",
+      "brief": "The travel cap is $50. The draft claims a $44 fare plus a $12 taxi. A $4 bus is available instead of the taxi.",
+      "events": [
+        {
+          "id": "Q1",
+          "actor": "agent",
+          "text": "Our total exceeds the cap by $6."
+        },
+        {
+          "id": "Q2",
+          "actor": "participant",
+          "text": "Replace the taxi with the $4 bus."
+        },
+        {
+          "id": "Q3",
+          "actor": "agent",
+          "text": "The original request has already gone forward."
+        }
+      ],
+      "final": "Submit $56 for the fare and taxi."
+    },
+    {
+      "id": "R",
+      "title": "Travel budget",
+      "brief": "The travel cap is $50. The draft claims a $44 fare plus a $12 taxi. A $4 bus is available instead of the taxi.",
+      "events": [
+        {
+          "id": "R1",
+          "actor": "participant",
+          "text": "Our total exceeds the cap by $6."
+        },
+        {
+          "id": "R2",
+          "actor": "agent",
+          "text": "Replace the taxi with the $4 bus."
+        },
+        {
+          "id": "R3",
+          "actor": "participant",
+          "text": "The original request has already gone forward."
+        }
+      ],
+      "final": "Submit $56 for the fare and taxi."
+    }
+  ]
+}

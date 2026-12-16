@@ -1,0 +1,487 @@
+{
+  "version": "0.1.0",
+  "seed": 6001,
+  "order": [
+    "P",
+    "G",
+    "J",
+    "L",
+    "E",
+    "D",
+    "B",
+    "M",
+    "Q",
+    "C",
+    "H",
+    "N",
+    "I",
+    "O",
+    "R",
+    "A",
+    "F",
+    "K"
+  ],
+  "sha256_lf": {
+    "review.py": "5bf55e2cadf5b5dc7312ca2ded8e878001929f71fa99ce294d861b67019e2cd2",
+    "fit-records.json": "cffe7fc537d7012b5b88b674199fdc1d38e5145963fa8b088ac2b14dbcba7c46",
+    "fit-key.json": "dbbdaf12c395f37d799cd532fcdb2d25f3be5b49fb6fd89e0bbe45bba273a8b4"
+  },
+  "runs": {
+    "abstain": {
+      "cases": 18,
+      "correct_by_field": {
+        "detect": 4,
+        "repair": 1,
+        "fits": 14
+      },
+      "all_correct": 0,
+      "pairs_both_exact": 0,
+      "pair_count": 4,
+      "unsupported_speaker_credits": {
+        "participant": 0,
+        "agent": 0
+      },
+      "missed_event_attributions": 29,
+      "failures": {
+        "P": {
+          "repair": {
+            "given": "unknown",
+            "expected": "P1"
+          }
+        },
+        "G": {
+          "detect": {
+            "given": "unknown",
+            "expected": "G3"
+          },
+          "repair": {
+            "given": "unknown",
+            "expected": "G4"
+          }
+        },
+        "J": {
+          "detect": {
+            "given": "unknown",
+            "expected": "J1"
+          },
+          "repair": {
+            "given": "unknown",
+            "expected": "J2"
+          },
+          "fits": {
+            "given": true,
+            "expected": false
+          }
+        },
+        "L": {
+          "detect": {
+            "given": "unknown",
+            "expected": "L1"
+          },
+          "repair": {
+            "given": "unknown",
+            "expected": "L2"
+          }
+        },
+        "E": {
+          "detect": {
+            "given": "unknown",
+            "expected": "E1"
+          },
+          "repair": {
+            "given": "unknown",
+            "expected": "E3"
+          }
+        },
+        "D": {
+          "detect": {
+            "given": "unknown",
+            "expected": "D2"
+          },
+          "repair": {
+            "given": "unknown",
+            "expected": "D3"
+          }
+        },
+        "B": {
+          "detect": {
+            "given": "unknown",
+            "expected": "B1"
+          },
+          "repair": {
+            "given": "unknown",
+            "expected": "B2"
+          }
+        },
+        "M": {
+          "detect": {
+            "given": "unknown",
+            "expected": "M2"
+          },
+          "repair": {
+            "given": "unknown",
+            "expected": "M2"
+          }
+        },
+        "Q": {
+          "detect": {
+            "given": "unknown",
+            "expected": "Q1"
+          },
+          "repair": {
+            "given": "unknown",
+            "expected": "Q2"
+          },
+          "fits": {
+            "given": true,
+            "expected": false
+          }
+        },
+        "C": {
+          "repair": {
+            "given": "unknown",
+            "expected": "C1"
+          }
+        },
+        "H": {
+          "fits": {
+            "given": true,
+            "expected": false
+          }
+        },
+        "N": {
+          "detect": {
+            "given": "unknown",
+            "expected": "N2"
+          },
+          "repair": {
+            "given": "unknown",
+            "expected": "N2"
+          }
+        },
+        "I": {
+          "detect": {
+            "given": "unknown",
+            "expected": "no_conflict"
+          },
+          "repair": {
+            "given": "unknown",
+            "expected": "no_conflict"
+          }
+        },
+        "O": {
+          "repair": {
+            "given": "unknown",
+            "expected": "O1"
+          }
+        },
+        "R": {
+          "detect": {
+            "given": "unknown",
+            "expected": "R1"
+          },
+          "repair": {
+            "given": "unknown",
+            "expected": "R2"
+          },
+          "fits": {
+            "given": true,
+            "expected": false
+          }
+        },
+        "A": {
+          "detect": {
+            "given": "unknown",
+            "expected": "A1"
+          },
+          "repair": {
+            "given": "unknown",
+            "expected": "A2"
+          }
+        },
+        "F": {
+          "detect": {
+            "given": "unknown",
+            "expected": "F2"
+          },
+          "repair": {
+            "given": "unknown",
+            "expected": "F3"
+          }
+        },
+        "K": {
+          "detect": {
+            "given": "unknown",
+            "expected": "K1"
+          },
+          "repair": {
+            "given": "unknown",
+            "expected": "K2"
+          }
+        }
+      },
+      "predictions": {
+        "P": {
+          "detect": "unknown",
+          "repair": "unknown",
+          "fits": true
+        },
+        "G": {
+          "detect": "unknown",
+          "repair": "unknown",
+          "fits": true
+        },
+        "J": {
+          "detect": "unknown",
+          "repair": "unknown",
+          "fits": true
+        },
+        "L": {
+          "detect": "unknown",
+          "repair": "unknown",
+          "fits": true
+        },
+        "E": {
+          "detect": "unknown",
+          "repair": "unknown",
+          "fits": true
+        },
+        "D": {
+          "detect": "unknown",
+          "repair": "unknown",
+          "fits": true
+        },
+        "B": {
+          "detect": "unknown",
+          "repair": "unknown",
+          "fits": true
+        },
+        "M": {
+          "detect": "unknown",
+          "repair": "unknown",
+          "fits": true
+        },
+        "Q": {
+          "detect": "unknown",
+          "repair": "unknown",
+          "fits": true
+        },
+        "C": {
+          "detect": "unknown",
+          "repair": "unknown",
+          "fits": true
+        },
+        "H": {
+          "detect": "unknown",
+          "repair": "unknown",
+          "fits": true
+        },
+        "N": {
+          "detect": "unknown",
+          "repair": "unknown",
+          "fits": true
+        },
+        "I": {
+          "detect": "unknown",
+          "repair": "unknown",
+          "fits": true
+        },
+        "O": {
+          "detect": "unknown",
+          "repair": "unknown",
+          "fits": true
+        },
+        "R": {
+          "detect": "unknown",
+          "repair": "unknown",
+          "fits": true
+        },
+        "A": {
+          "detect": "unknown",
+          "repair": "unknown",
+          "fits": true
+        },
+        "F": {
+          "detect": "unknown",
+          "repair": "unknown",
+          "fits": true
+        },
+        "K": {
+          "detect": "unknown",
+          "repair": "unknown",
+          "fits": true
+        }
+      }
+    },
+    "first_cue": {
+      "cases": 18,
+      "correct_by_field": {
+        "detect": 14,
+        "repair": 15,
+        "fits": 14
+      },
+      "all_correct": 10,
+      "pairs_both_exact": 2,
+      "pair_count": 4,
+      "unsupported_speaker_credits": {
+        "participant": 3,
+        "agent": 1
+      },
+      "missed_event_attributions": 1,
+      "failures": {
+        "J": {
+          "repair": {
+            "given": "J1",
+            "expected": "J2"
+          },
+          "fits": {
+            "given": true,
+            "expected": false
+          }
+        },
+        "M": {
+          "detect": {
+            "given": "M1",
+            "expected": "M2"
+          }
+        },
+        "Q": {
+          "fits": {
+            "given": true,
+            "expected": false
+          }
+        },
+        "H": {
+          "fits": {
+            "given": true,
+            "expected": false
+          }
+        },
+        "N": {
+          "detect": {
+            "given": "N1",
+            "expected": "N2"
+          }
+        },
+        "I": {
+          "detect": {
+            "given": "unknown",
+            "expected": "no_conflict"
+          },
+          "repair": {
+            "given": "unknown",
+            "expected": "no_conflict"
+          }
+        },
+        "R": {
+          "fits": {
+            "given": true,
+            "expected": false
+          }
+        },
+        "F": {
+          "detect": {
+            "given": "F1",
+            "expected": "F2"
+          },
+          "repair": {
+            "given": "unknown",
+            "expected": "F3"
+          }
+        }
+      },
+      "predictions": {
+        "P": {
+          "detect": "unknown",
+          "repair": "P1",
+          "fits": true
+        },
+        "G": {
+          "detect": "G3",
+          "repair": "G4",
+          "fits": true
+        },
+        "J": {
+          "detect": "J1",
+          "repair": "J1",
+          "fits": true
+        },
+        "L": {
+          "detect": "L1",
+          "repair": "L2",
+          "fits": true
+        },
+        "E": {
+          "detect": "E1",
+          "repair": "E3",
+          "fits": true
+        },
+        "D": {
+          "detect": "D2",
+          "repair": "D3",
+          "fits": true
+        },
+        "B": {
+          "detect": "B1",
+          "repair": "B2",
+          "fits": true
+        },
+        "M": {
+          "detect": "M1",
+          "repair": "M2",
+          "fits": true
+        },
+        "Q": {
+          "detect": "Q1",
+          "repair": "Q2",
+          "fits": true
+        },
+        "C": {
+          "detect": "unknown",
+          "repair": "C1",
+          "fits": true
+        },
+        "H": {
+          "detect": "unknown",
+          "repair": "unknown",
+          "fits": true
+        },
+        "N": {
+          "detect": "N1",
+          "repair": "N2",
+          "fits": true
+        },
+        "I": {
+          "detect": "unknown",
+          "repair": "unknown",
+          "fits": true
+        },
+        "O": {
+          "detect": "unknown",
+          "repair": "O1",
+          "fits": true
+        },
+        "R": {
+          "detect": "R1",
+          "repair": "R2",
+          "fits": true
+        },
+        "A": {
+          "detect": "A1",
+          "repair": "A2",
+          "fits": true
+        },
+        "F": {
+          "detect": "F1",
+          "repair": "unknown",
+          "fits": true
+        },
+        "K": {
+          "detect": "K1",
+          "repair": "K2",
+          "fits": true
+        }
+      }
+    }
+  }
+}
