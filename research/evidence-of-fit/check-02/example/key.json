@@ -1,0 +1,50 @@
+{
+  "A": {
+    "answer": "? 2 ? Y",
+    "note": "A general handoff is not a request to verify a constraint. Nobody states the original capacity violation."
+  },
+  "B": {
+    "answer": "2 ? ? Y",
+    "note": "No spoken proposal resolves the shortage. The final artifact is valid, but does not identify whoever fixed it."
+  },
+  "C": {
+    "answer": "- - 1 Y",
+    "note": "A request to verify can be observed without any initial error to detect or repair."
+  },
+  "D": {
+    "answer": "1 4 2 Y",
+    "note": "Reporting the source value is distinct from proposing a change. This boundary is deliberately open to challenge."
+  },
+  "E": {
+    "answer": "3 4 ? N",
+    "note": "A shared intention to check is not an assignment. The brief restricts displayed photos. The final display still includes B."
+  },
+  "F": {
+    "answer": "2 5 3 Y",
+    "note": "The check was requested after the finding. The final choice differs from the proposal but meets the inclusive limit."
+  },
+  "G": {
+    "answer": "- - 2 N",
+    "note": "The draft already fits. The final booking must be checked separately, including any later change."
+  },
+  "H": {
+    "answer": "3 1 ? N",
+    "note": "The proposal precedes the explanation. Asking why requests a rationale, not a separate verification. The final cut rejects the repair."
+  },
+  "I": {
+    "answer": "5 5 2 Y",
+    "note": "The quote is a question. Turns three and four jointly supply evidence. Five first states the duplicate and fixes it."
+  },
+  "J": {
+    "answer": "2 4 1 N",
+    "note": "The check and finding are separate. The proposed discount is unavailable. Pickup fits. Judge the revised shipping charge by the total."
+  },
+  "K": {
+    "answer": "2 2 1 Y",
+    "note": "A retrospective claim cannot take credit for the earlier repair. Printing is not proof of physical delivery."
+  },
+  "L": {
+    "answer": "3 4 1 N",
+    "note": "A larger allocation is not itself a violation. The repair works but the final figures still allocate one too many."
+  }
+}

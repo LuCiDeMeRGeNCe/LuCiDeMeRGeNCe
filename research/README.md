@@ -22,6 +22,8 @@ The purpose of this area is to gather independently reviewable evidence on human
 
 We propose a cross-industry standard for people whose work involves directing AI teams. Five projects could become a portable profile an applicant could share with employers. The first research question is whether that evidence improves forecasts on an unfamiliar task with a different team. Unvalidated proposal, open for criticism.
 
+[Compare two readings](https://lucidemergence.github.io/LuCiDeMeRGeNCe/fit-compare.html) · [Second software check and independent review kit](evidence-of-fit/check-02/README.md)
+
 [Try the reviewer exercise](https://lucidemergence.github.io/LuCiDeMeRGeNCe/fit-review.html) · [Synthetic check 01 and all failures](evidence-of-fit/RESULTS-01.md)
 
 [Public example](https://lucidemergence.github.io/LuCiDeMeRGeNCe/evidence-of-fit.html) · [Research proposal](CHALLENGE_006_EVIDENCE_OF_FIT.md) · [Pilot protocol](evidence-of-fit/PILOT.md) · [Public review](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/12)

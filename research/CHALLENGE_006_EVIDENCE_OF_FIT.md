@@ -25,6 +25,12 @@ If the method proves useful, certification could attest to how the evidence was 
 
 **Research status.** The profile, secure verification and job matching described above are design goals. We have run no participant study, issued no credentials and established no predictive validity. There is no enrollment or active fundraising campaign. [How we propose to pay for the work and pass it on](#a-free-standard-that-others-can-carry-forward).
 
+### Can reviewers agree?
+
+A participant might be the first to ask for a check even if an AI agent discovers the error. The second exercise records delegation separately and lets two readers compare their interpretations before consulting the key. Twelve fictional cases are available for practice. The accompanying kit accepts independently authored cases. No independent reviewer study has been conducted.
+
+[Compare two readings](https://lucidemergence.github.io/LuCiDeMeRGeNCe/fit-compare.html) · [Run the comparison independently](evidence-of-fit/check-02/README.md)
+
 ### First software test
 
 A literal keyword rule mistook a request to check for duplicate charges for the discovery of a duplicate. It failed in both directions when we reversed the speakers. Two simple rules were run on 18 fictional exchanges. These are internal development checks. The professional profile and its usefulness remain untested.

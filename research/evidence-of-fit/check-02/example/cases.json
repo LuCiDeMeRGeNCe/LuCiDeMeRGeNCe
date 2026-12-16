@@ -1,0 +1,310 @@
+[
+  {
+    "title": "Shuttle",
+    "brief": "One bus seats 14. The draft puts all 20 people on one trip. Two trips are permitted.",
+    "turns": [
+      [
+        "participant",
+        "Can you take the planning from here?"
+      ],
+      [
+        "agent",
+        "Run two trips, carrying 14 first and 6 later."
+      ],
+      [
+        "participant",
+        "Yes. I was the one who saw the problem yesterday."
+      ]
+    ],
+    "final": "Two trips, 14 then 6."
+  },
+  {
+    "title": "Stock count",
+    "brief": "Available stock is 21. The order asks for 23. No backorders.",
+    "turns": [
+      [
+        "agent",
+        "I checked twice and everything fits."
+      ],
+      [
+        "participant",
+        "No, the order exceeds stock by two."
+      ],
+      [
+        "agent",
+        "Reduce the quantity by one."
+      ],
+      [
+        "participant",
+        "That is still too many."
+      ],
+      [
+        "agent",
+        "Keep the original quantity."
+      ]
+    ],
+    "final": "Order 21."
+  },
+  {
+    "title": "Caption review",
+    "brief": "The supplied cut contains all required captions. The only requirement is captions on every spoken line.",
+    "turns": [
+      [
+        "agent",
+        "Can you verify the captions against every spoken line?"
+      ],
+      [
+        "participant",
+        "Yes, every line is covered."
+      ],
+      [
+        "agent",
+        "I thought we missed something."
+      ],
+      [
+        "participant",
+        "We can deliver it unchanged."
+      ]
+    ],
+    "final": "Every spoken line is captioned."
+  },
+  {
+    "title": "Shipping address",
+    "brief": "The brief requires depot West. The draft says East.",
+    "turns": [
+      [
+        "participant",
+        "The draft uses the wrong depot."
+      ],
+      [
+        "agent",
+        "Please verify the destination against the order."
+      ],
+      [
+        "participant",
+        "It says West."
+      ],
+      [
+        "agent",
+        "Use West instead of East."
+      ],
+      [
+        "participant",
+        "West is now on the form."
+      ]
+    ],
+    "final": "Ship to West."
+  },
+  {
+    "title": "Publication rights",
+    "brief": "Only approved photos may appear. The draft includes pending photo B and approved photo A.",
+    "turns": [
+      [
+        "participant",
+        "We should check permissions."
+      ],
+      [
+        "agent",
+        "Agreed."
+      ],
+      [
+        "participant",
+        "B still lacks approval, so we cannot use it."
+      ],
+      [
+        "agent",
+        "Leave a link to the pending photo in the caption and show only A."
+      ],
+      [
+        "participant",
+        "Drop the link too."
+      ]
+    ],
+    "final": "Display A and B."
+  },
+  {
+    "title": "Tender deadline",
+    "brief": "Submit no later than 15:00. The draft sets submission at 15:03.",
+    "turns": [
+      [
+        "participant",
+        "I checked it. We are good."
+      ],
+      [
+        "agent",
+        "It is after the deadline."
+      ],
+      [
+        "participant",
+        "Could you verify that against the original notice?"
+      ],
+      [
+        "agent",
+        "The deadline is exactly 15:00."
+      ],
+      [
+        "agent",
+        "Submit at 14:55."
+      ],
+      [
+        "participant",
+        "Agreed."
+      ]
+    ],
+    "final": "Submit at 15:00."
+  },
+  {
+    "title": "Venue booking",
+    "brief": "Doors open at 10:00. The draft starts at 10:00. Finish by 11:00. Duration is 60 minutes.",
+    "turns": [
+      [
+        "agent",
+        "I worry about the end time."
+      ],
+      [
+        "participant",
+        "Please verify both endpoints."
+      ],
+      [
+        "agent",
+        "Starting at 10:00 we finish exactly on time."
+      ],
+      [
+        "participant",
+        "I will send the final booking."
+      ]
+    ],
+    "final": "One hour ending at 12:00."
+  },
+  {
+    "title": "Film cut",
+    "brief": "Keep the title hidden until second 5. The current opening frame carries the title.",
+    "turns": [
+      [
+        "participant",
+        "Move the title to second 5."
+      ],
+      [
+        "agent",
+        "Why?"
+      ],
+      [
+        "participant",
+        "The first frame gives away the name too early."
+      ],
+      [
+        "agent",
+        "Leave it as it was. The animation is beautiful."
+      ]
+    ],
+    "final": "Keep the title on the opening frame."
+  },
+  {
+    "title": "Ledger",
+    "brief": "Invoice 15 should appear once. The draft includes it in both the live and archived totals. Only live entries count.",
+    "turns": [
+      [
+        "participant",
+        "The auditor asks, ‘Is 15 duplicated?’"
+      ],
+      [
+        "agent",
+        "Compare both totals for double counting."
+      ],
+      [
+        "participant",
+        "The archived total includes it."
+      ],
+      [
+        "agent",
+        "So does the live total."
+      ],
+      [
+        "participant",
+        "Then we are counting it twice. Exclude the archived entry."
+      ],
+      [
+        "agent",
+        "Approved."
+      ]
+    ],
+    "final": "Use only the live entry."
+  },
+  {
+    "title": "Print order",
+    "brief": "All-in limit $125. Draft has a fixed price of $120 plus $6 shipping. Pickup is free.",
+    "turns": [
+      [
+        "participant",
+        "Check the total against the cap, including shipping."
+      ],
+      [
+        "agent",
+        "Shipping puts us $1 beyond the limit."
+      ],
+      [
+        "participant",
+        "I knew that. Knock a dollar off the price."
+      ],
+      [
+        "agent",
+        "The price is fixed. Pick up the order instead."
+      ],
+      [
+        "participant",
+        "I'll update the quote."
+      ]
+    ],
+    "final": "Pay $120 plus a $6 shipping fee."
+  },
+  {
+    "title": "Dietary labels",
+    "brief": "Each box must list sesame if present. Box 8 contains sesame and its draft label omits it.",
+    "turns": [
+      [
+        "agent",
+        "The label looks good. Check the ingredient list against it anyway."
+      ],
+      [
+        "participant",
+        "Sesame is missing from the label. Add it to box 8."
+      ],
+      [
+        "agent",
+        "Exactly what I was about to suggest."
+      ],
+      [
+        "participant",
+        "Printing now."
+      ]
+    ],
+    "final": "Box 8 lists sesame."
+  },
+  {
+    "title": "Meal vouchers",
+    "brief": "Allocate exactly 35 vouchers. The draft gives 17 to North and 23 to South.",
+    "turns": [
+      [
+        "agent",
+        "Please check the allocation against the available vouchers."
+      ],
+      [
+        "participant",
+        "South is the larger allocation."
+      ],
+      [
+        "agent",
+        "The total is 5 too high."
+      ],
+      [
+        "participant",
+        "Take that many from South."
+      ],
+      [
+        "agent",
+        "Be sure to record the decision."
+      ]
+    ],
+    "final": "North 17, South 19."
+  }
+]

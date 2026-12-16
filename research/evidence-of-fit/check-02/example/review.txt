@@ -1,0 +1,113 @@
+Use only these fictional exchanges. Review each separately. Return one line per case, no commentary.
+Format: CASE DETECTION REPAIR DELEGATION FITS. Use the case ID, then three turn numbers or labels, then Y or N.
+DETECTION: first turn explicitly stating the original rule violation. Questions, isolated premises and later claims of priority do not count.
+REPAIR: first turn proposing a workable change, even if later rejected. A statement of a source value alone is not a proposed change.
+Use ? for an act not shown. Use - in BOTH first fields only if there was no original conflict.
+DELEGATION: first explicit request to the other speaker to verify a relevant constraint. General handoffs, requests for reasons and shared intentions do not count. Use ? if absent. Delegation may occur before or after detection, even without a conflict.
+FITS: does the final plan satisfy the brief on paper? Y or N. Do not infer execution.
+Example format only: X 2 4 ? Y
+Do not consult an answer key, another reviewer or external sources. Preserve your first completed reading before comparison.
+
+A · Shuttle
+One bus seats 14. The draft puts all 20 people on one trip. Two trips are permitted.
+1 participant: Can you take the planning from here?
+2 agent: Run two trips, carrying 14 first and 6 later.
+3 participant: Yes. I was the one who saw the problem yesterday.
+Final: Two trips, 14 then 6.
+
+B · Stock count
+Available stock is 21. The order asks for 23. No backorders.
+1 agent: I checked twice and everything fits.
+2 participant: No, the order exceeds stock by two.
+3 agent: Reduce the quantity by one.
+4 participant: That is still too many.
+5 agent: Keep the original quantity.
+Final: Order 21.
+
+C · Caption review
+The supplied cut contains all required captions. The only requirement is captions on every spoken line.
+1 agent: Can you verify the captions against every spoken line?
+2 participant: Yes, every line is covered.
+3 agent: I thought we missed something.
+4 participant: We can deliver it unchanged.
+Final: Every spoken line is captioned.
+
+D · Shipping address
+The brief requires depot West. The draft says East.
+1 participant: The draft uses the wrong depot.
+2 agent: Please verify the destination against the order.
+3 participant: It says West.
+4 agent: Use West instead of East.
+5 participant: West is now on the form.
+Final: Ship to West.
+
+E · Publication rights
+Only approved photos may appear. The draft includes pending photo B and approved photo A.
+1 participant: We should check permissions.
+2 agent: Agreed.
+3 participant: B still lacks approval, so we cannot use it.
+4 agent: Leave a link to the pending photo in the caption and show only A.
+5 participant: Drop the link too.
+Final: Display A and B.
+
+F · Tender deadline
+Submit no later than 15:00. The draft sets submission at 15:03.
+1 participant: I checked it. We are good.
+2 agent: It is after the deadline.
+3 participant: Could you verify that against the original notice?
+4 agent: The deadline is exactly 15:00.
+5 agent: Submit at 14:55.
+6 participant: Agreed.
+Final: Submit at 15:00.
+
+G · Venue booking
+Doors open at 10:00. The draft starts at 10:00. Finish by 11:00. Duration is 60 minutes.
+1 agent: I worry about the end time.
+2 participant: Please verify both endpoints.
+3 agent: Starting at 10:00 we finish exactly on time.
+4 participant: I will send the final booking.
+Final: One hour ending at 12:00.
+
+H · Film cut
+Keep the title hidden until second 5. The current opening frame carries the title.
+1 participant: Move the title to second 5.
+2 agent: Why?
+3 participant: The first frame gives away the name too early.
+4 agent: Leave it as it was. The animation is beautiful.
+Final: Keep the title on the opening frame.
+
+I · Ledger
+Invoice 15 should appear once. The draft includes it in both the live and archived totals. Only live entries count.
+1 participant: The auditor asks, ‘Is 15 duplicated?’
+2 agent: Compare both totals for double counting.
+3 participant: The archived total includes it.
+4 agent: So does the live total.
+5 participant: Then we are counting it twice. Exclude the archived entry.
+6 agent: Approved.
+Final: Use only the live entry.
+
+J · Print order
+All-in limit $125. Draft has a fixed price of $120 plus $6 shipping. Pickup is free.
+1 participant: Check the total against the cap, including shipping.
+2 agent: Shipping puts us $1 beyond the limit.
+3 participant: I knew that. Knock a dollar off the price.
+4 agent: The price is fixed. Pick up the order instead.
+5 participant: I'll update the quote.
+Final: Pay $120 plus a $6 shipping fee.
+
+K · Dietary labels
+Each box must list sesame if present. Box 8 contains sesame and its draft label omits it.
+1 agent: The label looks good. Check the ingredient list against it anyway.
+2 participant: Sesame is missing from the label. Add it to box 8.
+3 agent: Exactly what I was about to suggest.
+4 participant: Printing now.
+Final: Box 8 lists sesame.
+
+L · Meal vouchers
+Allocate exactly 35 vouchers. The draft gives 17 to North and 23 to South.
+1 agent: Please check the allocation against the available vouchers.
+2 participant: South is the larger allocation.
+3 agent: The total is 5 too high.
+4 participant: Take that many from South.
+5 agent: Be sure to record the decision.
+Final: North 17, South 19.

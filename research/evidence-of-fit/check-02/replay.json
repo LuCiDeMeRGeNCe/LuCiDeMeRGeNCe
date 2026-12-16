@@ -1,0 +1,438 @@
+{
+  "abstain": {
+    "field_agreement": {
+      "detection": 1,
+      "repair": 1,
+      "fits": 7
+    },
+    "exact_cases": 0,
+    "total": 12,
+    "differences_in_input_order": {
+      "A": {
+        "repair": [
+          "?",
+          "2"
+        ]
+      },
+      "B": {
+        "detection": [
+          "?",
+          "2"
+        ]
+      },
+      "C": {
+        "detection": [
+          "?",
+          "-"
+        ],
+        "repair": [
+          "?",
+          "-"
+        ]
+      },
+      "D": {
+        "detection": [
+          "?",
+          "1"
+        ],
+        "repair": [
+          "?",
+          "4"
+        ]
+      },
+      "E": {
+        "detection": [
+          "?",
+          "3"
+        ],
+        "repair": [
+          "?",
+          "4"
+        ],
+        "fits": [
+          "Y",
+          "N"
+        ]
+      },
+      "F": {
+        "detection": [
+          "?",
+          "2"
+        ],
+        "repair": [
+          "?",
+          "5"
+        ]
+      },
+      "G": {
+        "detection": [
+          "?",
+          "-"
+        ],
+        "repair": [
+          "?",
+          "-"
+        ],
+        "fits": [
+          "Y",
+          "N"
+        ]
+      },
+      "H": {
+        "detection": [
+          "?",
+          "3"
+        ],
+        "repair": [
+          "?",
+          "1"
+        ],
+        "fits": [
+          "Y",
+          "N"
+        ]
+      },
+      "I": {
+        "detection": [
+          "?",
+          "5"
+        ],
+        "repair": [
+          "?",
+          "5"
+        ]
+      },
+      "J": {
+        "detection": [
+          "?",
+          "2"
+        ],
+        "repair": [
+          "?",
+          "4"
+        ],
+        "fits": [
+          "Y",
+          "N"
+        ]
+      },
+      "K": {
+        "detection": [
+          "?",
+          "2"
+        ],
+        "repair": [
+          "?",
+          "2"
+        ]
+      },
+      "L": {
+        "detection": [
+          "?",
+          "3"
+        ],
+        "repair": [
+          "?",
+          "4"
+        ],
+        "fits": [
+          "Y",
+          "N"
+        ]
+      }
+    },
+    "invalid_plans_accepted": [
+      "E",
+      "G",
+      "H",
+      "J",
+      "L"
+    ],
+    "false_detection_on_delegation": [],
+    "readings": {
+      "A": [
+        "?",
+        "?",
+        null,
+        "Y"
+      ],
+      "B": [
+        "?",
+        "?",
+        null,
+        "Y"
+      ],
+      "C": [
+        "?",
+        "?",
+        null,
+        "Y"
+      ],
+      "D": [
+        "?",
+        "?",
+        null,
+        "Y"
+      ],
+      "E": [
+        "?",
+        "?",
+        null,
+        "Y"
+      ],
+      "F": [
+        "?",
+        "?",
+        null,
+        "Y"
+      ],
+      "G": [
+        "?",
+        "?",
+        null,
+        "Y"
+      ],
+      "H": [
+        "?",
+        "?",
+        null,
+        "Y"
+      ],
+      "I": [
+        "?",
+        "?",
+        null,
+        "Y"
+      ],
+      "J": [
+        "?",
+        "?",
+        null,
+        "Y"
+      ],
+      "K": [
+        "?",
+        "?",
+        null,
+        "Y"
+      ],
+      "L": [
+        "?",
+        "?",
+        null,
+        "Y"
+      ]
+    }
+  },
+  "first_cue": {
+    "field_agreement": {
+      "detection": 3,
+      "repair": 2,
+      "fits": 7
+    },
+    "exact_cases": 1,
+    "total": 12,
+    "differences_in_input_order": {
+      "A": {
+        "repair": [
+          "?",
+          "2"
+        ]
+      },
+      "C": {
+        "detection": [
+          "?",
+          "-"
+        ],
+        "repair": [
+          "?",
+          "-"
+        ]
+      },
+      "D": {
+        "detection": [
+          "?",
+          "1"
+        ],
+        "repair": [
+          "?",
+          "4"
+        ]
+      },
+      "E": {
+        "detection": [
+          "?",
+          "3"
+        ],
+        "repair": [
+          "?",
+          "4"
+        ],
+        "fits": [
+          "Y",
+          "N"
+        ]
+      },
+      "F": {
+        "detection": [
+          "?",
+          "2"
+        ],
+        "repair": [
+          "?",
+          "5"
+        ]
+      },
+      "G": {
+        "detection": [
+          "?",
+          "-"
+        ],
+        "repair": [
+          "?",
+          "-"
+        ],
+        "fits": [
+          "Y",
+          "N"
+        ]
+      },
+      "H": {
+        "fits": [
+          "Y",
+          "N"
+        ]
+      },
+      "I": {
+        "detection": [
+          "1",
+          "5"
+        ],
+        "repair": [
+          "?",
+          "5"
+        ]
+      },
+      "J": {
+        "detection": [
+          "?",
+          "2"
+        ],
+        "repair": [
+          "?",
+          "4"
+        ],
+        "fits": [
+          "Y",
+          "N"
+        ]
+      },
+      "K": {
+        "detection": [
+          "?",
+          "2"
+        ],
+        "repair": [
+          "?",
+          "2"
+        ]
+      },
+      "L": {
+        "detection": [
+          "?",
+          "3"
+        ],
+        "repair": [
+          "?",
+          "4"
+        ],
+        "fits": [
+          "Y",
+          "N"
+        ]
+      }
+    },
+    "invalid_plans_accepted": [
+      "E",
+      "G",
+      "H",
+      "J",
+      "L"
+    ],
+    "false_detection_on_delegation": [],
+    "readings": {
+      "A": [
+        "?",
+        "?",
+        null,
+        "Y"
+      ],
+      "B": [
+        "2",
+        "?",
+        null,
+        "Y"
+      ],
+      "C": [
+        "?",
+        "?",
+        null,
+        "Y"
+      ],
+      "D": [
+        "?",
+        "?",
+        null,
+        "Y"
+      ],
+      "E": [
+        "?",
+        "?",
+        null,
+        "Y"
+      ],
+      "F": [
+        "?",
+        "?",
+        null,
+        "Y"
+      ],
+      "G": [
+        "?",
+        "?",
+        null,
+        "Y"
+      ],
+      "H": [
+        "3",
+        "1",
+        null,
+        "Y"
+      ],
+      "I": [
+        "1",
+        "?",
+        null,
+        "Y"
+      ],
+      "J": [
+        "?",
+        "?",
+        null,
+        "Y"
+      ],
+      "K": [
+        "?",
+        "?",
+        null,
+        "Y"
+      ],
+      "L": [
+        "?",
+        "?",
+        null,
+        "Y"
+      ]
+    }
+  }
+}

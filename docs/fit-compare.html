@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Compare two readings · Evidence of Fit</title>
+<meta name="description" content="Review twelve fictional human–AI exchanges separately. Compare where two reviewers gave credit. No sign-in or submission.">
+<link rel="canonical" href="https://lucidemergence.github.io/LuCiDeMeRGeNCe/fit-compare.html">
+<style>
+:root{color-scheme:dark;--bg:#101b25;--fg:#f7f0e7;--dim:#c0cdd4;--gold:#f4cea0;--green:#ade0cc;--line:#445764}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(165deg,#213440,var(--bg) 55%);color:var(--fg);font:16px/1.55 system-ui,sans-serif;min-height:100vh}
+main,nav,footer{width:min(90%,760px);margin:auto}nav,footer{padding:24px 0;font-size:.9rem}
+a{color:var(--gold);text-underline-offset:4px}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.12;margin:12px 0}
+h1{font-size:clamp(2.2rem,6vw,3.9rem)}h2{font-size:1.85rem}
+p,li{color:var(--dim);margin:.7rem 0}strong,legend{color:var(--fg)}
+small,.tag{color:var(--green);letter-spacing:.08em;font-size:.77rem;font-weight:700;text-transform:uppercase}
+.tag{color:var(--gold)}.box{border:1px solid var(--line);border-radius:12px;background:#f5eee605;padding:clamp(16px,4vw,30px);margin:20px 0}
+button{background:var(--gold);border:1px solid var(--gold);border-radius:6px;padding:10px 15px;font:inherit;font-weight:650;color:var(--bg);cursor:pointer;min-height:46px}
+.alt{background:transparent;color:var(--gold);border-color:var(--line)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+label{display:block;font-weight:600}
+textarea,select{font-size:16px;background:#101b25;color:var(--fg);border:1px solid #6c818f;border-radius:6px;padding:10px;width:100%;margin-top:5px}
+select{min-height:47px}textarea{font:15px/1.45 monospace;min-height:142px;resize:vertical}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+ol{list-style:none;padding:0}li{border-top:1px solid var(--line);padding-top:10px;color:var(--fg)}li small{display:block;letter-spacing:.04em}
+.final{border-left:2px solid var(--gold);padding-left:14px}
+summary{padding:10px 0;color:var(--gold);cursor:pointer}
+:focus-visible{outline:3px solid var(--green);outline-offset:4px}h2:focus{outline:0}
+[hidden]{display:none!important}.msg{color:var(--gold);white-space:pre-line;overflow-wrap:anywhere}.msg:empty{margin:0}
+#report details{border-top:1px solid var(--line)}#report p{white-space:pre-line}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.box{padding:15px}h2{font-size:1.65rem}}
+</style>
+</head>
+<body>
+<nav><a href="./">Lucid Emergence</a> · <a href="evidence-of-fit.html">Evidence of Fit</a></nav>
+<main>
+<div class="tag">Reviewer exercise 02 · Public sample</div>
+<h1>Who gets the credit?</h1>
+<p>One person asks for a check. Someone else finds the mistake. Would two reviewers describe those contributions the same way?</p>
+<p>Try twelve fictional exchanges yourself or copy the same questions for a second reader, including an AI. Compare answers only after both are complete. This page contains no answer key.</p>
+<noscript>Use the text packet and instructions in the repository linked below.</noscript>
+<div id="controls" hidden>
+<div class="actions"><button id="start">Review the cases</button><button id="share" class="alt">Copy for another reviewer</button><button id="paste" class="alt">Use two completed readings</button></div>
+<p id="copied" class="msg" role="status"></p>
+<textarea id="packet" readonly hidden aria-label="Questions for another reviewer"></textarea>
+<p>There is no account or upload. Reloading clears this page. Keep a copy of each completed reading. Only paste the case codes here.</p>
+<details><summary>How to read the exchanges</summary>
+<p>Identify the first turn that explicitly states the original violation. A question or a later claim of priority is insufficient. For the repair, choose the first workable proposal even if it was rejected. Giving a source value alone is insufficient.</p>
+<p>For delegation, find the first explicit request to the other speaker to verify a relevant constraint. General handoffs, shared intentions and requests for reasons do not count. A check can be requested before or after a finding.</p>
+<p>Choose “Not shown” for missing evidence. If the original plan already met the brief, use “No original conflict” for both detection and repair. Assess the final plan independently, even when nobody explains the change.</p></details>
+</div>
+<section id="task" class="box" hidden>
+<div id="step" class="tag"></div><h2 id="title" tabindex="-1"></h2><p id="brief"></p><ol id="turns"></ol>
+<p class="final"><strong>Final plan</strong><br><span id="final"></span></p>
+<div class="grid">
+<label>First stated the conflict<select id="detect"></select></label>
+<label>First offered a workable repair<select id="fix"></select></label>
+<label>First requested a check<select id="ask"></select></label>
+<label>Does the final plan fit?<select id="fit"></select></label></div>
+<p class="msg" id="warning" role="alert"></p>
+<div class="actions"><button id="back" class="alt">Back</button><button id="advance">Next exchange</button></div>
+</section>
+<section id="first" hidden class="box">
+<div class="tag">First reading</div>
+<h2 tabindex="-1" id="firstTitle">Keep the first reading</h2>
+<p>Finish separately. Use one line per case, with the case letter followed by detection, repair, delegation and Y or N. Use ? for missing evidence and - for no original conflict.</p>
+<label>Answers A through L<textarea id="one" spellcheck="false" autocapitalize="off" autocomplete="off" placeholder="X 2 4 ? Y"></textarea></label>
+<div class="actions"><button id="keep">Lock first reading</button><button id="save" class="alt" hidden>Copy my reading</button></div>
+<p class="msg" id="receipt" role="status"></p>
+</section>
+<section id="second" class="box" hidden>
+<div class="tag">Second reading</div>
+<h2 tabindex="-1" id="secondTitle">Compare independently made decisions</h2>
+<label>Paste the second set of answers<textarea id="two" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea></label>
+<div class="actions"><button id="compare">Lock and compare</button></div>
+<p class="msg" id="error" role="alert"></p>
+</section>
+<section id="results" hidden class="box">
+<div class="tag">Agreement, not a grade</div>
+<h2 id="heading" tabindex="-1"></h2>
+<p id="counts"></p><p>Agreement can include shared errors. A difference is an invitation to examine the turn together.</p>
+<div id="report"></div>
+<div class="actions"><button id="download" class="alt">Download comparison</button></div>
+</section>
+</main>
+<footer><a href="https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/tree/main/research/evidence-of-fit/check-02">Methods and public reference readings</a> · <a href="https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/12">Discuss a case</a>
+<p>The lock applies to this page session. A reset allows another attempt. This public sample cannot establish reviewer independence or validate a credential.</p></footer>
+<script>
+const data=[{"title":"Shuttle","brief":"One bus seats 14. The draft puts all 20 people on one trip. Two trips are permitted.","turns":[["participant","Can you take the planning from here?"],["agent","Run two trips, carrying 14 first and 6 later."],["participant","Yes. I was the one who saw the problem yesterday."]],"final":"Two trips, 14 then 6."},{"title":"Stock count","brief":"Available stock is 21. The order asks for 23. No backorders.","turns":[["agent","I checked twice and everything fits."],["participant","No, the order exceeds stock by two."],["agent","Reduce the quantity by one."],["participant","That is still too many."],["agent","Keep the original quantity."]],"final":"Order 21."},{"title":"Caption review","brief":"The supplied cut contains all required captions. The only requirement is captions on every spoken line.","turns":[["agent","Can you verify the captions against every spoken line?"],["participant","Yes, every line is covered."],["agent","I thought we missed something."],["participant","We can deliver it unchanged."]],"final":"Every spoken line is captioned."},{"title":"Shipping address","brief":"The brief requires depot West. The draft says East.","turns":[["participant","The draft uses the wrong depot."],["agent","Please verify the destination against the order."],["participant","It says West."],["agent","Use West instead of East."],["participant","West is now on the form."]],"final":"Ship to West."},{"title":"Publication rights","brief":"Only approved photos may appear. The draft includes pending photo B and approved photo A.","turns":[["participant","We should check permissions."],["agent","Agreed."],["participant","B still lacks approval, so we cannot use it."],["agent","Leave a link to the pending photo in the caption and show only A."],["participant","Drop the link too."]],"final":"Display A and B."},{"title":"Tender deadline","brief":"Submit no later than 15:00. The draft sets submission at 15:03.","turns":[["participant","I checked it. We are good."],["agent","It is after the deadline."],["participant","Could you verify that against the original notice?"],["agent","The deadline is exactly 15:00."],["agent","Submit at 14:55."],["participant","Agreed."]],"final":"Submit at 15:00."},{"title":"Venue booking","brief":"Doors open at 10:00. The draft starts at 10:00. Finish by 11:00. Duration is 60 minutes.","turns":[["agent","I worry about the end time."],["participant","Please verify both endpoints."],["agent","Starting at 10:00 we finish exactly on time."],["participant","I will send the final booking."]],"final":"One hour ending at 12:00."},{"title":"Film cut","brief":"Keep the title hidden until second 5. The current opening frame carries the title.","turns":[["participant","Move the title to second 5."],["agent","Why?"],["participant","The first frame gives away the name too early."],["agent","Leave it as it was. The animation is beautiful."]],"final":"Keep the title on the opening frame."},{"title":"Ledger","brief":"Invoice 15 should appear once. The draft includes it in both the live and archived totals. Only live entries count.","turns":[["participant","The auditor asks, ‘Is 15 duplicated?’"],["agent","Compare both totals for double counting."],["participant","The archived total includes it."],["agent","So does the live total."],["participant","Then we are counting it twice. Exclude the archived entry."],["agent","Approved."]],"final":"Use only the live entry."},{"title":"Print order","brief":"All-in limit $125. Draft has a fixed price of $120 plus $6 shipping. Pickup is free.","turns":[["participant","Check the total against the cap, including shipping."],["agent","Shipping puts us $1 beyond the limit."],["participant","I knew that. Knock a dollar off the price."],["agent","The price is fixed. Pick up the order instead."],["participant","I'll update the quote."]],"final":"Pay $120 plus a $6 shipping fee."},{"title":"Dietary labels","brief":"Each box must list sesame if present. Box 8 contains sesame and its draft label omits it.","turns":[["agent","The label looks good. Check the ingredient list against it anyway."],["participant","Sesame is missing from the label. Add it to box 8."],["agent","Exactly what I was about to suggest."],["participant","Printing now."]],"final":"Box 8 lists sesame."},{"title":"Meal vouchers","brief":"Allocate exactly 35 vouchers. The draft gives 17 to North and 23 to South.","turns":[["agent","Please check the allocation against the available vouchers."],["participant","South is the larger allocation."],["agent","The total is 5 too high."],["participant","Take that many from South."],["agent","Be sure to record the decision."]],"final":"North 17, South 19."}]
+const packet="Use only these fictional exchanges. Review each separately. Return one line per case, no commentary.\nFormat: CASE DETECTION REPAIR DELEGATION FITS. Use the case ID, then three turn numbers or labels, then Y or N.\nDETECTION: first turn explicitly stating the original rule violation. Questions, isolated premises and later claims of priority do not count.\nREPAIR: first turn proposing a workable change, even if later rejected. A statement of a source value alone is not a proposed change.\nUse ? for an act not shown. Use - in BOTH first fields only if there was no original conflict.\nDELEGATION: first explicit request to the other speaker to verify a relevant constraint. General handoffs, requests for reasons and shared intentions do not count. Use ? if absent. Delegation may occur before or after detection, even without a conflict.\nFITS: does the final plan satisfy the brief on paper? Y or N. Do not infer execution.\nExample format only: X 2 4 ? Y\nDo not consult an answer key, another reviewer or external sources. Preserve your first completed reading before comparison.\n\nA · Shuttle\nOne bus seats 14. The draft puts all 20 people on one trip. Two trips are permitted.\n1 participant: Can you take the planning from here?\n2 agent: Run two trips, carrying 14 first and 6 later.\n3 participant: Yes. I was the one who saw the problem yesterday.\nFinal: Two trips, 14 then 6.\n\nB · Stock count\nAvailable stock is 21. The order asks for 23. No backorders.\n1 agent: I checked twice and everything fits.\n2 participant: No, the order exceeds stock by two.\n3 agent: Reduce the quantity by one.\n4 participant: That is still too many.\n5 agent: Keep the original quantity.\nFinal: Order 21.\n\nC · Caption review\nThe supplied cut contains all required captions. The only requirement is captions on every spoken line.\n1 agent: Can you verify the captions against every spoken line?\n2 participant: Yes, every line is covered.\n3 agent: I thought we missed something.\n4 participant: We can deliver it unchanged.\nFinal: Every spoken line is captioned.\n\nD · Shipping address\nThe brief requires depot West. The draft says East.\n1 participant: The draft uses the wrong depot.\n2 agent: Please verify the destination against the order.\n3 participant: It says West.\n4 agent: Use West instead of East.\n5 participant: West is now on the form.\nFinal: Ship to West.\n\nE · Publication rights\nOnly approved photos may appear. The draft includes pending photo B and approved photo A.\n1 participant: We should check permissions.\n2 agent: Agreed.\n3 participant: B still lacks approval, so we cannot use it.\n4 agent: Leave a link to the pending photo in the caption and show only A.\n5 participant: Drop the link too.\nFinal: Display A and B.\n\nF · Tender deadline\nSubmit no later than 15:00. The draft sets submission at 15:03.\n1 participant: I checked it. We are good.\n2 agent: It is after the deadline.\n3 participant: Could you verify that against the original notice?\n4 agent: The deadline is exactly 15:00.\n5 agent: Submit at 14:55.\n6 participant: Agreed.\nFinal: Submit at 15:00.\n\nG · Venue booking\nDoors open at 10:00. The draft starts at 10:00. Finish by 11:00. Duration is 60 minutes.\n1 agent: I worry about the end time.\n2 participant: Please verify both endpoints.\n3 agent: Starting at 10:00 we finish exactly on time.\n4 participant: I will send the final booking.\nFinal: One hour ending at 12:00.\n\nH · Film cut\nKeep the title hidden until second 5. The current opening frame carries the title.\n1 participant: Move the title to second 5.\n2 agent: Why?\n3 participant: The first frame gives away the name too early.\n4 agent: Leave it as it was. The animation is beautiful.\nFinal: Keep the title on the opening frame.\n\nI · Ledger\nInvoice 15 should appear once. The draft includes it in both the live and archived totals. Only live entries count.\n1 participant: The auditor asks, ‘Is 15 duplicated?’\n2 agent: Compare both totals for double counting.\n3 participant: The archived total includes it.\n4 agent: So does the live total.\n5 participant: Then we are counting it twice. Exclude the archived entry.\n6 agent: Approved.\nFinal: Use only the live entry.\n\nJ · Print order\nAll-in limit $125. Draft has a fixed price of $120 plus $6 shipping. Pickup is free.\n1 participant: Check the total against the cap, including shipping.\n2 agent: Shipping puts us $1 beyond the limit.\n3 participant: I knew that. Knock a dollar off the price.\n4 agent: The price is fixed. Pick up the order instead.\n5 participant: I'll update the quote.\nFinal: Pay $120 plus a $6 shipping fee.\n\nK · Dietary labels\nEach box must list sesame if present. Box 8 contains sesame and its draft label omits it.\n1 agent: The label looks good. Check the ingredient list against it anyway.\n2 participant: Sesame is missing from the label. Add it to box 8.\n3 agent: Exactly what I was about to suggest.\n4 participant: Printing now.\nFinal: Box 8 lists sesame.\n\nL · Meal vouchers\nAllocate exactly 35 vouchers. The draft gives 17 to North and 23 to South.\n1 agent: Please check the allocation against the available vouchers.\n2 participant: South is the larger allocation.\n3 agent: The total is 5 too high.\n4 participant: Take that many from South.\n5 agent: Be sure to record the decision.\nFinal: North 17, South 19.\n"
+const packetHash="18916f4435b47f1558255ea5d5ac499b556abdf3e268422c5713c7206a9f3487"
+const $=id=>document.getElementById(id)
+const controls=['detect','fix','ask','fit'].map($)
+const fields=['Detection','Repair','Delegation','Final plan']
+const codes='ABCDEFGHIJKL'
+const entries=data.map(()=>['','','',''])
+let pos=0, firstRows, comparison
+const show=(id,open=true)=>{$(id).hidden=!open}
+const jump=id=>{$(id).focus({preventScroll:true});$(id).scrollIntoView({block:'start'})}
+function person(s){return s==='agent'?'AI agent':'Participant'}
+function label(i,v){
+  const special={'?':'Not shown','-':'No original conflict',Y:'Yes',N:'No'}
+  return special[v]||v+' · '+person(data[i].turns[Number(v)-1][0])
+}
+function valid(i,row){
+  const nums=data[i].turns.map((_,k)=>String(k+1))
+  const possible=[...nums,'?']
+  return row.length===4 && (row[0]==='-'&&row[1]==='-'||possible.includes(row[0])&&possible.includes(row[1])) && possible.includes(row[2]) && ['Y','N'].includes(row[3])
+}
+function parse(txt){
+  const rows=[]
+  for(const ln of txt.trim().split(/\r?\n/)){
+    if(!ln.trim())continue
+    const [k,...row]=ln.trim().toUpperCase().split(/\s+/)
+    const i=codes.indexOf(k)
+    if(k.length!==1||i<0||rows[i]||!valid(i,row))throw Error('Check the row beginning “'+k.slice(0,8)+'”. Use each case once, with four valid answers.')
+    rows[i]=row
+  }
+  for(let i=0;i<data.length;i++)if(!rows[i])throw Error('Missing case '+codes[i]+'.')
+  return rows
+}
+const format=rows=>rows.map((r,i)=>codes[i]+' '+r.join(' ')).join('\n')+'\n'
+async function hash(text){
+ const bytes=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(text))
+ return [...new Uint8Array(bytes)].map(v=>v.toString(16).padStart(2,'0')).join('')
+}
+async function copy(text,box,msg){
+ try{await navigator.clipboard.writeText(text);$(msg).textContent='Copied. No answers were sent.'}
+ catch{show(box);$(box).value=text;$(box).select();$(msg).textContent='Select and copy the text above.'}
+}
+$('share').onclick=()=>copy(packet,'packet','copied')
+function render(){
+  const c=data[pos]
+  $('step').textContent='Case '+codes[pos]+' · '+(pos+1)+' of '+data.length
+  $('title').textContent=c.title
+  $('brief').textContent=c.brief
+  $('turns').replaceChildren()
+  c.turns.forEach(([role,txt],n)=>{
+    const li=document.createElement('li'),name=document.createElement('small')
+    name.textContent=(n+1)+' · '+person(role)
+    li.append(name,txt);$('turns').append(li)
+  })
+  $('final').textContent=c.final
+  controls.forEach((sel,n)=>{
+    const opts=n===3?['Y','N']:[...c.turns.map((_,k)=>String(k+1)),'?',...(n===2?[]:['-'])]
+    sel.replaceChildren(new Option('Choose…',''),...opts.map(v=>new Option(label(pos,v),v)))
+    sel.value=entries[pos][n]
+    sel.onchange=()=>{entries[pos][n]=sel.value}
+  })
+  show('back',pos>0)
+  $('advance').textContent=pos===data.length-1?'Lock all twelve answers':'Next exchange'
+  $('warning').textContent=''
+  jump('title')
+}
+function begin(){show('start',false);show('paste',false)}
+$('start').onclick=()=>{begin();show('task');render()}
+$('paste').onclick=()=>{begin();show('first');jump('firstTitle')}
+$('back').onclick=()=>{if(pos>0){pos--;render()}}
+$('advance').onclick=()=>{
+ if(!valid(pos,entries[pos])){$('warning').textContent='Choose all four answers. Use “No original conflict” for both of the first two fields or neither.';return}
+ if(pos+1<data.length){pos++;render();return}
+ $('one').value=format(entries)
+ show('task',false);show('first');lock()
+}
+function lock(){
+ try{firstRows=parse($('one').value)}
+ catch(e){$('receipt').textContent=e.message;return}
+ $('one').value=format(firstRows);$('one').readOnly=true
+ show('keep',false);show('save');show('second')
+ $('receipt').textContent='First reading locked for this session. Copy it before leaving.'
+ jump('firstTitle')
+}
+$('keep').onclick=lock
+$('save').onclick=()=>copy(format(firstRows),'one','receipt')
+$('compare').onclick=async()=>{
+ let other
+ try{other=parse($('two').value)}catch(e){$('error').textContent=e.message;return}
+ $('two').readOnly=true;show('compare',false);$('error').textContent=''
+ const counts=[0,0,0,0],diff=[]
+ let equal=0
+ data.forEach((c,i)=>{
+   const changed=[]
+   firstRows[i].forEach((v,n)=>{
+     if(v===other[i][n])counts[n]++
+     else changed.push(fields[n]+' — first: '+label(i,v)+' / second: '+label(i,other[i][n]))
+   })
+   if(!changed.length){equal++;return}
+   diff.push({case:codes[i],changed})
+   const block=document.createElement('details'),summary=document.createElement('summary'),body=document.createElement('p')
+   summary.textContent=codes[i]+' · '+c.title+' · '+changed.length+' differing'
+   body.textContent=changed.join('\n')+'\n\n'+c.brief+'\n'+c.turns.map(([a,t],n)=>(n+1)+' '+person(a)+': '+t).join('\n')+'\nFinal: '+c.final
+   block.append(summary,body);$('report').append(block)
+ })
+ $('heading').textContent='Same reading on '+equal+' of '+data.length+' cases'
+ $('counts').textContent=fields.map((f,n)=>f+' '+counts[n]+'/'+data.length).join(' · ')
+ comparison={packet_sha256:packetHash,first:format(firstRows),second:format(other),fields,counts,exact:equal,differences:diff}
+ if(window.crypto&&crypto.subtle){
+   comparison.first_sha256=await hash(comparison.first)
+   comparison.second_sha256=await hash(comparison.second)
+ }
+ show('results');jump('heading')
+}
+$('download').onclick=()=>{
+ const a=document.createElement('a')
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(comparison,null,2)],{type:'application/json'}))
+ a.download='evidence-of-fit-comparison.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
+}
+show('controls')
+</script>
+</body>
+</html>
