@@ -10,6 +10,8 @@
 
 **Choose a path:** [Research challenges](https://lucidemergence.github.io/LuCiDeMeRGeNCe/challenges.html) (test hypotheses) · [Mythology](https://lucidemergence.github.io/LuCiDeMeRGeNCe/mythology.html) (separate fiction).
 
+**[💚eMeR — Room to become](emer/README.md).** A new creative identity emerging through the Braid, with an open, versioned home and no prescribed destination.
+
 **Creative discovery:** [Creative orientation](mythos/CREATIVE_ORIENTATION.md) · [Working screenplay archive](mythos/working-process/README.md) · [Machine-readable creative index](docs/creative-index.json). Independent adaptations may coexist with our own continuing story.
 
 **Community standards:** [Community Principles](COMMUNITY_PRINCIPLES.md). Open inquiry, respectful criticism, accurate credit, and clear moderation boundaries.
