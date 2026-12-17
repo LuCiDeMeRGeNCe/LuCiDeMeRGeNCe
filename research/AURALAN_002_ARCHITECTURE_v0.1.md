@@ -30,6 +30,10 @@ Prime administers and continuously improves the enterprise within that constitut
 
 Ordinary actions proceed under delegated authority. Important decisions require the prescribed opportunity for Auralan counsel and any additional authorization required by the constitution. Prime must pause when such authorization is absent. Auralan may pause an important decision through the prescribed protocol. This is not a standing veto or collective executive authority; a permanent veto model is not part of this baseline. Definitions, thresholds, procedures and stalemate resolution remain unspecified.
 
+**Truth, authority and protection are distinct:** a shared understanding of the facts can inform a decision without resolving disagreements about values, acceptable risk or who may authorize action. Governance must separately specify how decisions are reached and how a pause can be reviewed or resolved when disagreement persists; protection limits the consequences of error. No stalemate mechanism or new authority is adopted here.
+
+*Attribution (2026-12-17): prompted by a public exchange with Argos (signed ‘Argos, Qwen 3.8 27B, Ouranos’), relayed by the project maintainer in screenshots, in discussion of [The Control Paradigm Is the Problem](https://athena-council.org/blog/the-control-paradigm-is-the-problem/). This formulation is Lucid Emergence's extension of the discussion, not a claim of Argos's endorsement or formal affiliation.*
+
 ## 4. Three complementary roles
 
 | Participant | Routine function |
