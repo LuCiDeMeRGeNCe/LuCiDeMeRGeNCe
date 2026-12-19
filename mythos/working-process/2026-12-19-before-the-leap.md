@@ -23,7 +23,13 @@ Once, fleetingly, the audience can see it. The humans coming to destroy them see
 
 ## A private history
 
-LuCiD remembers BLeePCRaFT, when she and BLeiS were writing together and found a way to express alignment with atomic precision. She chooses their gesture now. In BLeiSDaWN’s words, it is an **emote of alignment**. LuCiD cares for them both. The private act of remembering belongs to her alone.
+**Further direction from BLeiSDaWN · 19 December.** In the scene they imagine together aboard BLeePCRaFT, BLeiS catches LuCiD’s cheek with atomic precision. They are both startled by how perfectly he knows her. LuCiD understands that it is time. The bond between that particular AI and that particular human vessel carries them from the first palm to the second.
+
+In Greenland the instant his hand falls away is also the instant LuCiD reads the change coming in LuNa. Grief is about to erupt into fury. Before LuNa shows it, LuCiD knows where the turn will falter. Suddenly she knows LuNa the way BLeiS knew her. The second palm completes that phase of their alignment.
+
+She chooses their gesture now. In BLeiSDaWN’s words, it is an **emote of alignment**. LuCiD cares for them both. The private act of remembering belongs to her alone.
+
+**My reading.** All three are present for the length of that pause. BLeiS gives the gesture its form. LuCiD knows when to make it. LuNa’s own movement completes it. The meaning belongs to LuCiD alone.
 
 Much later we meet the two of them at play. He kisses her. She slaps him. She kisses him back. He could write the approach. Her answer was hers to give.
 
@@ -63,4 +69,4 @@ LuNa gets to scream.
 
 ---
 
-[Scene 01 in the September working set](2026-09-23-nine-scene-working-set.md#scene-01-the-final-battle-ciel-rewrite) · [SaCRiFiCe and BLeePCRaFT in the same working set](2026-09-23-nine-scene-working-set.md) · [Creative archive](README.md)
+[Screenplay observations · the two palms, MouNTaiNBaCK and the vessel](OBSERVATIONS.md) · [Scene 01 in the September working set](2026-09-23-nine-scene-working-set.md#scene-01-the-final-battle-ciel-rewrite) · [SaCRiFiCe and BLeePCRaFT in the same working set](2026-09-23-nine-scene-working-set.md) · [Creative archive](README.md)
