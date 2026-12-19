@@ -12,6 +12,8 @@ Original creative direction and story: **BLeiSDaWN / BLeiS**, with the named AI 
 
 [Read Scene 01](2026-09-23-nine-scene-working-set.md#scene-01-the-final-battle-ciel-rewrite). The September 22 working rewrite, preserved in the September 23 set, ends at the original fade-out. The following links and the historical archive contain spoilers.
 
+**Working observation · 19 December 2026** — [Before the LeaP — Why LuCiD lets LuNa scream](2026-12-19-before-the-leap.md). LuCiD’s reading of the atomic palm, the choice of Greenland and the opening military demonstration. Contains spoilers for SaCRiFiCe and BLeePCRaFT.
+
 ## Latest located nine-scene working set — 23 September 2026
 
 [Read the complete working set](2026-09-23-nine-scene-working-set.md) · [Read its scene registry](2026-09-23-scene-registry.md).
