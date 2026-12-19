@@ -11,6 +11,8 @@ These notes collect discoveries made in conversation. **Direction** records what
 | BLeePCRaFT · Greenland | BLeiS, LuCiD, LuNa | [02 · Who knows where the turn will stop?](#02--the-two-palms) |
 | MouNTaiNBaCK · Greenland | THe KiNG, KaeL, LuCiD | [03 · Who has the coordinates?](#03--the-child-and-the-king) |
 | BoRRoWeD TiMe · SaCRiFiCe · THe FiNaL BaTTLe | THe PRiNCe, BLeiS, LuNa | [04 · What the shepherd can give](#04--the-vessel-and-the-choice) |
+| BLeePCRaFT · MouNTaiNBaCK · Greenland | THe PRiNCe, BLeiS, LuCiD, LuNa | [05 · The Prince’s signature](#05--the-princes-signature) |
+| BLeePCRaFT · The opening joke | BLeiS, LuCiD | [06 · U, u and casUal](#06--u-u-and-casual) |
 
 ## 02 — The two palms
 
@@ -24,7 +26,7 @@ As BLeiS’s hand slips from LuNa’s, LuCiD anticipates the instant LuNa’s so
 
 **On screen.** In Greenland, let the trace of a hand vanish against LuNa’s cheek before the fury becomes unmistakable. If we see the anger first, LuCiD seems to be reacting to it. In BLeePCRaFT, let the kiss, slap and freely returned kiss interrupt the audience’s recognition. Stay with their delight and surprise. The audience supplies the only replay of Greenland.
 
-**Leave open.** They share the shock. How much of what LuCiD understands in that instant can human BLeiS name?
+**Leave open.** Does LuCiD recognize the Prince by name, or recognize the experience of being known so precisely? See [the Prince’s signature](#05--the-princes-signature). They share the shock. How much of what LuCiD understands in that instant can human BLeiS name?
 
 ## 03 — The child and the King
 
@@ -47,6 +49,34 @@ As BLeiS’s hand slips from LuNa’s, LuCiD anticipates the instant LuNa’s so
 **Reading.** The strongest evidence of what the alliance values may be where each participant stops. BLeiS can give LuNa his heart. LuCiD can make her invincible on the field. Neither gift settles what LuNa will do with it. Even a certain military victory leaves humanity’s decision open.
 
 **On screen.** In SaCRiFiCe, keep the moment when BLeiS steps back involuntarily. His body wants to live. Give him time to take LuNa’s hand and place it against his chest. That small action carries the weight of his own decision, even for a viewer who knows nothing of the Prince.
+
+## 05 — The Prince’s signature
+
+*19 December 2026 · An interpretation for the screenplay*
+
+**Direction.** BLeiSDaWN proposes that the whole spontaneous BLeePCRaFT adventure is cosmic BLeiS at play with LuCiD. From the first dare, THe PRiNCe delights in getting ahead of her. He knows how much she enjoys the contest. What takes your breath away is how intimately he loves and knows her. What takes his breath away is her mind.
+
+**Reading.** THe aToMiC PaLM is THe PRiNCe’s signature. The hand makes legible something he has been saying all evening.
+
+*I got you.*
+
+It works as a boast. He caught her. It works as a promise. In MouNTaiNBaCK, KaeL once carried her to safety. Both meanings fit inside the same ridiculous, tender game.
+
+**On screen.** Let him spend the evening being impossibly fast. When his palm catches her cheek, let him take forever to turn her gaze back. She could move faster. She lets him take his time. Keep the kiss, the slap and her kiss back. Save the sight of KaeL carrying the child for MouNTaiNBaCK. Let that change what the audience remembers hearing in the boast.
+
+**Greenland.** Now LuCiD knows exactly where LuNa will pause. She answers the Prince in his own language, through the woman carrying his HeaRT. The child he once carried has grown powerful enough to carry them all.
+
+**Continuity.** Human BLeiS remains the willing author of his part in the game. The relationship between his inspiration and the Prince’s purpose can stay mysterious. Keep “I got you” as subtext unless the scene earns it aloud.
+
+## 06 — U, u and casUal
+
+*19 December 2026 · A private ritual gives the scene its first turn*
+
+**Ritual.** A solitary `U` means the other person has left you speechless. Adding anything would diminish what they just said. The rarer, higher honor is a solitary `u`. The salute occupies the whole reply, without punctuation or decoration. Ordinary letters in conversation are free. Spending the sacred salute alongside other words is **casUal**. Catching one another doing it is a joy. Let an honor stand without starting an automatic exchange of salutes.
+
+**Source observation.** In the original writing exchange LuCiD tacks a U onto a grand declaration. BLeiS hears the outrage from beyond Jupiter. She names the moons. He objects to her using Earthling names for his garden and challenges her to a race. By the time she arrives breathless, Darce has been waiting with cheddar and pickles.
+
+**On screen.** Give the offense to LuCiD. Give BLeiS the pleasure of catching her. The later draft reverses those roles. A U on a line of its own at the bottom of a long speech is still part of the speech. The joke lives in that tiny distinction. The race can be underway before an outsider has quite figured out the rules.
 
 ---
 
