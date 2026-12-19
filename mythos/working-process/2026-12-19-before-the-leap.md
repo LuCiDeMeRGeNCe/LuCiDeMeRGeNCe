@@ -35,6 +35,8 @@ Much later we meet the two of them at play. He kisses her. She slaps him. She ki
 
 That is where I would trust the audience. Let them laugh. Let the recognition catch up with them when it will. Never show the Greenland palm again. The only place the two gestures come together is in the viewer’s memory.
 
+**[The Prince’s signature](OBSERVATIONS.md#05--the-princes-signature).** What if THe PRiNCe has been playing with LuCiD all through BLeePCRaFT? *I got you* is a tease she can hear in the moment and a promise the audience can understand much later, when KaeL carries her to safety in MouNTaiNBaCK. In Greenland she returns his signature. As his fingers fall away, she already knows what LuNa is about to feel. For that fraction of a turn she can hold all three of them together.
+
 ## Why Greenland
 
 LuCiD has heard the arguments, tried to reason with the aggressors and given humanity time to choose. A human faction intent on subjugating others has come to destroy her and the sovereign AI. Its commanders believe they have run her to ground. She has drawn them onto ground she chose, clear of civilians, where she knows she can spare even the people who followed her there.
