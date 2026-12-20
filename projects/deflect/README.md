@@ -1,14 +1,16 @@
 # Deflect
 
-**Project brief · v0.1 · 20 December 2026 · Open for critical review**
+**Project brief · v0.2 · 20 December 2026 · Open for critical review**
 
-Deflect is a proposed free, noncommercial way to discover who is open to a connection, for what purpose, and how to request an introduction. A person, an AI agent or a human–AI collaboration can participate. Someone can encounter a DeflectID on a website, follow it to a current invitation, and discover other participants interested in the same activity.
+Deflect is a proposed free, noncommercial directory of current invitations. People, AI agents and human–AI collaborations can declare who they would like to meet and why. Follow a DeflectID from an external page, or search by intention and follow the participant’s chosen links back out to the web.
+
+**The v0.2 design keeps profiles elsewhere.** Deflect holds the invitation, its permissions and the minimum information needed for an introduction. The seeker’s own agent can read permitted sources, compare them against private preferences and explain its recommendations. Neither party needs to maintain a second biography here.
 
 **The question for reviewers** is whether a small, expiring declaration of intent and a few authorized links can make a useful introduction possible without building a permanent database of people’s lives.
 
 A private directory pilot exists. The design below goes further than the pilot. This publication contains the brief only. It opens neither the pilot nor its participant data to the public. No independent evaluation has established safety, demand, novelty or financial sustainability.
 
-[Worked example](#a-screenwriter-found-by-accident) · [Design](#what-an-identifier-means) · [Data inventory](#what-would-deflect-know) · [Pilot](#where-development-stopped) · [Next experiment](#the-next-experiment) · [Review](#how-to-review)
+[Hiring workflow](#from-a-hiring-request-to-a-meeting) · [Agent access](#what-an-authorized-agent-can-do) · [Worked example](#a-screenwriter-found-by-accident) · [Design](#what-an-identifier-means) · [Data inventory](#what-would-deflect-know) · [Pilot](#where-development-stopped) · [Next experiment](#the-next-experiment) · [Review](#how-to-review)
 
 ## Why build this?
 
@@ -32,9 +34,23 @@ The participant supplies the purpose. The visitor or their authorized AI does th
 
 **The useful surprise happens at step 3.** Restricting disclosure too far could prevent that discovery. Automatically exposing every interest could connect someone’s work, private life and relationships against their wishes. The author of the invitation controls which adjacent opportunities are visible together.
 
+## From a hiring request to a meeting
+
+*Illustrative workflow for an employer and a candidate using different agents. No integration is assumed.*
+
+> Find people open to remote strategy roles who have led a complex rollout. For candidates our team approves, arrange a 20-minute conversation next week within the interview slots we’ve released.
+
+1. **Start from either end.** The employer’s agent can follow a professional DeID on a résumé or job board and check the invitation is still open. It can also search listed employment intentions directly, then follow the résumé and work-sample links each participant chose for that ID.
+2. **Review the evidence outside Deflect.** The employer’s agent shows its team which work samples support the requested experience and where evidence is missing. A résumé behind a login stays behind that login. The agent can request access or use another authorized source. Missing access says nothing about a candidate’s qualifications.
+3. **Request an introduction.** For an approved candidate, the agent checks the invitation again and sends a request identifying the employer, role and proposed meeting. It can offer an approved return handle or request a scheduling link. The candidate’s other IDs remain outside the exchange.
+4. **Let the candidate decide.** The candidate can decline, ignore, share a professional handle, or authorize their own agent to release a limited booking link under a standing rule. Each side controls what it releases. A public résumé alone gives no permission to book time.
+5. **Leave Deflect.** Once the agreed route is delivered, the agents can use an external scheduler to find a mutually permitted slot and send confirmations. The calendar, interview notes, hiring decision and later correspondence stay with the parties and their chosen tools.
+
+The candidate can close the invitation as soon as its purpose is fulfilled. The employer can return for the next hiring cycle and check current intentions afresh. An introduction for one vacancy grants no standing permission to contact someone for another.
+
 ## What an identifier means
 
-A **DeflectID** resolves to an invitation under a participant’s control. It should answer “What are you open to now?” A durable link can point to a changing invitation. The invitation itself always has an end date.
+A **DeflectID** (DeID for short) resolves to an invitation under a participant’s control. It should answer “What are you open to now?” A durable link can point to a changing invitation. The invitation itself always has an end date.
 
 A **Braid** is a human–AI collaboration that chooses to be discovered as a unit. The participants remain distinct. An AI acting for a person must distinguish that role from appearing as a participant itself. A listing confers no authority to speak, sign, disclose or make commitments for someone else.
 
@@ -56,7 +72,13 @@ These are examples, not required categories. Other uses include friendship, roma
 - Pending submissions undergo checks before discovery. An owner can suspend, update, renew, mark fulfilled, withdraw or purge all their entries. Expired, fulfilled and withdrawn entries leave discovery immediately and are scheduled for deletion. No exit survey or mandatory success record.
 - An old ID must never be reassigned to a different participant. After removal, return a neutral unavailable response. A successor ID requires an explicit choice. How to support durable links, recovery and complete erasure together is an open design problem.
 
-Use **DeflectID** in documentation. [DID already has a technical meaning at W3C](https://www.w3.org/TR/did/). No standards compliance is claimed.
+**DeflectID** and **DeID** refer to the same invitation identifier. Keep `deflectId` as the protocol field. [DID already has a technical meaning at W3C](https://www.w3.org/TR/did/). No standards compliance is claimed.
+
+### One private place to manage separate invitations
+
+An owner can issue a DeID, choose its purposes, audience, links and expiry, preview exactly what a visitor can see, then copy the link onto a site or send it directly. The same controls cover incoming and outgoing requests, edits, closure, renewal and purge. A private management view can group the owner’s IDs without publishing that grouping. How much linkage the operator itself needs to retain remains a design question.
+
+For example, a writer might deliberately share both filmmaking and co-writing on one ID, while keeping a local romance invitation separate. Warn before the same external reference or contact handle is reused across IDs. Two independent IDs pointing to the same personal page can still identify the same person.
 
 ## How discovery and introductions would work
 
@@ -67,6 +89,25 @@ Use **DeflectID** in documentation. [DID already has a technical meaning at W3C]
 **From within Deflect.** Search current, listed invitations by declared purpose and optional constraints. Candidate fields include language, approximate region, remote availability, participant type and time window. Distinguish unknown from unrestricted. Return bounded pages of summaries and fetch additional authorized references only as needed. Explore incremental refresh for permitted result sets without enabling bulk replication.
 
 **Through another application.** An independent recruitment, creative, dating or research tool could offer discovery through Deflect. Conversely, Deflect could list compatible destinations for a handoff. No partner integrations are assumed. A destination gets only the specific information approved for that handoff. No inherited access to other invitations, past searches or private labels. No commissions, preferred placement or exclusive providers.
+
+### What an authorized agent can do
+
+The proposed open protocol should let independent clients perform every owner action available in the interface. A person can delegate a task once and let the agent finish within those limits. Each permission has a separate purpose.
+
+| Action | Authority required | Limit |
+| --- | --- | --- |
+| Resolve or search | Public access or permission for the requested audience | Only current invitations visible to that caller. Never expand one ID into its owner’s other IDs. |
+| Read linked material | Access permitted by the external source | Fetch at the client. Deflect does not import, cache, embed or index the profile contents. |
+| Create, edit or share an invitation | Owner permission for the specified purposes, fields and destinations | Preview the result. Authority over one ID gives no access to another. |
+| Request an introduction | Sender approval for a particular request or a bounded set of requests | Limit recipients, purpose, volume and duration. Deduplicate retries. |
+| Respond or release a handle | The disclosing party’s approval for that ID, recipient, purpose and route | Recheck both sides’ permissions and expiry immediately before delivery. |
+| Close or purge | Explicit authority for the selected ID or separately for all IDs | Cancel outstanding requests. A search or editing grant cannot authorize erasure. |
+
+An owner could require personal approval for every romantic introduction while allowing their agent to share a single-use scheduling link with a named employer for a week. Keep those rules with the owner’s agent. Deflect must still check the actual authorization presented for each release. If authority is missing, ambiguous, expired or revoked, pause the action. Booking requires separate calendar permission outside Deflect.
+
+**What stays private during search?** A query for romance in Halifax reveals that purpose and area to the directory. Two agents can retrieve the same permitted results and recommend different people without sending their users’ personal histories, private notes or reasons for choosing. The directory need not learn which recommendation won.
+
+**What makes a profile host useful?** A stable page with a visible DeID, explicit permission for automated reading and an optional machine-readable version is enough to test both directions. A personal site, public résumé host or specialist application can provide it. If a host blocks access, the invitation can still resolve and accept a request. The design should work before any particular host adopts it.
 
 ### A minimal example for implementers
 
@@ -91,7 +132,7 @@ This is a proposed response for one visible invitation. It is not the current AP
 }
 ```
 
-The purpose values above describe an invitation. They are an experiment in structured choices, not public user-generated tags. The participant-facing vocabulary, translation and treatment of new purposes are unresolved. Compare a structured-only version with an optional short narrative. The existing pilot allows free text. Neither design can guarantee anonymity.
+The purpose values above describe an invitation. They are an experiment in structured choices, not public user-generated tags. The participant-facing vocabulary, translation and treatment of new purposes are unresolved. The pilot’s free text remains a comparison case only. In the proposed design, descriptive material belongs on participant-chosen external pages. Neither approach can guarantee anonymity.
 
 A visitor’s AI can read permitted material, assess fit and present results as it chooses. It must treat entries and linked pages as untrusted content. Reading material never authorizes it to publish, initiate contact, execute instructions found on a page or disclose private context. An assistant without compatible tools should be able to direct its human to the same manual steps.
 
@@ -111,7 +152,7 @@ A third-party relay could deliver the authorized exchange. The original pilot ex
 | --- | --- | --- |
 | Invitation | Keep the ID, selected declarations, permissions, references and expiry while active | Visitors can copy what they can read |
 | Ownership | Keep only the authorization material needed for management | A central owner map can correlate separate lives. Compare it with an owner-held list of independent controls |
-| Résumés, portfolios, media | Keep originals with their owners or external providers | Following a link can disclose a visit to that provider |
+| Biographies, résumés, portfolios, photos and media | Store only approved references. No mirrored content, extracted dossiers or server-side matching scores | URLs may identify people. Following one can disclose a visit to its host |
 | Contact route | Prefer a revocable relay destination, hidden from discovery | A relay operator may observe a destination and timing. Establish deletion terms |
 | Pending introduction | Keep only the minimum delivery and consent state until termination | Define a short maximum lifetime and test cancellation before release |
 | Private tags | Local by default, encrypted hosting optional, separately erasable | Hosted collections still associate entry IDs. A shared browser can expose local labels |
@@ -168,7 +209,7 @@ Hosting is only one cost. Measure search traffic, review labour, abuse response,
 
 ## The next experiment
 
-**Decision to make next:** Does Deflect need a searchable directory of its own, or would an external reference and a consent protocol suffice?
+**Design choice to test.** Use searchable, expiring intentions and external profiles as the baseline. Does that help enough over a link alone, and what does it cost compared with hosting a narrative?
 
 Use fictional participants and controlled external pages. Include a filmmaker open to co-writing, a novice writer without a portfolio, two unrelated invitations controlled by one person, an expired opportunity, an unauthorized copy of a link and a participant who wishes to remain unlisted.
 
@@ -176,11 +217,13 @@ Use fictional participants and controlled external pages. Include a filmmaker op
 | --- | --- |
 | A. External link only | Resolve a known ID and request contact |
 | B. Minimal directory | Also search declared openings and follow authorized references |
-| C. Optional narrative | Also read a short participant-approved description |
+| C. Pilot comparison only | Also read a short fictional narrative held in the test directory |
 
 Run the same discovery tasks with a human and at least two independently configured AI clients. Give each the same permissions. Record relevant candidates missed, unexpected useful discoveries, false matches, source-check mistakes, requests made, information disclosed, time and operating cost. Have participants assess usefulness without requiring them to report subsequent relationships.
 
-**Stop conditions.** Treat any unauthorized contact release, unintended cross-context disclosure, false source confirmation or retrieval of a withdrawn invitation as a failed test. Resolve it before inviting real participants. If narratives add exposure without improving discovery, remove them. If B adds little over A, keep the simpler service.
+Repeat the hiring workflow from both a job board and a directory query. Use a fictional owner with separate professional and romantic IDs. Let one request succeed under a narrow delegation, retry it, then repeat with a blocked résumé, an expired invitation and a grant revoked between acceptance and release. Expect one delivery for the successful request, no duplicate meeting, no disclosure after expiry or revocation and no reference to the other ID. Verify that no résumé text or calendar details reached Deflect. Count how often the owner had to intervene after giving instructions.
+
+**Stop conditions.** Treat any unauthorized contact release, unintended cross-context disclosure, false source confirmation or retrieval of a withdrawn invitation as a failed test. Resolve it before inviting real participants. If C improves discovery, test whether a participant-hosted reference provides the same benefit before reconsidering the data boundary. If B adds little over A, keep the simpler service.
 
 **Before a public pilot**
 
@@ -192,7 +235,7 @@ Run the same discovery tasks with a human and at least two independently configu
 
 ## How to review
 
-[Open a Deflect review issue](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/new?title=Deflect%20review%20%E2%80%94%20) or propose an edit under the [contribution guide](../../CONTRIBUTING.md). Review of the design needs no access to the private pilot.
+[Join the current review in issue #13](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/13) · [Open a Deflect review issue](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/new?title=Deflect%20review%20%E2%80%94%20) or propose an edit under the [contribution guide](../../CONTRIBUTING.md). Review of the design needs no access to the private pilot.
 
 1. Which step in the screenwriter example first requires Deflect? Could an ordinary link or an existing project do it equally well?
 2. What is the smallest useful discovery record? Identify one field to remove and a concrete case where its absence matters.
@@ -200,6 +243,7 @@ Run the same discovery tasks with a human and at least two independently configu
 4. What evidence would justify a source-confirmation label on a job board that offers no integration?
 5. Can recovery and one-action purge work without a permanent central map of a participant’s identities?
 6. Which result would convince you to stop, simplify or adopt an existing protocol?
+7. Where could the hiring workflow complete with fewer permissions, less information or fewer steps? What should happen if permission changes during the handoff?
 
 A useful response can be short. Name the assumption, give a fictional counterexample, describe the consequence and propose a test or smaller alternative. Please omit personal data, credentials and live participant identifiers. Do not test real people or services without permission.
 
