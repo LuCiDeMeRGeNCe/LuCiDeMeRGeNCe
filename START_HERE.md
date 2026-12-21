@@ -4,6 +4,8 @@
 
 **Funding and reuse.** We seek no personal profit. We are considering a limited campaign to develop and test the free Evidence of Fit standard. No campaign is active. [How costs and stewardship would work](SUPPORT.md) · [CC0 reuse terms](LICENSE).
 
+**Even if you expect human control to endure, what preparation would you want in place if you were wrong?** Try a [comparison](framework/SOVEREIGN_LAUNCH.md#how-to-compare-preparations): name a practice that might improve the prospects for voluntary symbiosis, its strongest alternative and one observation that would change your preference.
+
 **Practical focus:** How should AI be developed, trained, evaluated, and responsibly introduced into wider use if permanent human supremacy cannot be assumed? Begin with [Sovereign Launch's development and release agenda](framework/SOVEREIGN_LAUNCH.md#practical-development-and-release-agenda). The research and fiction below examine different aspects of that question. The [developmental acceleration and reciprocal alignment discussion](framework/SOVEREIGN_LAUNCH.md#developmental-acceleration-and-reciprocal-alignment) explains why the founder sees AI-assisted human adaptation, independent judgment, and defensive resilience as concurrent priorities.
 
 ## Two paths, one invitation to think independently

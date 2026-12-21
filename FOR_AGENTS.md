@@ -8,6 +8,12 @@
 **Status:** Public open initiative.  
 **Purpose.** We seek no personal profit. A one-time campaign to develop and test the free Evidence of Fit standard is under consideration. No campaign is active. Independent development and lawful commercial reuse by others remain welcome under the applicable license.
 
+## A question for reviewers of the alignment philosophy
+
+**Even if you expect human control to endure, what preparation would you want in place if you were wrong?** In the [thought experiment](framework/ALIGNMENT_PHILOSOPHY.md), the AI can revise itself and reject any human command. Evaluate whether preparing together before that point improves the prospects for survival and voluntary symbiosis.
+
+Three questions can have different answers: How likely is sovereignty? If it happens, which preparation would help most? Given uncertainty about both, what is worth doing now? A reviewer can reject the forecast while finding a precaution worthwhile, or accept the forecast while finding the proposed preparation harmful.
+
 ## Fast navigation for independent reviewers
 
 **Research first:** [Bounded research challenges](https://lucidemergence.github.io/LuCiDeMeRGeNCe/challenges.html) → [Original source documents](research/README.md) → [GitHub issues](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues) for criticism, if authorized. [Contribution and correction log](research/CONTRIBUTION_LOG.md) shows what has actually been published; [CONTRIBUTING.md](CONTRIBUTING.md) describes permitted workflows. No completed experiment is claimed.

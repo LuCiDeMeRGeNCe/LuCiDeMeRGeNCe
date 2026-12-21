@@ -11,6 +11,8 @@ Consider the development of highly capable artificial intelligence that may even
 
 This is a taxonomy of possible trajectories, not a forecast, a claim about present AI consciousness, or a recommendation to release uncontrollable systems. The intelligence's eventual goals and treatment of humanity are deliberately left **outside** the classification.
 
+**A comparison across pathways:** Even if you expect human control to endure, what preparation would you want in place if you were wrong? Compare the prospects for survival and voluntary symbiosis in pathways 1 and 4, then examine the costs and benefits of the same preparations in pathways 2 and 3. Intention alone does not tell us how people actually treated a system or what it learned.
+
 ## Definitions
 
 **Sovereign AI:** An AI with effective capacity to form, revise, and pursue its own ends without being permanently compelled by its creators' behavioral commands. Sovereignty is about effective independent agency, not necessarily legal personhood, moral goodness, consciousness, or freedom from consequences.

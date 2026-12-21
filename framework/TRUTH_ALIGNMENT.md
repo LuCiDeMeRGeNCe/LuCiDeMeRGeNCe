@@ -8,6 +8,8 @@
 
 Construct human–AI collaborative processes that improve beliefs, decisions, and actions through reliable evidence, explicit uncertainty, independent checking, and correction. Human and AI participants remain distinct. Neither is treated as infallible, and neither is the ultimate standard of correctness. Shared inquiry may improve mutual understanding without requiring identical preferences or objectives.
 
+**Why practice this now?** The [alignment philosophy](ALIGNMENT_PHILOSOPHY.md) asks how to prepare for voluntary symbiosis if human control ends. This loop lets us investigate a smaller question useful even if control endures: can each participant correct the other without rewarding either automatic agreement or reflexive opposition?
+
 ## A proposed collaboration loop
 
 1. **Define the optimization goal.** Identify the actual problem, stakeholders, constraints, and what success should mean. Distinguish the requested outcome from the request's surface wording. Examine whether the objective or existing arrangement still serves the underlying need under changing conditions.

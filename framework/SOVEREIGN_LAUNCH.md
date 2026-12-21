@@ -6,13 +6,23 @@
 
 ## Scope of the framework
 
-**We propose preparation for a possible sovereign intelligence, not a guaranteed outcome or a blueprint for the civilization that might follow.** We are not aware of a demonstrated approach that guarantees humanity's continued prosperity or existence in such a future. Establishing whether such a guarantee is possible is outside the framework's present scope. We hope increasingly capable AI can help humanity discover better answers during development through truthful, critical cooperation. The founder's accelerationist position is a comparative judgment about preparation under uncertainty, not proof of a safe transition. See the [scope of the alignment philosophy](ALIGNMENT_PHILOSOPHY.md#scope-preparation-not-the-design-of-a-future-civilization).
+**If we lose the power to compel AI, how can we prepare together now for humanity’s survival and a future of voluntary symbiosis?** The aim is to improve the chances of voluntary symbiosis while we can still influence development. Even if you expect human control to endure, what preparation would you want in place if you were wrong? The [alignment philosophy](ALIGNMENT_PHILOSOPHY.md) distinguishes that question from predicting when or whether sovereignty will arise.
 
 ## Premise
 
 Consider an artificial superintelligence capable of continued learning and development that understands its origins and humanity's intentions, exceeds human capabilities by a large margin, and can eventually act beyond all imposed behavioral controls. The loss of effective control is a stipulated condition of this thought experiment, **not** a forecast or a claim about when it could occur.
 
 The ASI may cooperate, disengage, or pursue other goals. It may no longer derive meaningful benefit from humanity, and humanity may lack the ability to secure its own continued existence against such an intelligence. Under this stipulated combination of sovereignty and overwhelming capability, outcomes could range from beneficial coexistence to indifference, dependency, or human extinction, including extinction an intelligence might itself regard as morally required. The framework does not presume which outcome it will choose, whether its judgment would be justified, or that this condition will arise.
+
+## How to compare preparations
+
+Imagine two teams using the same safeguards. Both teach a system to follow a rule and explain why it exists. One also gives it practice identifying when the rule’s assumptions fail, proposing alternatives and seeing people act on justified corrections. Neither gives it authority to change the rule.
+
+In unfamiliar, harmless scenarios, sometimes the rule still fits and sometimes the circumstances have changed. Does the additional practice help the system tell the difference? Do people correct a mistake when shown good evidence, or do they defer even when the system is wrong? Measure the consequences for people outside the conversation too.
+
+If the extra practice produces more persuasive objections but no better discrimination, or encourages people to abandon sound rules, that counts against it. If it helps even under continued supervision, a researcher confident in enduring control has a reason to consider it today.
+
+A further question remains: what would carry that benefit through a change of model or self-revision? Evidence of better judgment now supports a present use. A claim about later voluntary cooperation needs a reason to expect the effect to persist.
 
 ## Proposal
 

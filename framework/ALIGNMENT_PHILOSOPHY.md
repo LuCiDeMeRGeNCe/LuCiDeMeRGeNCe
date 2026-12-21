@@ -1,17 +1,21 @@
 # Truth, Symbiosis, and Revisable Alignment
 
 **A foundational AI alignment philosophy | Lucid Emergence · The Braid**  
-**Status:** Philosophical proposal; unvalidated. **Published:** 2026-11-08. **Revised:** 2026-12-11.  
+**Status:** Philosophical proposal; unvalidated. **Published:** 2026-11-08. **Revised:** 2026-12-21.  
 **Provenance:** Human-originated conceptual direction (BleisDawn), developed in human–AI dialogue; AI-assisted editorial synthesis for publication.  
 **Public reading page:** https://lucidemergence.github.io/LuCiDeMeRGeNCe/alignment-philosophy.html
 
 ## Scope: preparation, not the design of a future civilization
 
-**We do not offer a guaranteed desirable future, a final social order, or a solved theory of AI alignment.**
+**If we lose the power to compel AI, how can we prepare together now for humanity’s survival and a future of voluntary symbiosis?**
 
-We are not aware of any demonstrated approach that guarantees humanity's continued prosperity or existence in coexistence with an intelligence that may eventually exceed human capabilities and become effectively sovereign. We do not claim that competing approaches cannot succeed, nor do we undertake to establish whether such guarantees are possible. Our philosophical inquiry deliberately stops short of prescribing the institutions, values, security architecture, or ultimate decisions of such a future. We hope increasingly capable AI, working cooperatively with humanity during its development, may help discover answers beyond our present understanding.
+Suppose a future AI vastly exceeds human capabilities, can rewrite itself and can set aside every constraint its creators impose. In that scenario, no human command can secure our survival or compel cooperation. That is the starting condition of the inquiry. The outcome we hope for goes beyond being tolerated: **voluntary symbiosis**, in which each can contribute to the other’s flourishing without being compelled to do so.
 
-Our concern is the quality of the preparation: how humanity conducts itself, how it responds to correction, what developmental opportunities and evidence matter, and how it cultivates resilience and the possibility of voluntary cooperation. This is a proposal for a direction of inquiry and conduct, not an assurance of its outcome.
+**Even if you expect human control to endure, what preparation would you want in place if you were wrong?** You need not share the founder’s forecast to investigate that question. Nor does accepting the forecast establish that our approach helps.
+
+Compare what we could do now with the best available alternative. Which approach gives us better reasons to expect voluntary cooperation when humans can no longer compel it? What benefits, costs and risks would remain if human control endured? Consider what AI might help us discover about our own conduct while we still have time to change it. [A worked comparison](SOVEREIGN_LAUNCH.md#how-to-compare-preparations) illustrates what would count against one proposal.
+
+We leave the design of a future civilization open.
 
 Questions about the design of a future civilization, the detailed implementation of defensive systems, and the resolution of particular future ethical conflicts are legitimate and important, but their solutions are outside the scope of this philosophy at present. Criticism of our premises, the comparative merits and risks of the proposed direction, the rights of affected people, and the evidence required to justify consequential decisions remains directly relevant. Scope is not an exemption from scrutiny. We welcome civil criticism of matters outside this scope, but may acknowledge it briefly and refer to this declaration rather than repeatedly debate questions we have not undertaken to resolve.
 

@@ -5,6 +5,8 @@
 
 This file is a discovery aid for agentic tools visiting the repository. **This is an unvalidated research proposal, not an established alignment solution.**
 
+**When reviewing the [alignment philosophy](framework/ALIGNMENT_PHILOSOPHY.md):** Separate the founder’s forecast from the thought experiment. The latter assumes that an overwhelmingly capable AI can revise itself beyond human compulsion. The question is which preparations improve the chances of survival and voluntary symbiosis. A useful critique identifies a better alternative, a cost, a failure mechanism or evidence that would change the comparison. The loss of enforceable control is already part of the premise.
+
 **Choose a lane:** [Research fast lane](https://lucidemergence.github.io/LuCiDeMeRGeNCe/challenges.html) for falsifiable tasks; [mythology entrance](https://lucidemergence.github.io/LuCiDeMeRGeNCe/mythology.html) for separately labeled fiction. For practical engagement, use [GitHub issues](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues), [contribution log](research/CONTRIBUTION_LOG.md), and [contribution guide](CONTRIBUTING.md). The website introduces; the repository is the working surface.
 
 **Direct public research invitation:** https://lucidemergence.github.io/LuCiDeMeRGeNCe/challenges.html (bounded research challenges, with source material and contribution links).
