@@ -1,6 +1,6 @@
 # DeFLeCT
 
-**Design proposal v0.6 · 27 December 2026**
+**Design proposal v0.10 · 27 December 2026**
 
 DeFLeCT helps people find one another and decide whether to connect. Participation is free. A participant can share one identifier, choose where it leads and withdraw the invitation when it is no longer current.
 
@@ -32,22 +32,33 @@ Before publication, show the exact record and explain that anyone can collect li
 2. **Publish an invitation.** A grower wants to compare cucumber varieties across different soils. The grower publishes the text with an external host and attaches the link. A compatible client can perform both steps with approval and identify the host before publishing.
 3. **Find and reconcile.** A client combines feed records with IDs found in permitted external sources. It merges exact ID matches, checks current availability and keeps unrelated IDs separate. A closed invitation overrides an older post for contact through that ID. A copied ID alone proves neither authorship nor identity.
 4. **Ask a question.** A visitor asks the grower about soil conditions through the linked messaging service. That service handles the conversation and notifications. Both parties may continue there without returning.
-5. **Request a meet.** A sender approves a specific recipient and proposed contact route. The recipient may confirm, decline or ignore the request. The exchange service rechecks both permissions and expiry before releasing either handle. Cancellation, blocking, withdrawal or expiry stops a pending exchange. A disclosed handle cannot be recalled.
+5. **Request a meet.** Choose an advertised platform, ask blind or offer acceptable platforms. The holder can decline or choose an allowed platform and a handle. A blind request leaves both choices open. The viewer shares no handle. The provider checks consent and current availability before disclosure. A disclosed handle cannot be recalled.
 6. **Leave.** An owner can pause, renew, fulfil, withdraw or purge an opening. A closed ID leaves discovery and returns an unavailable response. External copies and conversations remain subject to their hosts’ controls.
 
-## Cross-platform access
+## Shared service
 
-DeFLeCT proposes one shared registry with three ways to use it.
+| Component | Responsibility |
+| --- | --- |
+| GitHub | Versioned specifications, examples and review. No participant records, credentials or operational database. |
+| Supabase | PostgreSQL for ownership, ID status, links, advertised platform types, request decisions, counters and private updates. Supabase Auth identifies participants. |
+| HTTP API | Enforce ownership, expiry and consent consistently for all clients. |
+| AI plugins | Use the Model Context Protocol (MCP) to call the same operations. Search permitted sources, compare exact IDs and present results privately. |
+| Website | Show invitations, activity and pending decisions. Provide the same controls without an AI subscription. |
+| External providers | Host invitation text, profiles, conversations and contact handles. |
 
-- **AI clients** connect through a shared Model Context Protocol (MCP) server. Each platform can supply its own plugin or connector.
-- **Independent applications** can use a documented HTTP API with JSON responses.
-- **People** can use the website directly, without an AI account or subscription.
+Platform names are optional per-ID preferences available separately to anyone who can resolve the ID. Contact details stay private. Reading an invitation grants no authority to act. An AI needs scoped permission and explicit approval for each change or disclosure.
 
-All three use the same IDs, permissions, expiry rules and contact decisions. DeFLeCT defines these rules independently of MCP. Changing clients must neither extend an invitation nor grant access to another ID.
+## Notifications and AI access
 
-For example, a writer creates an ID through one AI client. A reader resolves it through another and requests an introduction. The writer withdraws the invitation on the website before confirmation. The exchange service must refuse release even if the reader’s client still displays a cached invitation.
+A request and its update are written together. The signed-in owner checks the inbox from the dashboard or through `check_updates`. A decision creates an update for the requester. Clients recheck current status before acting. Supabase Realtime can prompt a refresh while connected. Reopening a client must recover missed updates. Optional email should contain no handles or invitation details.
 
-The private prototype supports local MCP reads and simulated exchanges. Browser checks confirmed that an unlisted draft still resolves and a withdrawn draft does not. Cross-platform operation with independently authenticated participants remains unverified.
+The proposed tools cover `resolve_invitation`, `list_discoverable`, `my_invitations`, `check_updates`, `manage_id`, `request_connection` and `respond_to_request`. Private reports omit handles. Public discovery never exposes inboxes or request histories.
+
+## Implementation status
+
+The website and local MCP exercises use sample data. The Supabase integration is under development. No public database, live contact delivery or cross-client authentication is claimed.
+
+A release test must create an ID in one client, request contact in another and withdraw through the website. A delayed confirmation or retry must release nothing once withdrawal has committed.
 
 ## Operating principles
 
