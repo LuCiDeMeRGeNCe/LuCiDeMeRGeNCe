@@ -2,20 +2,17 @@
 
 **Is the invitation still open?**
 
-A résumé can stay online for years. The person who posted it may be looking for work for just six weeks.
+A résumé can stay online for years. The opening might last six weeks.
 
-DeFLeCT gives an invitation its own lifetime. Put one ID wherever you publish.
+Put one DeFLeCT ID beside your work. You choose when it opens, whether it appears in discovery and when it closes.
 
 > S17FT-GD093 DeFLeCT (ask your AI)
 
-Reuse one ID for a recurring invitation or give each opening its own. Anyone with an ID can check it. Listing is optional. A copied ID proves neither authorship nor identity.
+**DeFLeCT stores links. It never follows them.** You or your AI choose what to read. A copied ID proves neither authorship nor identity.
 
-**DeFLeCT stores links. It never follows them.** You or your AI choose what to explore. If you want to connect, use the contact service the person linked.
+Interested? Send links with a request. Either person can respond with links or offer selected contact details. Accept the offer, then continue on the chosen app.
 
-Pause to return later. Withdraw to close permanently. A saved contact link may still work until its owner disables it separately.
+[Work](EXAMPLES.md#work) · [Dating](EXAMPLES.md#dating) · [Collaboration](EXAMPLES.md#collaboration)  
+[Design and limits](DESIGN.md) · [Open review](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/13)
 
-[Find work](EXAMPLES.md#work) · [Meet someone](EXAMPLES.md#dating) · [Make something together](EXAMPLES.md#collaboration)
-
-[The nine fields](DESIGN.md#the-nine-fields) · [Where contact happens](DESIGN.md#contact) · [Open review](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/13)
-
-Free by design · Design baseline v0.15 · Private prototype
+Free by design · v0.19 · Private pilot · Fictional data only
