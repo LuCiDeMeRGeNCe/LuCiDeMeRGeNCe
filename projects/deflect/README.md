@@ -10,10 +10,12 @@ DeFLeCT gives an invitation its own lifetime. Put one ID wherever you publish.
 
 Anyone with the ID can check whether the invitation is open. List it for discovery if you like. Close it once, and every fresh lookup of that ID returns unavailable.
 
-**DeFLeCT stores links. It never follows them.** You or your AI can explore the sources, decide whether there’s a fit and ask to connect. Sharing a private handle takes separate permission.
+**DeFLeCT stores links. It never follows them.** You or your AI choose what to explore. If you want to connect, use the contact service the person linked.
+
+Closing the invitation stops future lookups. A saved contact link may still work until its owner disables it with that service.
 
 [Find work](EXAMPLES.md#work) · [Meet someone](EXAMPLES.md#dating) · [Make something together](EXAMPLES.md#collaboration)
 
-[The nine fields](DESIGN.md#the-nine-fields) · [How consent works](DESIGN.md#contact) · [Open review](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/13)
+[The nine fields](DESIGN.md#the-nine-fields) · [Where contact happens](DESIGN.md#contact) · [Open review](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/13)
 
-Free by design · Proposal v0.13 · Private prototype
+Free by design · Proposal v0.14 · Private prototype
