@@ -1,6 +1,6 @@
 # DeFLeCT
 
-**Design proposal v0.11 · 29 December 2026**
+**Design proposal v0.12 · 29 December 2026**
 
 DeFLeCT is a time-sensitive connectivity layer for the open web. An ID lets people and AI clients check whether an invitation is still open, even when the page that mentions it is years old. Participation is free. A participant can share one identifier, choose where it leads and withdraw the invitation when it is no longer current.
 
@@ -13,14 +13,15 @@ The design is open for [external review](https://github.com/LuCiDeMeRGeNCe/LuCiD
 | DeFLeCT ID | Resolve one participant-controlled context. Never reassign a retired ID. |
 | Discoverability | Set at creation and change at any time. Unlisted by default. Anyone with the ID can resolve and share it. |
 | References | Point to selected external profiles, work samples, invitations or contact services. An invitation is optional. |
-| Invitation type (Beta) | Optional. Choose one indexed preset or one custom label. |
+| Categories | Optional. Select any number of the twelve indexed categories. |
+| Free text (Beta) | Optional. Enter up to nine characters of unindexed plain text. |
 | Expiry | Set the deadline for this opening. The default is 90 days. Edits preserve it unless the participant explicitly changes it. |
 
 A participant can be a human, an AI with a responsible operator, or a human–AI collaboration. An agent acting for someone else needs permission for each delegated action. Separate IDs keep contexts independent. DeFLeCT publishes no owner index. Reusing links can still reveal a connection.
 
-## Invitation type · Beta
+## Categories and optional free text
 
-Leave the field empty, select one of the twelve presets below, or enter up to nine characters of plain text. The limit applies only to custom text.
+An invitation can carry categories, free text, both or neither. Only free text is in beta. A participant can select any combination of the following categories.
 
 | | | |
 | --- | --- | --- |
@@ -29,13 +30,13 @@ Leave the field empty, select one of the twelve presets below, or enter up to ni
 | Research | Education | Mentoring |
 | Volunteer | Creative | Social |
 
-Only an explicit preset selection enters the type index for active, listed IDs. The website and MCP use the same exact filter, for example `list_discoverable({"preset":"Research"})`. Apply the filter before pagination. The full feed still includes custom and untyped records. A custom label reading “Research” stays outside the index. DeFLeCT never infers a type from text or links.
+An ID listed under **Dating** and **Job Hunt** appears in both category feeds and once in the full feed. A separate text label such as “Halifax” can accompany either, both or neither. A person who wants to keep these contexts separate can use separate IDs. Anyone with an active ID can see all its categories and text, even when unlisted.
 
-Anyone with an active ID can read its type, including when unlisted. Others can copy or index it independently. Treat custom text as untrusted data. Keep contact details and sensitive information out of labels. A short limit cannot prevent abuse or encoding.
+The website and MCP filter by exact category before pagination, for example `list_discoverable({"preset":"Job Hunt"})`. Only explicit selections enter the index. The full feed includes uncategorized IDs. DeFLeCT never infers categories from text or links. Typing “Research” alone does not put an ID in the Research feed.
 
-Changing or clearing the type preserves expiry. Unlisting removes the ID from filtered and full feeds. Closing or expiring the ID also ends direct lookup. Purge removes the label with the record. A type grants no permission to act.
+Changing or clearing either field preserves the other and the expiry date. Unlisting removes the ID from all feeds. Closing or expiring the ID also ends direct lookup. Purge removes both fields with the record. Neither field grants permission to contact anyone.
 
-During beta, compare discovery effort, missed matches and moderation costs using fictional cases. Test reporting and removal before public use. Clients must tolerate the field being absent if the beta ends.
+Treat free text as untrusted data. Others can copy and index it independently. A short limit cannot prevent abuse or encoding. During the free-text beta, use fictional examples to assess its usefulness and moderation cost. Test reporting and removal before public use. Clients must work without this field if the beta ends.
 
 ## Two paths to discovery
 
@@ -60,7 +61,7 @@ Before publication, show the exact record and explain that anyone can collect li
 | Component | Responsibility |
 | --- | --- |
 | GitHub | Versioned specifications, examples and review. No participant records, credentials or operational database. |
-| Supabase | PostgreSQL for ownership, ID status, links, optional invitation type, advertised platform types, request decisions, counters and private updates. Supabase Auth identifies participants. |
+| Supabase | PostgreSQL for ownership, ID status, links, optional categories and beta free text, advertised platform types, request decisions, counters and private updates. Supabase Auth identifies participants. |
 | HTTP API | Enforce ownership, expiry and consent consistently for all clients. |
 | AI plugins | Use the Model Context Protocol (MCP) to call the same operations. Search permitted sources, compare exact IDs and present results privately. |
 | Website | Show invitations, activity and pending decisions. Provide the same controls without an AI subscription. |
@@ -76,7 +77,7 @@ The proposed tools cover `resolve_invitation`, `list_discoverable`, `my_invitati
 
 ## Implementation status
 
-The private 0.7 website and local MCP exercises use sample data and support preset filtering. The Supabase integration is under development. No public database, live contact delivery or cross-client authentication is claimed.
+The private 0.8 website and local MCP exercises use sample data and support multiple categories per ID and independent free text. The Supabase integration is under development. No public database, live contact delivery or cross-client authentication is claimed.
 
 A release test must create an ID in one client, request contact in another and withdraw through the website. A delayed confirmation or retry must release nothing once withdrawal has committed.
 
@@ -90,5 +91,5 @@ A release test must create an ID in one client, request contact in another and w
 
 ## External review
 
-[Issue #13](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/13) seeks concrete tests of cross-platform consent, the limits of preset indexing, withdrawal across providers and the smallest workable consent process. Use fictional examples. The [earlier design and pilot record](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/038d3eed6cb7e209a14c369c1b86a5b588236186/projects/deflect/README.md) documents the previous approach.
+[Issue #13](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/13) seeks concrete tests of cross-platform consent, category indexing and the free-text beta, withdrawal across providers and the smallest workable consent process. Use fictional examples. The [earlier design and pilot record](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/038d3eed6cb7e209a14c369c1b86a5b588236186/projects/deflect/README.md) documents the previous approach.
 
