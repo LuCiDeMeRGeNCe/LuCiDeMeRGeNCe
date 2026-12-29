@@ -8,6 +8,8 @@ Each example stands alone. The invitations are fictional. The linked sites suppl
 
 A recruiter finds the résumé through an old post. Their AI checks the ID before adding the writer to a shortlist. The writer accepts a job and withdraws the invitation. The résumé stays online. The next lookup returns unavailable. A recruiter who saved the contact link still has it. The writer disables the link at its source.
 
+**If the work recurs**, the writer can pause the same ID between contracts and renew it before expiry. When the writer resumes it, even an old résumé points to the current opening. A separate ID for a workshop can expire without affecting the résumé.
+
 ## Dating
 
 > I’d love to meet someone who still laughs at [Alice’s Adventures in Wonderland](https://www.gutenberg.org/ebooks/11).
