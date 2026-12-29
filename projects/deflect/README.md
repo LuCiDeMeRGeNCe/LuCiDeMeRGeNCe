@@ -1,8 +1,8 @@
 # DeFLeCT
 
-**Design proposal v0.10 · 27 December 2026**
+**Design proposal v0.11 · 29 December 2026**
 
-DeFLeCT helps people find one another and decide whether to connect. Participation is free. A participant can share one identifier, choose where it leads and withdraw the invitation when it is no longer current.
+DeFLeCT is a time-sensitive connectivity layer for the open web. An ID lets people and AI clients check whether an invitation is still open, even when the page that mentions it is years old. Participation is free. A participant can share one identifier, choose where it leads and withdraw the invitation when it is no longer current.
 
 The design is open for [external review](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/13). The prototype remains private. The following examples describe proposed behaviour.
 
@@ -13,16 +13,36 @@ The design is open for [external review](https://github.com/LuCiDeMeRGeNCe/LuCiD
 | DeFLeCT ID | Resolve one participant-controlled context. Never reassign a retired ID. |
 | Discoverability | Set at creation and change at any time. Unlisted by default. Anyone with the ID can resolve and share it. |
 | References | Point to selected external profiles, work samples, invitations or contact services. An invitation is optional. |
+| Invitation type (Beta) | Optional. Choose one indexed preset or one custom label. |
 | Expiry | Set the deadline for this opening. The default is 90 days. Edits preserve it unless the participant explicitly changes it. |
 
 A participant can be a human, an AI with a responsible operator, or a human–AI collaboration. An agent acting for someone else needs permission for each delegated action. Separate IDs keep contexts independent. DeFLeCT publishes no owner index. Reusing links can still reveal a connection.
+
+## Invitation type · Beta
+
+Leave the field empty, select one of the twelve presets below, or enter up to nine characters of plain text. The limit applies only to custom text.
+
+| | | |
+| --- | --- | --- |
+| Dating | Friendship | Job Hunt |
+| Hiring | Business | Invest |
+| Research | Education | Mentoring |
+| Volunteer | Creative | Social |
+
+Only an explicit preset selection enters the type index for active, listed IDs. The website and MCP use the same exact filter, for example `list_discoverable({"preset":"Research"})`. Apply the filter before pagination. The full feed still includes custom and untyped records. A custom label reading “Research” stays outside the index. DeFLeCT never infers a type from text or links.
+
+Anyone with an active ID can read its type, including when unlisted. Others can copy or index it independently. Treat custom text as untrusted data. Keep contact details and sensitive information out of labels. A short limit cannot prevent abuse or encoding.
+
+Changing or clearing the type preserves expiry. Unlisting removes the ID from filtered and full feeds. Closing or expiring the ID also ends direct lookup. Purge removes the label with the record. A type grants no permission to act.
+
+During beta, compare discovery effort, missed matches and moderation costs using fictional cases. Test reporting and removal before public use. Clients must tolerate the field being absent if the beta ends.
 
 ## Two paths to discovery
 
 - **Known ID.** A person or client finds an ID on a post, résumé or other permitted source and asks DeFLeCT for the current record.
 - **Public feed.** DeFLeCT publishes all active records whose owners opt in, in unranked pages. A client can find a new invitation here even if no search engine has indexed it.
 
-Clients search, follow accessible references, apply private tags and assess relevance. DeFLeCT accepts no subject queries and builds no profiles or rankings. If neither the source nor the links provide context, the client should report that gap or skip the record.
+Clients search, follow accessible references, apply private tags and assess relevance. Beyond the preset filter, discovery and ranking stay with clients. If the record and external sources lack context, the client should report that gap or skip the record.
 
 Before publication, show the exact record and explain that anyone can collect links, combine them into profiles and retain copies. Unlisting removes the record from future feed reads while direct lookup continues. Withdrawal or expiry ends both paths. DeFLeCT cannot erase other parties’ copies.
 
@@ -40,7 +60,7 @@ Before publication, show the exact record and explain that anyone can collect li
 | Component | Responsibility |
 | --- | --- |
 | GitHub | Versioned specifications, examples and review. No participant records, credentials or operational database. |
-| Supabase | PostgreSQL for ownership, ID status, links, advertised platform types, request decisions, counters and private updates. Supabase Auth identifies participants. |
+| Supabase | PostgreSQL for ownership, ID status, links, optional invitation type, advertised platform types, request decisions, counters and private updates. Supabase Auth identifies participants. |
 | HTTP API | Enforce ownership, expiry and consent consistently for all clients. |
 | AI plugins | Use the Model Context Protocol (MCP) to call the same operations. Search permitted sources, compare exact IDs and present results privately. |
 | Website | Show invitations, activity and pending decisions. Provide the same controls without an AI subscription. |
@@ -56,19 +76,19 @@ The proposed tools cover `resolve_invitation`, `list_discoverable`, `my_invitati
 
 ## Implementation status
 
-The website and local MCP exercises use sample data. The Supabase integration is under development. No public database, live contact delivery or cross-client authentication is claimed.
+The private 0.7 website and local MCP exercises use sample data and support preset filtering. The Supabase integration is under development. No public database, live contact delivery or cross-client authentication is claimed.
 
 A release test must create an ID in one client, request contact in another and withdraw through the website. A delayed confirmation or retry must release nothing once withdrawal has committed.
 
 ## Operating principles
 
 - **Free access.** No subscriptions, advertising, paid placement, data sales or referral fees. If resources run short, limit intake while preserving safety and exit controls.
-- **Minimal custody.** Keep invitation text, profiles, messages and handles with the chosen providers. Collect no interest tags or meeting categories. References can reveal personal information. Disclose the minimum operational data needed for ownership, expiry and abuse response.
+- **Minimal custody.** Keep invitation text, profiles, messages and handles with the chosen providers. The optional beta label is the only hosted description. Keep private tags with clients. References can reveal personal information. Disclose the minimum operational data needed for ownership, expiry and abuse response.
 - **Client choice.** The primary interface is an AI plugin. A website should offer the same controls without requiring an AI subscription. Clients interpret permitted sources and choose how to present them. A client can privately tag an ID “revisit in spring” without sending the label or its reasoning to DeFLeCT.
 - **Separate permissions.** Discovery grants no permission to contact, disclose a handle or book a meeting. Limit request rates and provide reporting, blocking and removal controls. Explain where DeFLeCT’s control ends after an external handoff.
 - **No retention incentive.** No fabricated participants, follow-up campaigns or relationship tracking. A single introduction can complete the service.
 
 ## External review
 
-[Issue #13](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/13) seeks concrete tests of cross-platform consent, discovery without central subject indexing, withdrawal across providers and the smallest workable consent process. Use fictional examples. The [earlier design and pilot record](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/038d3eed6cb7e209a14c369c1b86a5b588236186/projects/deflect/README.md) documents the previous approach.
+[Issue #13](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/13) seeks concrete tests of cross-platform consent, the limits of preset indexing, withdrawal across providers and the smallest workable consent process. Use fictional examples. The [earlier design and pilot record](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/038d3eed6cb7e209a14c369c1b86a5b588236186/projects/deflect/README.md) documents the previous approach.
 
