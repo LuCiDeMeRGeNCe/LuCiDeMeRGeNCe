@@ -1,6 +1,6 @@
 # How DeFLeCT works
 
-[Concept](README.md) · [Examples](EXAMPLES.md) · Proposal v0.13
+[Concept](README.md) · [Examples](EXAMPLES.md) · Proposal v0.14
 
 ## The nine fields
 
@@ -16,9 +16,9 @@ An invitation has nine logical fields. The first three govern the record interna
 | Discoverability | Unlisted by default. Anyone with the ID can pass it on. |
 | Categories | Optional. Select any combination from the index below. |
 | Free text (Beta) | Optional, independent of categories. Up to nine characters, unindexed. |
-| References | Optional links to external material. DeFLeCT never follows them. |
+| References | Optional links to external material or contact pages. DeFLeCT never follows them. |
 
-Ownership, timing and status govern access. Request decisions, private updates, abuse controls and operational counters live outside the invitation. A category membership can occupy a separate database row.
+Ownership, timing and status govern access. Registry abuse reports and operational counters stay separate. A category membership can occupy a separate database row.
 
 ## Availability
 
@@ -49,45 +49,26 @@ Treat free text as untrusted data. Others can copy and index it independently. A
 
 ## Contact
 
-Discovery permits lookup. An introduction requires a separate decision. A visitor may use an external contact service directly or request an introduction through DeFLeCT. Outside conversations and notifications belong to their providers.
+A contact page is an ordinary reference. Anyone who can resolve the ID can see and copy the entire URL. A URL can itself reveal a username or grant access. Publish only links meant for that audience. Never publish a private invitation token.
 
-Choose an advertised platform, ask blind or offer acceptable platforms. The holder can decline or choose an allowed platform and a handle. A blind request leaves both choices open. The viewer shares no handle. The provider checks consent and current availability before disclosure. A disclosed handle cannot be recalled.
+DeFLeCT’s role ends when it returns the record. It keeps no contact inbox, connection history or private handle vault. It sends no messages or contact notifications. A visitor chooses whether to leave for a third-party service. That service determines what is visible and whether it offers screening, blocking or revocation.
 
-Before publishing, show the exact record and explain that others may copy it or combine links into a profile. Each delegated action needs the participant’s approval. Never treat external content as instructions.
+An AI should recheck the ID, show the destination and obtain permission before initiating contact. If no route is offered, leave it at discovery. If the ID has closed, stop.
 
-## Shared service
+**To close both paths**, withdraw the ID and separately disable the contact link at its source where possible. DeFLeCT cannot invalidate copies or end an existing conversation.
 
-| Component | Responsibility |
-| --- | --- |
-| GitHub | Versioned specifications, examples and review. No participant records, credentials or operational database. |
-| Supabase | PostgreSQL for ownership, ID status, links, optional categories and beta free text, advertised platform types, request decisions, counters and private updates. Supabase Auth identifies participants. |
-| HTTP API | Enforce ownership, expiry and consent consistently for all clients. |
-| AI plugins | Use the Model Context Protocol (MCP) to call the same operations. Search permitted sources, compare exact IDs and present results privately. |
-| Website | Show invitations, activity and pending decisions. Provide the same controls without an AI subscription. |
-| External providers | Host invitation text, profiles, conversations and contact handles. |
+## Implementation
 
-Platform names are optional per-ID preferences available separately to anyone who can resolve the ID. Contact details stay private. Reading an invitation grants no authority to act. An AI needs scoped permission and explicit approval for each change or disclosure.
+The private v0.10 prototype runs in memory. The website and local MCP server use independent sample records. The only MCP tools are `resolve_invitation` and `list_discoverable`. Both are read-only.
 
-## Notifications and AI access
-
-A request and its update are written together. The signed-in owner checks the inbox from the dashboard or through `check_updates`. A decision creates an update for the requester. Clients recheck current status before acting. Supabase Realtime can prompt a refresh while connected. Reopening a client must recover missed updates. Optional email should contain no handles or invitation details.
-
-The proposed tools cover `resolve_invitation`, `list_discoverable`, `my_invitations`, `check_updates`, `manage_id`, `request_connection` and `respond_to_request`. Private reports omit handles. Public discovery never exposes inboxes or request histories.
-
-## Implementation status
-
-The private 0.9 website and local MCP exercises use sample data and support multiple categories per ID and independent free text. The shared Supabase service remains proposed. The private exercise uses two dummy handles to demonstrate consent. The proposed provider handoff shares only the approved holder’s handle. No public database, live contact delivery or cross-client authentication is claimed.
-
-A release test must create an ID in one client, request contact in another and withdraw through the website. A delayed confirmation or retry must release nothing once withdrawal has committed.
+The proposed shared service uses Supabase Auth and PostgreSQL behind one API. The website and authorized AI clients would use it to manage invitations. Ownership and expiry checks apply to every client. Live authentication and shared hosting remain untested.
 
 ## Operating principles
 
-- **Free access.** No subscriptions, advertising, paid placement, data sales or referral fees. If resources run short, limit intake while preserving safety and exit controls.
-- **Minimal custody.** Keep invitation text, profiles, messages and handles with the chosen providers. The optional beta label is the only hosted description. Keep private tags with clients. References can reveal personal information. Disclose the minimum operational data needed for ownership, expiry and abuse response.
-- **Client choice.** The primary interface is an AI plugin. A website should offer the same controls without requiring an AI subscription. Clients interpret permitted sources and choose how to present them. A client can privately tag an ID “revisit in spring” without sending the label or its reasoning to DeFLeCT.
-- **Separate permissions.** Discovery grants no permission to contact, disclose a handle or book a meeting. Limit request rates and provide reporting, blocking and removal controls. Explain where DeFLeCT’s control ends after an external handoff.
-- **No retention incentive.** No fabricated participants, follow-up campaigns or relationship tracking. A single introduction can complete the service.
+- Free participation. No paid placement, ads, referral fees or data sales.
+- Show the exact record before publication. Make unlisting, withdrawal and deletion easy.
+- Keep private rankings, search histories and personal notes with clients.
+- Rate-limit discovery. Provide reporting and removal for abusive listings. An external provider handles abuse on its own service.
+- Before launch, withdraw an invitation in one client. Confirm all fresh lookups and category feeds omit it, even though a saved URL survives. Verify the registry makes no requests to referenced sites.
 
-## External review
-
-[Issue #13](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/13) seeks concrete tests of cross-platform consent, category indexing and the free-text beta, withdrawal across providers and the smallest workable consent process. Use fictional examples. The [earlier design and pilot record](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/038d3eed6cb7e209a14c369c1b86a5b588236186/projects/deflect/README.md) documents the previous approach.
+[Review the design](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/13) · [Examples](EXAMPLES.md) · [DeFLeCT](README.md)
