@@ -1,6 +1,6 @@
 # How DeFLeCT works
 
-[Concept](README.md) · [Examples](EXAMPLES.md) · Proposal v0.14
+[Concept](README.md) · [Examples](EXAMPLES.md) · Design baseline v0.15
 
 ## The nine fields
 
@@ -22,7 +22,19 @@ Ownership, timing and status govern access. Registry abuse reports and operation
 
 ## Availability
 
-An opening is available from its effective date up to, but excluding, its expiry, while active. A direct lookup returns the current record or “Unavailable”. The unranked feed includes only available IDs whose owners opted in. Unlisting preserves direct lookup. Pausing stops both paths until resumed. Fulfilment, withdrawal and expiry close both paths. Purge removes the record.
+One ID can stay with a portfolio for years. Separate IDs let overlapping invitations close independently. Keep each ID tied to its original purpose so old copies remain meaningful.
+
+| State | Direct lookup | Unranked feed | Can reopen? |
+| --- | --- | --- | --- |
+| Active, unlisted | Available | Absent | Already open |
+| Active, listed | Available | Present | Already open |
+| Paused | Unavailable | Absent | Resume before expiry |
+| Fulfilled, withdrawn or expired | Unavailable | Absent | No |
+| Purged | Unavailable | Absent | No |
+
+Availability starts at the effective time and ends at the expiry instant. Pause preserves the listing choice and the clock keeps running. Explicit renewal extends an active or paused invitation without changing its state. Purge removes the record. Retired IDs are never reissued.
+
+After a withdrawal commits, all fresh reads must reflect it. A client must recheck before acting. A failed check means status is unknown. Never substitute a cached result.
 
 DeFLeCT checks link syntax locally. It does no fetching, crawling, preview generation or content analysis. A person or an authorized client decides which references to open. A copied ID proves neither authorship nor identity. Recheck availability before acting. Closing an ID cannot erase outside copies or recall a disclosed handle.
 
@@ -57,9 +69,17 @@ An AI should recheck the ID, show the destination and obtain permission before i
 
 **To close both paths**, withdraw the ID and separately disable the contact link at its source where possible. DeFLeCT cannot invalidate copies or end an existing conversation.
 
+## Pilot checks
+
+Compare direct lookup, the full opt-in feed and filtered feeds using the same fictional invitations. Include an opening with no externally indexed page. Count useful finds, missed matches and irrelevant results. Repeat with beta text hidden. Use voluntary feedback and aggregate counts, without tracking individual contacts.
+
+Before public testing, verify rate limits, reporting, removal and deletion. Test the free-text field separately for abuse. Disable it if it adds little value or cannot be moderated. Category discovery and direct lookup must work without it.
+
 ## Implementation
 
-The private v0.10 prototype runs in memory. The website and local MCP server use independent sample records. The only MCP tools are `resolve_invitation` and `list_discoverable`. Both are read-only.
+The private v0.11 prototype runs in memory. The website and local MCP server use independent sample records. The only MCP tools are `resolve_invitation` and `list_discoverable`. Both are read-only.
+
+A local test connected HTTP and MCP clients to one in-memory registry. After withdrawal, all 40 fresh direct reads returned unavailable. The full feed and tested category feeds excluded the ID. A previously copied URL remained intact. This test does not cover a hosted database, browser caches or production load.
 
 The proposed shared service uses Supabase Auth and PostgreSQL behind one API. The website and authorized AI clients would use it to manage invitations. Ownership and expiry checks apply to every client. Live authentication and shared hosting remain untested.
 
