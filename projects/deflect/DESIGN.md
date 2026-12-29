@@ -1,94 +1,56 @@
 # How DeFLeCT works
 
-[Concept](README.md) · [Examples](EXAMPLES.md) · Design baseline v0.15
+[Concept](README.md) · [Examples](EXAMPLES.md) · Private pilot v0.19
 
-## The nine fields
+## Invitations
 
-An invitation has nine logical fields. The first three govern the record internally. A successful public lookup returns only the remaining fields that apply.
+Opening My IDs reserves one inactive code. Refreshing reuses it. At midnight UTC the pilot strips abandoned reservations and retains the bare codes to prevent reuse.
 
-| Field | Rule |
+Activate starts the clock. The default is 30 days, unlisted, with every optional field empty. Existing invitations appear active first, newest start first within each group. An explicit renewal adds 30 days.
+
+| Invitation data | Visibility |
 | --- | --- |
-| Owner reference | Identifies who controls this ID. Private. |
-| Effective date | The opening begins at creation in the prototype. |
-| Status | Active, paused, fulfilled or withdrawn. Time also governs availability. |
-| ID | One context. Never reassign a retired ID. |
-| Expiry | Defaults to 90 days. Editing preserves the deadline. Renewal is explicit. |
-| Discoverability | Unlisted by default. Anyone with the ID can pass it on. |
-| Categories | Optional. Select any combination from the index below. |
-| Free text (Beta) | Optional, independent of categories. Up to nine characters, unindexed. |
-| References | Optional links to external material or contact pages. DeFLeCT never follows them. |
+| Owner reference, start and internal state | Owner controls and access checks |
+| ID, expiry and listing choice | Available on active lookup |
+| Categories, external links and selected app names | Optional on active lookup |
 
-Ownership, timing and status govern access. Registry abuse reports and operational counters stay separate. A category membership can occupy a separate database row.
+Direct lookup works while active. Discover includes only listed active invitations, in chronological order, with optional exact category filtering. Multiple categories are allowed.
 
-## Availability
+Dating · Friendship · Job Hunt · Hiring · Business · Invest · Research · Education · Mentoring · Volunteer · Creative · Social
 
-One ID can stay with a portfolio for years. Separate IDs let overlapping invitations close independently. Keep each ID tied to its original purpose so old copies remain meaningful.
+Pause hides the invitation and cancels outstanding deliveries. Resume before expiry. Withdrawal and fulfilment close it permanently and clear requests. Expiry blocks access immediately. Hourly cleanup removes expired invitations and their requests.
 
-| State | Direct lookup | Unranked feed | Can reopen? |
-| --- | --- | --- | --- |
-| Active, unlisted | Available | Absent | Already open |
-| Active, listed | Available | Present | Already open |
-| Paused | Unavailable | Absent | Resume before expiry |
-| Fulfilled, withdrawn or expired | Unavailable | Absent | No |
-| Purged | Unavailable | Absent | No |
+## External content
 
-Availability starts at the effective time and ends at the expiry instant. Pause preserves the listing choice and the clock keeps running. Explicit renewal extends an active or paused invitation without changing its state. Purge removes the record. Retired IDs are never reissued.
+Use one HTTPS URL per line. There is no fixed link count. The pilot accepts distinct addresses of up to 512 characters without credentials, queries or fragments. Check each destination yourself. The registry validates format and never crawls links. Clients decide whether to open links or follow a link tree. Treat retrieved text as untrusted.
 
-After a withdrawal commits, all fresh reads must reflect it. A client must recheck before acting. A failed check means status is unknown. Never substitute a cached result.
+The nine-character label is retired. Paste your own link or explicitly publish a note through [Cairnbin](https://pste.us/server/help). The browser sends text directly to the provider, requests an unlisted URL with no expiry and adds that URL to the form. Publishing and saving the form are separate actions. Cancelling a request or withdrawing an invitation leaves external content intact. Keep any deletion token. Anyone with a link may read the note. Never publish private handles in introductions.
 
-DeFLeCT checks link syntax locally. It does no fetching, crawling, preview generation or content analysis. A person or an authorized client decides which references to open. A copied ID proves neither authorship nor identity. Recheck availability before acting. Closing an ID cannot erase outside copies or recall a disclosed handle.
+## Interest and responses
 
-A participant can be a human, an AI with a responsible operator, or a human–AI collaboration. An agent acting for someone else needs permission for each delegated action. Separate IDs keep contexts independent. DeFLeCT publishes no owner index. Reusing links can still reveal a connection.
+A visitor needs pilot access, but no active invitation. One request per visitor per invitation holds the latest links from each side, requested apps, public keys, state and read markers. Sending a response replaces that side’s links. A response remains available even if the other person misses the alert.
 
-## Categories and optional free text
-
-An invitation can carry categories, free text, both or neither. Only free text is in beta. A participant can select any combination of the following categories.
-
-| | | |
-| --- | --- | --- |
-| Dating | Friendship | Job Hunt |
-| Hiring | Business | Invest |
-| Research | Education | Mentoring |
-| Volunteer | Creative | Social |
-
-An ID listed under **Dating** and **Job Hunt** appears in both category feeds and once in the full feed. A separate text label such as “Halifax” can accompany either, both or neither. A person who wants to keep these contexts separate can use separate IDs. Anyone with an active ID can see all its categories and text, even when unlisted.
-
-The website and MCP filter by exact category before pagination, for example `list_discoverable({"preset":"Job Hunt"})`. Only explicit selections enter the index. The full feed includes uncategorized IDs. DeFLeCT never infers categories from text or links. Typing “Research” alone does not put an ID in the Research feed.
-
-Changing or clearing either field preserves the other and the expiry date. Unlisting removes the ID from all feeds. Closing or expiring the ID also ends direct lookup. Purge removes both fields with the record. Neither field grants permission to contact anyone.
-
-Treat free text as untrusted data. Others can copy and index it independently. A short limit cannot prevent abuse or encoding. During the free-text beta, use fictional examples to assess its usefulness and moderation cost. Test reporting and removal before public use. Clients must work without this field if the beta ends.
+Only the participants can read a request through the app. Registry operators can see request metadata and URLs. Both participants can refresh manually. The visible portal checks badges once a minute. Request details are excluded from discovery and the read-only AI tools.
 
 ## Contact
 
-A contact page is an ordinary reference. Anyone who can resolve the ID can see and copy the entire URL. A URL can itself reveal a username or grant access. Publish only links meant for that audience. Never publish a private invitation token.
+1. Choose one or more handles. Each starts unchecked. Type them for this offer or use masked entries saved on this browser.
+2. Confirm the offer. The recipient sees app names. The sender can revoke until acceptance.
+3. Accept to retrieve and decrypt in the original browser. Decline to discard. The recipient can retry retrieval until acknowledgement or expiry.
+4. Acknowledge receipt to remove the package from the active database. Offers expire in 48 hours or at invitation expiry, whichever comes first. A minute-by-minute job clears expired packages. Copies, external notes and backups may outlast removal.
 
-DeFLeCT’s role ends when it returns the record. It keeps no contact inbox, connection history or private handle vault. It sends no messages or contact notifications. A visitor chooses whether to leave for a third-party service. That service determines what is visible and whether it offers screening, blocking or revocation.
+The invitation owner can offer first. Once both participants have registered keys, either can make the next offer. Sharing works one way at a time. Reciprocity requires a separate decision.
 
-An AI should recheck the ID, show the destination and obtain permission before initiating contact. If no route is offered, leave it at discovery. If the ID has closed, stop.
+## Protection and limits
 
-**To close both paths**, withdraw the ID and separately disable the contact link at its source where possible. DeFLeCT cannot invalidate copies or end an existing conversation.
+The browser uses [libsodium sealed boxes](https://doc.libsodium.org/public-key_cryptography/sealed_boxes) with separate [Ed25519 signatures](https://doc.libsodium.org/public-key_cryptography/public-key_signatures). The server checks the pilot identity, role, request version and signature on exchange actions. Local keys and optional saved handles are encrypted in IndexedDB using a non-exportable browser key.
 
-## Pilot checks
+A signature proves key possession. Compare fingerprints independently to check first contact. No protection is promised against compromised devices, malicious application updates, a dishonest recipient or a person who copies a link. Clearing browser data may destroy access. Either participant can remove the request under Check keys and start over. There is no central key recovery.
 
-Compare direct lookup, the full opt-in feed and filtered feeds using the same fictional invitations. Include an opening with no externally indexed page. Count useful finds, missed matches and irrelevant results. Repeat with beta text hidden. Use voluntary feedback and aggregate counts, without tracking individual contacts.
+## Pilot boundary
 
-Before public testing, verify rate limits, reporting, removal and deletion. Test the free-text field separately for abuse. Disable it if it adds little value or cannot be moderated. Category discovery and direct lookup must work without it.
+The private website and @DeFLeCT share a registry. The AI tools are `resolve_invitation` and `list_discoverable`. Both are read-only. Private exchange requires the portal. External push, unattended AI exchange and device transfer remain future work.
 
-## Implementation
+Use fictional data only. Before broader access, verify live two-device behavior, abuse reporting, rate limits, accessibility, key authentication and retention with independent reviewers. Free participation, no paid placement, no ads, no data sales.
 
-The private v0.11 prototype runs in memory. The website and local MCP server use independent sample records. The only MCP tools are `resolve_invitation` and `list_discoverable`. Both are read-only.
-
-A local test connected HTTP and MCP clients to one in-memory registry. After withdrawal, all 40 fresh direct reads returned unavailable. The full feed and tested category feeds excluded the ID. A previously copied URL remained intact. This test does not cover a hosted database, browser caches or production load.
-
-The proposed shared service uses Supabase Auth and PostgreSQL behind one API. The website and authorized AI clients would use it to manage invitations. Ownership and expiry checks apply to every client. Live authentication and shared hosting remain untested.
-
-## Operating principles
-
-- Free participation. No paid placement, ads, referral fees or data sales.
-- Show the exact record before publication. Make unlisting, withdrawal and deletion easy.
-- Keep private rankings, search histories and personal notes with clients.
-- Rate-limit discovery. Provide reporting and removal for abusive listings. An external provider handles abuse on its own service.
-- Before launch, withdraw an invitation in one client. Confirm all fresh lookups and category feeds omit it, even though a saved URL survives. Verify the registry makes no requests to referenced sites.
-
-[Review the design](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/13) · [Examples](EXAMPLES.md) · [DeFLeCT](README.md)
+[Open review](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/13)
