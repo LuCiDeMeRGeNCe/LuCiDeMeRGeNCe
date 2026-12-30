@@ -1,18 +1,17 @@
 # DeFLeCT
 
-**Is the invitation still open?**
+**Let’s meet.**
 
-A résumé can stay online for years. The opening might last six weeks.
-
-Put one DeFLeCT ID beside your work. You choose when it opens, whether it appears in discovery and when it closes.
+A time-sensitive invitation to connect, wherever you find it.
 
 > S17FT-GD093 DeFLeCT (ask your AI)
 
-**The registry stores links. It never follows them.** Your browser can show Cairnbin notes inline. You can turn previews off. A copied ID proves neither authorship nor identity.
+Put an ID beside your work, profile or post. People and their AI can check whether your invitation is still open and find the links you choose to share.
 
-Interested? Send links with a request. Either person can respond with links or offer selected contact details. Accept the offer, then continue on the chosen app.
+Want to hear from someone? Include a way to reach you on a linked page. Treat any published handle as public. A separate account lets you screen introductions before sharing personal details.
 
-[Work](EXAMPLES.md#work) · [Dating](EXAMPLES.md#dating) · [Collaboration](EXAMPLES.md#collaboration)  
-[Design and limits](DESIGN.md) · [Progress and recovery tests](REVIEW.md) · [Open review](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/13)
+**DeFLeCT stores links. It never follows them.** A copied ID proves neither authorship nor identity.
 
-Free by design · v0.37 · Private pilot · Fictional data only
+[Examples](EXAMPLES.md) · [Design](DESIGN.md) · [Pilot results](REVIEW.md) · [Open review](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/13)
+
+1.0 · Private pilot · Fictional data only · Free by design
