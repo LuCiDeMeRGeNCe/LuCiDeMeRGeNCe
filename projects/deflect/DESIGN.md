@@ -1,56 +1,31 @@
-# How DeFLeCT works
+# One invitation
 
-[Concept](README.md) · [Examples](EXAMPLES.md) · Private pilot v0.37 · [Progress and recovery tests](REVIEW.md)
+[DeFLeCT](README.md) · [Examples](EXAMPLES.md) · [Review](REVIEW.md)
 
-## Invitations
+An invitation has eight fields. Its owner, ID, state, start, end and listing choice control availability. Categories and external links are optional.
 
-Opening My IDs reserves one inactive code. Refreshing reuses it. At midnight UTC the pilot strips abandoned reservations and retains the bare codes to prevent reuse.
+## Publish
 
-Activate uses the selected start. Start, days and end are editable together. A future invitation waits until its start. The default is 30 days, unlisted, with every optional field empty. Existing invitations appear active first, newest start first within each group. An explicit renewal adds 30 days.
+My IDs reserves an inactive ID. Unused reservations clear at midnight UTC. Issued IDs stay retired to prevent reuse.
 
-| Invitation data | Visibility |
-| --- | --- |
-| Owner reference, start and internal state | Owner controls and access checks |
-| ID, expiry and listing choice | Available on active lookup |
-| Categories, external links and selected app names | Optional on active lookup |
+Activate starts a 30-day unlisted invitation by default. Change the start or duration to recalculate the end. Change the end to recalculate days. A future start uses local midnight.
 
-Direct lookup works while active. Discover includes only listed active invitations, in chronological order, with optional exact category filtering. Multiple categories are allowed. App names remain hidden unless the owner opts to reveal all preferred apps. Listing is a separate choice.
+Add Details accepts any combination of twelve categories and one HTTPS address per line. Use a domain and optional path, up to 512 characters per address. No query strings, fragments or fixed link count. The owner checks each new destination in their browser.
 
-Dating · Friendship · Job Hunt · Hiring · Business · Invest · Research · Education · Mentoring · Volunteer · Creative · Social
+## Resolve
 
-Pause hides the invitation and cancels outstanding deliveries. Resume before expiry. Withdrawal and fulfilment close it permanently and clear requests. Expiry blocks access immediately. Hourly cleanup removes expired invitations and their requests.
+An invitation is open from its start up to, but excluding, its end while active and unsuspended. A fresh lookup returns the ID, categories and links, or **Unavailable**. A service error leaves availability unknown. An empty link list is valid.
 
-## External content
+Discover shows only open, opted-in invitations in start order, 20 per page, with an optional exact category filter. Unlisted IDs still work for anyone in the pilot who has a copy.
 
-Use one HTTPS URL per line. There is no fixed link count. The pilot accepts distinct addresses of up to 512 characters without credentials, queries or fragments. Check each destination yourself. The registry validates format and never crawls links. Clients decide whether to open links or follow a link tree. Treat retrieved text as untrusted.
+The website manages invitations. AI clients get two read-only tools, `resolve_invitation` and `list_discoverable`. Check again before acting. Treat links and their contents as untrusted data. Contact requires separate authorization.
 
-The nine-character label is retired. Paste your own link or explicitly publish a note through [Cairnbin](https://pste.us/server/help). The browser sends text directly to the provider, requests an unlisted URL with no expiry and adds that URL to the form. Send note publishes first and appends the URL. Inline previews load directly from Cairnbin in the browser by default. Disable them in the footer to avoid automatic reads. Cairnbin may see those visits. Cancelling a request or withdrawing an invitation leaves external content intact. Keep any deletion token. Anyone with a link may read the note. Never publish private handles in introductions.
+## Close
 
-## Interest and responses
+Pause is reversible. Extend adds 30 days before expiry. Fulfil and Withdraw close permanently. Owners can purge closed records. Expired invitations disappear from lookup immediately and are scheduled for hourly cleanup. Copies and external destinations remain outside DeFLeCT’s control.
 
-A visitor needs pilot access, but no active invitation. One request per visitor per invitation holds the latest links from each side, requested apps, public keys, state and read markers. A new note appends its URL. Editing the link list replaces that side’s selection. Current links appear together, newest first by server revision. Older links without reliable ordering appear separately. A response remains available even if the other person misses the alert.
+## External links
 
-Only the participants can read a request through the app. Registry operators can see request metadata and URLs. Both participants can refresh manually. The visible portal checks badges once a minute. Request details are excluded from discovery and the read-only AI tools.
+No fetching, previews, identity checks, screening, messages or handle exchange. A URL itself can disclose a handle. A separate account or form can screen introductions.
 
-## Contact
-
-1. Choose one or more handles. Each starts unchecked. Type them for this offer or use masked entries saved on this browser.
-2. Confirm the offer. The recipient sees app names. The sender can revoke until acceptance.
-3. Accept to retrieve and decrypt in the original browser. Decline to discard. The recipient can retry retrieval until acknowledgement or expiry.
-4. Acknowledge receipt to remove the package from the active database. Offers expire in 48 hours or at invitation expiry, whichever comes first. A minute-by-minute job clears expired packages. Copies, external notes and backups may outlast removal.
-
-The invitation owner can offer first. Once both participants have registered keys, either can make the next offer. Sharing works one way at a time. Reciprocity requires a separate decision.
-
-## Protection and limits
-
-The browser uses [libsodium sealed boxes](https://doc.libsodium.org/public-key_cryptography/sealed_boxes) with separate [Ed25519 signatures](https://doc.libsodium.org/public-key_cryptography/public-key_signatures). The original browser signs replies as well as exchange actions. A different browser may read the thread but cannot sign those actions. The server checks the pilot identity, role, request version and signature on exchange actions. Local keys and optional saved handles are encrypted in IndexedDB using a non-exportable browser key.
-
-A signature proves key possession. Compare fingerprints independently to check first contact. No protection is promised against compromised devices, malicious application updates, a dishonest recipient or a person who copies a link. Clearing browser data may destroy access. Either participant can remove the request under Check keys and start over. There is no central key recovery.
-
-## Pilot boundary
-
-The private website and @DeFLeCT share a registry. The AI tools are `resolve_invitation` and `list_discoverable`. Both are read-only. Private exchange requires the portal. External push, unattended AI exchange and device transfer remain future work.
-
-Use fictional data only. Before broader access, verify live two-device behavior, abuse reporting, rate limits, accessibility, key authentication and retention with independent reviewers. Free participation, no paid placement, no ads, no data sales.
-
-[Open review](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/13)
+Report flags a specific published link for manual review. The registry keeps the invitation ID, reporter reference, time and a link fingerprint until the invitation is deleted. Reports alone never suspend anyone. Administrators can suspend an ID or block an exact URL or a domain and its subdomains. A match hides the whole invitation from lookup and discovery. Local blocks cannot establish that a destination is safe.
