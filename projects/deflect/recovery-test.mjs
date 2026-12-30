@@ -1,3 +1,4 @@
+// HISTORICAL ONLY · Retired before DeFLeCT 1.0. See REVIEW.md.
 // DeFLeCT recovery experiment. Fictional data only. No network or persistent storage.
 // Node 24, in a scratch folder with libsodium-wrappers@0.8.2 installed.
 // Run node recovery-test.mjs
