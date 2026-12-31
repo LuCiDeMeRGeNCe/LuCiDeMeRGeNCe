@@ -1,4 +1,4 @@
-# DeFLeCT 1.2.0-rc.1 · Private pilot
+# DeFLeCT 1.2.0-rc.2 · Private pilot
 
 [Concept](README.md) · [Design](DESIGN.md) · [Examples](EXAMPLES.md)
 
@@ -29,9 +29,13 @@ The website API and AI tools ran against the same PostgreSQL test database with 
 - AI link changes, stale revisions after web edits, repeated renewal and rejection of premature purge.
 - All 16 guide entries retrieved through the packaged worker.
 
+## [Twelve-person exercise](UNIVERSE.md)
+
+The scripted encounters now run with the regression suite. This candidate bounds slow note publication, rejects malformed provider IDs, protects in-progress form inputs during publishing and keeps the edit label accurate when listing changes. The discovery tool now describes how to handle conversational searches.
+
 ## Before wider release
 
-Verify newly advertised tools through a refreshed ChatGPT connection and repeat the owner and visitor flow on separate live accounts. The local suite substitutes the identity gateway. It does not publish to external sites.
+Repeat the owner and visitor flow on separate live accounts. The local suite substitutes the identity gateway. It does not publish to external sites.
 
 
 Test the simplified interface on phones, measure whether Discover helps, exercise report review and rate limits under load, and review retention of legacy pilot data. The local blocklist has no external threat feed. No link carries a safety guarantee.
