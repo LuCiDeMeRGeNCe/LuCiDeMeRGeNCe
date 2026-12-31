@@ -1,4 +1,4 @@
-# DeFLeCT 1.1 · Private pilot
+# DeFLeCT 1.2.0-rc.1 · Private pilot
 
 [Concept](README.md) · [Design](DESIGN.md) · [Examples](EXAMPLES.md)
 
@@ -10,11 +10,11 @@ The earlier iPhone experiment recovered a fictional Signal offer in Chrome after
 
 ## 31 December 2026
 
-AI clients can prepare and activate invitations. The web form offers one-way Cairnbin publishing and optional inline viewing in Beta. Contact stays external.
+The candidate exposes 15 tools for managing and finding invitations, reporting links and reading 16 [recipes](PLAYBOOK.md). It adds no invitation fields or tables. The web form offers one-way Cairnbin publishing and optional inline viewing in Beta. Contact stays external.
 
 ## Tested locally
 
-The website API and read-only AI tools ran against the same PostgreSQL test database with separate test accounts.
+The website API and AI tools ran against the same PostgreSQL test database with separate test accounts.
 
 - A three-profile AI draft, approval flags, activation, duplicate retry, discovery and withdrawal.
 - Cairnbin publication with a simulated provider response.
@@ -25,6 +25,13 @@ The website API and read-only AI tools ran against the same PostgreSQL test data
 - Duplicate reports, blocked URLs, domains and suspended IDs.
 - Retired exchange, device and recovery routes rejected.
 
+- Ordered batches including blocked and unknown IDs, exact any/all filters and time boundaries.
+- AI link changes, stale revisions after web edits, repeated renewal and rejection of premature purge.
+- All 16 guide entries retrieved through the packaged worker.
+
 ## Before wider release
+
+Verify newly advertised tools through a refreshed ChatGPT connection and repeat the owner and visitor flow on separate live accounts. The local suite substitutes the identity gateway. It does not publish to external sites.
+
 
 Test the simplified interface on phones, measure whether Discover helps, exercise report review and rate limits under load, and review retention of legacy pilot data. The local blocklist has no external threat feed. No link carries a safety guarantee.
