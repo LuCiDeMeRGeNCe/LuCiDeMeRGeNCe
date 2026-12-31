@@ -2,6 +2,12 @@
 
 [DeFLeCT](README.md) · [Design](DESIGN.md)
 
+## Three profiles, one invitation
+
+“Gather my dating, photography and job-search profiles. Show me what a visitor could open. List them together for 30 days.”
+
+My AI finds two public pages and one members-only link. It asks whether I want all three audiences to see the same links. I approve. It activates a single ID and gives me the line to share. The members-only page still requires sign-in.
+
 ## Work
 
 I put the same ID on three of my twelve résumés. A recruiter finds an old copy. My invitation is open for six weeks and points to my portfolio and a [booking page](https://calendly.com/). When I withdraw, the next lookup says **Unavailable**.
