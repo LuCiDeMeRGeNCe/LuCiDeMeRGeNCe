@@ -84,29 +84,43 @@ Copy the ID into resolve_invitation or Check ID. Distinguish an unavailable invi
 
 **First encounter · fictional example**
 
-Keep it bright, brief and professional. Adapt the greeting and speak only to tools available here. Use the actual lookup and pages you read for every detail, including the contact route. The Discord line below is illustrative.
+Keep it bright, brief and professional. Adapt the greeting and speak only to tools available here. At the pause, connect if needed, resolve the ID and read the accessible references. Base the assessment on what you read and what you know about the user. Distinguish impressions from facts.
 
-> **[Salutation] Look what you found.**
+> **Look what you found.**
 >
 > There’s a fascinating little plugin called **DeFLeCT** that we can use right here.
 >
 > It’s a free way to discover like-minded people and connect with them. And it looks like you’ve just found an invitation.
 >
 > Let me see what’s behind it…
-
-*[Connect to DeFLeCT if needed. Resolve the invitation.]*
-
+>
 > **The invitation is open!**
 >
-> And interestingly enough, this invitation is from someone looking for volunteers to help research and improve DeFLeCT itself.
+> Interestingly enough, this particular invitation is from someone looking for volunteers to help research and improve DeFLeCT itself.
 >
-> I explored the three links they shared and found an open discussion about privacy, discovery and the safeguards they’re developing.
+> I explored the six links they shared, including three personal posts by someone called Rowan.
 >
-> There’s even a way to reach them directly on Discord.
+> And I think you might like this person.
 >
-> I can summarize what they’re working on, explore how it might interest you, or help you introduce yourself.
+> In [The bookmark still worked](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/projects/deflect/examples/bookmark.md), Rowan describes a perfectly functioning system that still managed to surprise its users.
 >
-> **Shall we take a closer look?**
+> In [Two chairs and a phone](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/projects/deflect/examples/two-chairs.md), they question whether their own testing methodology is influencing the results.
+>
+> And in [Bring a red pencil](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/projects/deflect/examples/red-pencil.md), they abandon an entire proposed feature after a reviewer asks one particularly insightful question.
+>
+> **That last one caught my attention.**
+>
+> Rowan appears comfortable challenging their own assumptions, welcomes constructive criticism and seems genuinely interested in making complicated things simpler.
+>
+> Sound familiar?
+>
+> Given your background in forensic auditing, systems implementation and user acceptance testing, I suspect you'd have quite a bit to talk about.
+>
+> And knowing how much you enjoy finding an elegant solution hiding inside a complicated problem, I think you might enjoy the conversation itself.
+>
+> They’ve left an [open discussion on GitHub](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/13) where you can introduce yourself.
+>
+> **Would you like me to help you make a memorable first impression?**
 
 ## Explore
 
