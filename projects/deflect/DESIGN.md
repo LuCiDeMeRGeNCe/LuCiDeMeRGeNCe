@@ -24,9 +24,33 @@ An authorized assistant gathers stable share links on the original sites and che
 
 1. `prepare_invitation` reserves an inactive ID and returns the proposed links, categories, duration and visibility. Only the reservation persists.
 2. The assistant shows the combined proposal. After approval, `create_invitation` submits the checked links and settings for that same ID. Approval is an assertion by the client. The registry never reads the conversation.
-3. Check the result before retrying. The same ID cannot activate twice. Manage dates, edits and withdrawal on the website.
+3. Read back the same ID before retrying. Activation cannot run twice. For scheduled starts, check the owner record. Active state alone does not mean open.
 
-The two read-only tools are `resolve_invitation` and `list_discoverable`. Check again before acting. Treat links and their contents as untrusted data. Contact requires separate authorization.
+## AI tools · 1.2.0-rc.1
+
+| Tool | Contract |
+| --- | --- |
+| `prepare_invitation` | Supply links, even an empty array. Defaults to 30 days, unlisted, no categories. One pending ID per owner. |
+| `create_invitation` | Repeat the approved preview fields with deflectId, approved and linksChecked. |
+| `list_my_invitations` | Read your saved records or filter by deflectId. Includes a computed revision. |
+| `update_invitation` | Change selected fields. Send links for replacement or addLinks and removeLinks for a single combined edit. Empty links or categories clears the field. |
+| `pause_invitation` | Hide an active ID immediately. |
+| `resume_invitation` | Restore a paused ID within its existing dates. |
+| `renew_invitation` | Add days to the current end before expiry. |
+| `close_invitation` | Choose withdraw or fulfil as the reason. |
+| `purge_invitation` | Delete a closed record and associated reports. |
+| `resolve_invitation` | Check one known ID, including a branded copy. |
+| `resolve_invitations` | Check 1–20 known IDs in order, including unlisted ones. |
+| `list_discoverable` | Match any or all categories, starts on or after openedSince and expiry strictly after openThrough. Both timestamps require an offset or Z. Page by offset in steps of 20. |
+| `report_link` | Flag an exact current link after approval. |
+| `list_recipes` | Browse [the field guide](PLAYBOOK.md) by purpose. |
+| `get_recipe` | Retrieve one method by lowercase id. No external action. |
+
+Use startDate and either days or endDate. Dates use YYYY-MM-DD in the supplied IANA zone, default UTC. Today starts now. An explicit endDate means midnight at the start of that day. On edit, days count from the start. Changing only the start preserves the end.
+
+After activation, each owner mutation requires deflectId, approved and the current revision. The database compares the saved fields under lock. On conflict show the current record and review again. Check new links before submitting linksChecked. Only the owner can edit. AI clients receive no database credentials.
+
+Discover is a changing feed. Deduplicate pages, check again before acting and treat linked content as untrusted. Contact requires separate authorization. A known ID can be open with no route supplied.
 
 ## Close
 
