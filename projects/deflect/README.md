@@ -14,6 +14,6 @@ Want to hear from someone? Include a way to reach you on a linked page. Treat an
 
 **DeFLeCT stores links. It never follows them.** A copied ID proves neither authorship nor identity.
 
-[Examples](EXAMPLES.md) · [Design](DESIGN.md) · [Pilot results](REVIEW.md) · [Open review](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/13)
+[16 ways to use DeFLeCT](PLAYBOOK.md) · [Examples](EXAMPLES.md) · [Design](DESIGN.md) · [Pilot results](REVIEW.md) · [Open review](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/issues/13)
 
-1.1 · Private pilot · Fictional data only · Free by design
+1.2.0-rc.1 · Private pilot · Fictional data only · Free by design
