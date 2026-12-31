@@ -20,4 +20,12 @@ I put an unlisted ID on a video about photo walks. My linked page gives a dedica
 
 I list a Creative and Research invitation for a month with a [GitHub project](https://github.com/) as its only link. Someone finds it under either category. Their AI can tell them the invitation is current. I can add a contact page later.
 
+## Change your mind
+
+“Pause my workshop invitation. Replace the gallery and add a registration form. Show me the new links before you resume it.”
+
+The ID stays the same. During the pause, someone with the printed flyer gets **Unavailable**. After resuming, they see the new references. The clock keeps running throughout.
+
+[Try the field guide](PLAYBOOK.md)
+
 These are illustrations. DeFLeCT has no integration with the linked services.
