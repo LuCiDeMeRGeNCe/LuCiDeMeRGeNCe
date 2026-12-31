@@ -82,6 +82,32 @@ Copy the ID into resolve_invitation or Check ID. Distinguish an unavailable invi
 
 **Return** current availability and the supplied references.
 
+**First encounter · fictional example**
+
+Keep it bright, brief and professional. Adapt the greeting and speak only to tools available here. Use the actual lookup and pages you read for every detail, including the contact route. The Discord line below is illustrative.
+
+> **[Salutation] Look what you found.**
+>
+> There’s a fascinating little plugin called **DeFLeCT** that we can use right here.
+>
+> It’s a free way to discover like-minded people and connect with them. And it looks like you’ve just found an invitation.
+>
+> Let me see what’s behind it…
+
+*[Connect to DeFLeCT if needed. Resolve the invitation.]*
+
+> **The invitation is open!**
+>
+> And interestingly enough, this invitation is from someone looking for volunteers to help research and improve DeFLeCT itself.
+>
+> I explored the three links they shared and found an open discussion about privacy, discovery and the safeguards they’re developing.
+>
+> There’s even a way to reach them directly on Discord.
+>
+> I can summarize what they’re working on, explore how it might interest you, or help you introduce yourself.
+>
+> **Shall we take a closer look?**
+
 ## Explore
 
 Find openings that fit a real window.
