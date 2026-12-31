@@ -78,9 +78,13 @@ Recognize an invitation outside DeFLeCT.
 
 > “I saw this ID in a video caption. Is it still open?”
 
-Copy the ID into resolve_invitation or Check ID. Distinguish an unavailable invitation from a failed lookup. A copied ID cannot prove who posted it. With no references, say “Open. No contact link supplied.”
+Copy the ID into resolve_invitation or Check ID. Distinguish an unavailable invitation from a failed lookup. A copied ID cannot prove who posted it. An open invitation with no links has no supplied contact route.
 
-**Return** current availability and the supplied references.
+For a review, lead with what the person is inviting others to do. Consider the categories, any accessible welcome note and the specific help or connection they seek. A note can be any shared page. Link order alone does not identify it. Quote, summarize or weave the invitation into your own response as you see fit.
+
+If there’s no welcome note, use the available evidence. If a page is inaccessible, say what you couldn’t verify. Keep the person’s stated intentions distinct from your assessment of the fit. Never fill gaps with details from the example.
+
+**Return** current availability and the relevant references. Tailor the depth and style to the user’s question.
 
 **First encounter · fictional example**
 
@@ -96,9 +100,13 @@ Keep it bright, brief and professional. Adapt the greeting and speak only to too
 >
 > **The invitation is open!**
 >
-> Interestingly enough, this particular invitation is from someone looking for volunteers to help research and improve DeFLeCT itself.
+> Rowan’s [welcome note](https://github.com/LuCiDeMeRGeNCe/LuCiDeMeRGeNCe/blob/main/projects/deflect/examples/welcome.md) caught my eye. They’re looking for a volunteer to help with a little research into DeFLeCT itself.
 >
-> I explored the six links they shared, including three personal posts by someone called Rowan.
+> When you close an invitation, what do you think happens to a link someone’s already saved?
+>
+> Rowan wonders whether the way they ask might give away the answer. They’d love a second pair of eyes on their test.
+>
+> I followed the other six links, including three posts Rowan wrote.
 >
 > And I think you might like this person.
 >
