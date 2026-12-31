@@ -26,7 +26,7 @@ An authorized assistant gathers stable share links on the original sites and che
 2. The assistant shows the combined proposal. After approval, `create_invitation` submits the checked links and settings for that same ID. Approval is an assertion by the client. The registry never reads the conversation.
 3. Read back the same ID before retrying. Activation cannot run twice. For scheduled starts, check the owner record. Active state alone does not mean open.
 
-## AI tools · 1.2.0-rc.1
+## AI tools · 1.2
 
 | Tool | Contract |
 | --- | --- |
