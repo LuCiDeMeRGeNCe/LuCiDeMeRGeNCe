@@ -2,7 +2,7 @@
 
 **Let’s meet.**
 
-A time-sensitive invitation to connect, wherever you find it.
+DeFLeCT is a free way to discover like-minded people and connect through time-limited invitations. Check a DeFLeCT ID, explore shared links and meet.
 
 > S17FT-GD093 DeFLeCT (ask your AI)
 
