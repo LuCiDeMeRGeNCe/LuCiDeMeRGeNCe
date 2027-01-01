@@ -16,7 +16,7 @@ The earlier iPhone experiment recovered a fictional Signal offer in Chrome after
 
 ## 31 December 2026
 
-The candidate exposes 15 tools for managing and finding invitations, reporting links and reading 16 [recipes](PLAYBOOK.md). It adds no invitation fields or tables. The web form offers one-way Cairnbin publishing and automatic inline viewing in Beta. Contact stays external.
+The candidate exposes 15 tools for managing and finding invitations, reporting links and reading 16 [recipes](PLAYBOOK.md). The web form supports one optional editable Cairnbin introduction above supporting links. A flag keeps supporting pages separate when the introduction is removed. Contact stays external.
 
 ## Live plugin checks
 
