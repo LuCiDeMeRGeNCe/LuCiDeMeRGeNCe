@@ -2,7 +2,7 @@
 
 [DeFLeCT](README.md) · [Examples](EXAMPLES.md) · [Review](REVIEW.md)
 
-An invitation has eight fields. Its owner, ID, state, start, end and listing choice control availability. Categories and external links are optional.
+An invitation’s owner, ID, state, start, end and listing choice control availability. Categories and external links are optional.
 
 ## Publish
 
@@ -60,7 +60,11 @@ Pause is reversible. Extend adds 30 days before expiry. Fulfil and Withdraw clos
 
 In Add Details, type a note and confirm publication. Your browser sends it to Cairnbin unlisted, without expiry. The registry receives only the URL. Anyone with a copy can read it. The browser tries to save the deletion token locally when supplied. Removing a link or closing the invitation leaves the note online.
 
-Inline viewing is automatic. The browser requests visible Cairnbin notes directly and displays plain text. No replies. An AI can use any suitable external page instead.
+One optional introduction appears above the supporting links. Older invitations use the first Cairnbin page as the introduction. Other pages stay available as ordinary links. The browser loads the introduction directly from pste.us as plain text when visible and retrieves it for editing.
+
+Save keeps unchanged text at its existing URL. A confirmed change publishes a new note and replaces the current link. Clearing removes the introduction after confirmation. Failed retrieval preserves the current URL. If the registry save fails after publication, retrying the same text in the open editor reuses the new URL.
+
+The registry stores URLs and a flag for invitations with supporting Cairnbin links only. With a full links list, set `referencesOnly` to true for supporting pages only or false to introduce the invitation with the first Cairnbin page. No note text or deletion tokens go to the registry. No replies. An AI can use any suitable external page instead.
 
 ## External links
 
