@@ -60,7 +60,7 @@ Pause is reversible. Extend adds 30 days before expiry. Fulfil and Withdraw clos
 
 In Add Details, type a note and confirm publication. Your browser sends it to Cairnbin unlisted, without expiry. The registry receives only the URL. Anyone with a copy can read it. The browser tries to save the deletion token locally when supplied. Removing a link or closing the invitation leaves the note online.
 
-Inline viewing is opt-in. The browser requests visible Cairnbin notes directly and displays plain text. No replies. An AI can use any suitable external page instead.
+Inline viewing is automatic. The browser requests visible Cairnbin notes directly and displays plain text. No replies. An AI can use any suitable external page instead.
 
 ## External links
 
